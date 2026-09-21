@@ -1,0 +1,14 @@
+[
+  {"url":"https://books.toscrape.com/","site_type":"ecommerce"},
+  {"url":"https://www.allbirds.com/","site_type":"ecommerce"},
+  {"url":"https://www.patagonia.com/","site_type":"ecommerce"},
+  {"url":"https://plausible.io/","site_type":"saas"},
+  {"url":"https://buffer.com/","site_type":"saas"},
+  {"url":"https://linear.app/","site_type":"saas"},
+  {"url":"https://www.mit.edu/","site_type":"university"},
+  {"url":"https://www.stanford.edu/","site_type":"university"},
+  {"url":"https://www.thoughtworks.com/","site_type":"services"},
+  {"url":"https://canonical.com/","site_type":"services"},
+  {"url":"https://www.theguardian.com/","site_type":"publishing"},
+  {"url":"https://www.npr.org/","site_type":"publishing"}
+]

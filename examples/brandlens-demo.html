@@ -1,0 +1,1024 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta http-equiv='Content-Security-Policy' content="default-src 'none'; style-src 'unsafe-inline'; img-src data:"><title>BrandLens audit report</title><style>body{max-width:960px;margin:40px auto;padding:0 24px;font:16px/1.6 system-ui;color:#24352f;background:#f7f8f3}article,details{border:1px solid #bac6bd;padding:20px;border-radius:12px;margin:16px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}td,th{padding:8px;text-align:left;border-bottom:1px solid #cad3cc}h1{line-height:1.2}small{color:#466052}summary{cursor:pointer}a{color:#205b48}code{overflow-wrap:anywhere}@media print{details{display:block}article{break-inside:avoid}}</style></head><body><h1>BrandLens</h1><p>See Your Brand Through AI’s Eyes.</p><p>https://fixture.test/index.html<br>2026-09-13T00:16:48.244453+00:00 · completed · fixture_replay</p><h2>Overview</h2><p>We reviewed 3 pages and found 3 items to review, with none marked high or critical. The plan below explains what to check and improve.</p><p>Passing check weight divided by all applicable check weight. Blocked and unknown checks remain in the denominator. Below 50% coverage a dimension is unavailable; incomplete coverage is provisional.</p><table><tr><th>Dimension</th><th>Score</th><th>Coverage</th><th>Status</th></tr><tr><td>discoverability</td><td>25</td><td>3/4 check weight</td><td>provisional</td></tr><tr><td>answerability</td><td>60</td><td>5/5 check weight</td><td>assessed</td></tr><tr><td>engagement</td><td>Not assessed</td><td>3/7 check weight</td><td>unavailable</td></tr><tr><td>freshness</td><td>Not assessed</td><td>0/2 check weight</td><td>unavailable</td></tr><tr><td>trust_integrity</td><td>100</td><td>1/1 check weight</td><td>assessed</td></tr></table><h2>Findings and recommendations</h2><article><h3>Task-relevant facts require the tested rendered profile</h3><p>medium · high confidence</p><p>intent-pricing: a price and billing period, or an explicit route to a quote</p><p>Direct observation in captured content.</p><h4>What to do</h4><p>Provide an equivalent visible HTML answer containing the same verified facts; verify the server or publishing output separately.</p><h4>How to know it worked</h4><p>Re-capture the same URL with both profiles and rerun the recorded fact rule. Local text changes do not verify server rendering.</p><p><a href="#ev-395c18af8d94b9316dc10fc4">ev-395c18af8d94b9316dc10fc4</a> <a href="#ev-4e2c29c1be81afc7f1e49ad0">ev-4e2c29c1be81afc7f1e49ad0</a></p></article><article><h3>Tested answer is incomplete: pricing</h3><p>medium · medium confidence</p><p>On the 3 relevant captured page(s), the raw-text retrieval profile did not establish: a price and billing period, or an explicit route to a quote. The entire live website was not exhaustively inspected.</p><p>Missing support is established for this finite retrieval suite; website-wide absence is not established.</p><h4>What to do</h4><p>Review https://fixture.test/contact.html, https://fixture.test/index.html, https://fixture.test/pricing.html. Confirm with the owner: a price and billing period, or an explicit route to a quote. For public plans, state the verified plan name, amount, currency and billing interval together; if quote-based, give the actual route to request a quote. Link the authoritative answer from relevant navigation and rerun the pricing intent with the same capture scope. Do not invent missing business facts.</p><h4>How to know it worked</h4><p>Re-run this intent with the same two paraphrases, two segmentation strategies, page budget, and extraction profile.</p><p><a href="#ev-4e2c29c1be81afc7f1e49ad0">ev-4e2c29c1be81afc7f1e49ad0</a> <a href="#ev-71653bce50ce07c97a8c9537">ev-71653bce50ce07c97a8c9537</a> <a href="#ev-b8c15614946110a87898de76">ev-b8c15614946110a87898de76</a></p></article><article><h3>A task-relevant link has no accessible name</h3><p>medium · high confidence</p><p>At https://fixture.test/index.html, anchor index 1 links to https://fixture.test/pricing.html without an extractable name.</p><p>Direct observation in captured content.</p><h4>What to do</h4><p>Label the link with the verified destination or task name.</p><h4>How to know it worked</h4><p>Recompute the link&#x27;s accessible name and verify navigation separately.</p><p><a href="#ev-72109657374cd6ce4a5b1087">ev-72109657374cd6ce4a5b1087</a></p></article><h2>Intent Lab</h2><details><summary>What does the service cost, or how can I obtain a quote?</summary><pre>{
+  &quot;id&quot;: &quot;intent-pricing&quot;,
+  &quot;key&quot;: &quot;pricing&quot;,
+  &quot;question&quot;: &quot;What does the service cost, or how can I obtain a quote?&quot;,
+  &quot;entry_page&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;success_criterion&quot;: &quot;Locate a price and billing period, or an explicit route to a quote&quot;,
+  &quot;required_facts&quot;: [
+    &quot;a price and billing period, or an explicit route to a quote&quot;
+  ],
+  &quot;importance&quot;: &quot;high&quot;,
+  &quot;persona&quot;: &quot;first-time visitor&quot;,
+  &quot;context&quot;: {
+    &quot;device&quot;: &quot;desktop&quot;,
+    &quot;history&quot;: &quot;none; explicit simulation input&quot;,
+    &quot;language&quot;: &quot;English rule coverage&quot;
+  },
+  &quot;status&quot;: &quot;insufficient_evidence&quot;,
+  &quot;answer&quot;: &quot;&quot;,
+  &quot;evidence&quot;: [],
+  &quot;evidence_refs&quot;: [],
+  &quot;missing_facts&quot;: [
+    &quot;a price and billing period, or an explicit route to a quote&quot;
+  ],
+  &quot;missing_information&quot;: [
+    &quot;a price and billing period, or an explicit route to a quote&quot;
+  ],
+  &quot;failure_reason&quot;: &quot;required_fact_not_established&quot;,
+  &quot;recommendation&quot;: &quot;Review https://fixture.test/contact.html, https://fixture.test/index.html, https://fixture.test/pricing.html. Confirm with the owner: a price and billing period, or an explicit route to a quote. For public plans, state the verified plan name, amount, currency and billing interval together; if quote-based, give the actual route to request a quote. Link the authoritative answer from relevant navigation and rerun the pricing intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;sensitivity&quot;: {
+    &quot;supported&quot;: 0,
+    &quot;tested&quot;: 4,
+    &quot;numerator&quot;: 0,
+    &quot;denominator&quot;: 4,
+    &quot;configurations&quot;: [
+      {
+        &quot;id&quot;: &quot;p1-sentences&quot;,
+        &quot;question&quot;: &quot;What are the plan prices or quote options?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a price and billing period, or an explicit route to a quote&quot;
+        ],
+        &quot;retrieved_count&quot;: 2,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p1-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;What are the plan prices or quote options?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a price and billing period, or an explicit route to a quote&quot;
+        ],
+        &quot;retrieved_count&quot;: 2,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-sentences&quot;,
+        &quot;question&quot;: &quot;How can a new customer learn the cost?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a price and billing period, or an explicit route to a quote&quot;
+        ],
+        &quot;retrieved_count&quot;: 2,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;How can a new customer learn the cost?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a price and billing period, or an explicit route to a quote&quot;
+        ],
+        &quot;retrieved_count&quot;: 2,
+        &quot;evidence&quot;: []
+      }
+    ]
+  },
+  &quot;context_variants&quot;: [
+    {
+      &quot;persona&quot;: &quot;first-time visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;insufficient_evidence&quot;,
+      &quot;method&quot;: &quot;raw text retrieval&quot;
+    },
+    {
+      &quot;persona&quot;: &quot;returning visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;insufficient_evidence&quot;,
+      &quot;method&quot;: &quot;same public evidence; no private visitor history&quot;
+    }
+  ],
+  &quot;coverage_limits&quot;: [
+    &quot;Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.&quot;,
+    &quot;An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.&quot;
+  ],
+  &quot;rendered_profile&quot;: {
+    &quot;status&quot;: &quot;supported&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;source_url&quot;: &quot;https://fixture.test/pricing.html&quot;,
+        &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.248601+00:00&quot;,
+        &quot;representation&quot;: &quot;rendered_text&quot;,
+        &quot;quote&quot;: &quot;The Orchard Starter plan costs $19 per month.&quot;,
+        &quot;start&quot;: 69,
+        &quot;end&quot;: 114,
+        &quot;evidence_refs&quot;: [
+          &quot;ev-395c18af8d94b9316dc10fc4&quot;
+        ],
+        &quot;quote_validated&quot;: true,
+        &quot;supports&quot;: [
+          &quot;a price and billing period, or an explicit route to a quote&quot;
+        ],
+        &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+      }
+    ],
+    &quot;pages_tested&quot;: 3
+  }
+}</pre></details><details><summary>Which named tools can this service integrate with?</summary><pre>{
+  &quot;id&quot;: &quot;intent-integrations&quot;,
+  &quot;key&quot;: &quot;integrations&quot;,
+  &quot;question&quot;: &quot;Which named tools can this service integrate with?&quot;,
+  &quot;entry_page&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;success_criterion&quot;: &quot;Locate an explicit integration relationship and a named tool&quot;,
+  &quot;required_facts&quot;: [
+    &quot;an explicit integration relationship and a named tool&quot;
+  ],
+  &quot;importance&quot;: &quot;medium&quot;,
+  &quot;persona&quot;: &quot;first-time visitor&quot;,
+  &quot;context&quot;: {
+    &quot;device&quot;: &quot;desktop&quot;,
+    &quot;history&quot;: &quot;none; explicit simulation input&quot;,
+    &quot;language&quot;: &quot;English rule coverage&quot;
+  },
+  &quot;status&quot;: &quot;supported&quot;,
+  &quot;answer&quot;: &quot;Orchard integrates with Slack and GitHub.&quot;,
+  &quot;evidence&quot;: [
+    {
+      &quot;source_url&quot;: &quot;https://fixture.test/index.html&quot;,
+      &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.245061+00:00&quot;,
+      &quot;representation&quot;: &quot;raw_text&quot;,
+      &quot;quote&quot;: &quot;Orchard integrates with Slack and GitHub.&quot;,
+      &quot;start&quot;: 144,
+      &quot;end&quot;: 185,
+      &quot;evidence_refs&quot;: [
+        &quot;ev-b8c15614946110a87898de76&quot;
+      ],
+      &quot;quote_validated&quot;: true,
+      &quot;supports&quot;: [
+        &quot;an explicit integration relationship and a named tool&quot;
+      ],
+      &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+    }
+  ],
+  &quot;evidence_refs&quot;: [
+    &quot;ev-b8c15614946110a87898de76&quot;
+  ],
+  &quot;missing_facts&quot;: [],
+  &quot;missing_information&quot;: [],
+  &quot;failure_reason&quot;: null,
+  &quot;recommendation&quot;: &quot;Keep the supported facts and reachable source available.&quot;,
+  &quot;sensitivity&quot;: {
+    &quot;supported&quot;: 4,
+    &quot;tested&quot;: 4,
+    &quot;numerator&quot;: 4,
+    &quot;denominator&quot;: 4,
+    &quot;configurations&quot;: [
+      {
+        &quot;id&quot;: &quot;p1-sentences&quot;,
+        &quot;question&quot;: &quot;Which applications connect to the software?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit integration relationship and a named tool&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 1,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/index.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.245061+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Orchard integrates with Slack and GitHub.&quot;,
+            &quot;start&quot;: 144,
+            &quot;end&quot;: 185,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-b8c15614946110a87898de76&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit integration relationship and a named tool&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      },
+      {
+        &quot;id&quot;: &quot;p1-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;Which applications connect to the software?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit integration relationship and a named tool&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 1,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/index.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.245061+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Orchard Workspace — fixture Software for small teams Orchard provides workspace software for teams. Our subscription includes project planning. Orchard integrates with Slack and GitHub. Explore the plans using the navigation above.&quot;,
+            &quot;start&quot;: 0,
+            &quot;end&quot;: 231,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-b8c15614946110a87898de76&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit integration relationship and a named tool&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      },
+      {
+        &quot;id&quot;: &quot;p2-sentences&quot;,
+        &quot;question&quot;: &quot;What tools are supported integrations?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit integration relationship and a named tool&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 1,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/index.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.245061+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Orchard integrates with Slack and GitHub.&quot;,
+            &quot;start&quot;: 144,
+            &quot;end&quot;: 185,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-b8c15614946110a87898de76&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit integration relationship and a named tool&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      },
+      {
+        &quot;id&quot;: &quot;p2-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;What tools are supported integrations?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit integration relationship and a named tool&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 1,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/index.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.245061+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Orchard Workspace — fixture Software for small teams Orchard provides workspace software for teams. Our subscription includes project planning. Orchard integrates with Slack and GitHub. Explore the plans using the navigation above.&quot;,
+            &quot;start&quot;: 0,
+            &quot;end&quot;: 231,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-b8c15614946110a87898de76&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit integration relationship and a named tool&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      }
+    ]
+  },
+  &quot;context_variants&quot;: [
+    {
+      &quot;persona&quot;: &quot;first-time visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;supported&quot;,
+      &quot;method&quot;: &quot;raw text retrieval&quot;
+    },
+    {
+      &quot;persona&quot;: &quot;returning visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;supported&quot;,
+      &quot;method&quot;: &quot;same public evidence; no private visitor history&quot;
+    }
+  ],
+  &quot;coverage_limits&quot;: [
+    &quot;Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.&quot;,
+    &quot;An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.&quot;
+  ],
+  &quot;rendered_profile&quot;: {
+    &quot;status&quot;: &quot;supported&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;source_url&quot;: &quot;https://fixture.test/index.html&quot;,
+        &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.245061+00:00&quot;,
+        &quot;representation&quot;: &quot;rendered_text&quot;,
+        &quot;quote&quot;: &quot;Orchard integrates with Slack and GitHub.&quot;,
+        &quot;start&quot;: 144,
+        &quot;end&quot;: 185,
+        &quot;evidence_refs&quot;: [
+          &quot;ev-d43b1846964b8c7eae529e00&quot;
+        ],
+        &quot;quote_validated&quot;: true,
+        &quot;supports&quot;: [
+          &quot;an explicit integration relationship and a named tool&quot;
+        ],
+        &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+      }
+    ],
+    &quot;pages_tested&quot;: 3
+  }
+}</pre></details><details><summary>How can I contact the organization for help?</summary><pre>{
+  &quot;id&quot;: &quot;intent-contact&quot;,
+  &quot;key&quot;: &quot;contact&quot;,
+  &quot;question&quot;: &quot;How can I contact the organization for help?&quot;,
+  &quot;entry_page&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;success_criterion&quot;: &quot;Locate an explicit usable contact method&quot;,
+  &quot;required_facts&quot;: [
+    &quot;an explicit usable contact method&quot;
+  ],
+  &quot;importance&quot;: &quot;high&quot;,
+  &quot;persona&quot;: &quot;first-time visitor&quot;,
+  &quot;context&quot;: {
+    &quot;device&quot;: &quot;desktop&quot;,
+    &quot;history&quot;: &quot;none; explicit simulation input&quot;,
+    &quot;language&quot;: &quot;English rule coverage&quot;
+  },
+  &quot;status&quot;: &quot;supported&quot;,
+  &quot;answer&quot;: &quot;Contact Orchard — fixture Contact Orchard Email support@orchard.example for help with our software.&quot;,
+  &quot;evidence&quot;: [
+    {
+      &quot;source_url&quot;: &quot;https://fixture.test/contact.html&quot;,
+      &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.250776+00:00&quot;,
+      &quot;representation&quot;: &quot;raw_text&quot;,
+      &quot;quote&quot;: &quot;Contact Orchard — fixture Contact Orchard Email support@orchard.example for help with our software.&quot;,
+      &quot;start&quot;: 0,
+      &quot;end&quot;: 99,
+      &quot;evidence_refs&quot;: [
+        &quot;ev-71653bce50ce07c97a8c9537&quot;
+      ],
+      &quot;quote_validated&quot;: true,
+      &quot;supports&quot;: [
+        &quot;an explicit usable contact method&quot;
+      ],
+      &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+    }
+  ],
+  &quot;evidence_refs&quot;: [
+    &quot;ev-71653bce50ce07c97a8c9537&quot;
+  ],
+  &quot;missing_facts&quot;: [],
+  &quot;missing_information&quot;: [],
+  &quot;failure_reason&quot;: null,
+  &quot;recommendation&quot;: &quot;Keep the supported facts and reachable source available.&quot;,
+  &quot;sensitivity&quot;: {
+    &quot;supported&quot;: 4,
+    &quot;tested&quot;: 4,
+    &quot;numerator&quot;: 4,
+    &quot;denominator&quot;: 4,
+    &quot;configurations&quot;: [
+      {
+        &quot;id&quot;: &quot;p1-sentences&quot;,
+        &quot;question&quot;: &quot;Where can a visitor reach support?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 2,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/contact.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.250776+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Contact Orchard — fixture Contact Orchard Email support@orchard.example for help with our software.&quot;,
+            &quot;start&quot;: 0,
+            &quot;end&quot;: 99,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-71653bce50ce07c97a8c9537&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit usable contact method&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      },
+      {
+        &quot;id&quot;: &quot;p1-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;Where can a visitor reach support?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 1,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/contact.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.250776+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Contact Orchard — fixture Contact Orchard Email support@orchard.example for help with our software. Orchard support is available Monday to Friday.&quot;,
+            &quot;start&quot;: 0,
+            &quot;end&quot;: 146,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-71653bce50ce07c97a8c9537&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit usable contact method&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      },
+      {
+        &quot;id&quot;: &quot;p2-sentences&quot;,
+        &quot;question&quot;: &quot;Which contact method is available for assistance?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 2,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/contact.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.250776+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Contact Orchard — fixture Contact Orchard Email support@orchard.example for help with our software.&quot;,
+            &quot;start&quot;: 0,
+            &quot;end&quot;: 99,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-71653bce50ce07c97a8c9537&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit usable contact method&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      },
+      {
+        &quot;id&quot;: &quot;p2-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;Which contact method is available for assistance?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;supported&quot;,
+        &quot;supported_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;missing_facts&quot;: [],
+        &quot;retrieved_count&quot;: 1,
+        &quot;evidence&quot;: [
+          {
+            &quot;source_url&quot;: &quot;https://fixture.test/contact.html&quot;,
+            &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.250776+00:00&quot;,
+            &quot;representation&quot;: &quot;raw_text&quot;,
+            &quot;quote&quot;: &quot;Contact Orchard — fixture Contact Orchard Email support@orchard.example for help with our software. Orchard support is available Monday to Friday.&quot;,
+            &quot;start&quot;: 0,
+            &quot;end&quot;: 146,
+            &quot;evidence_refs&quot;: [
+              &quot;ev-71653bce50ce07c97a8c9537&quot;
+            ],
+            &quot;quote_validated&quot;: true,
+            &quot;supports&quot;: [
+              &quot;an explicit usable contact method&quot;
+            ],
+            &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+          }
+        ]
+      }
+    ]
+  },
+  &quot;context_variants&quot;: [
+    {
+      &quot;persona&quot;: &quot;first-time visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;supported&quot;,
+      &quot;method&quot;: &quot;raw text retrieval&quot;
+    },
+    {
+      &quot;persona&quot;: &quot;returning visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;supported&quot;,
+      &quot;method&quot;: &quot;same public evidence; no private visitor history&quot;
+    }
+  ],
+  &quot;coverage_limits&quot;: [
+    &quot;Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.&quot;,
+    &quot;An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.&quot;
+  ],
+  &quot;rendered_profile&quot;: {
+    &quot;status&quot;: &quot;supported&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;source_url&quot;: &quot;https://fixture.test/contact.html&quot;,
+        &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.250776+00:00&quot;,
+        &quot;representation&quot;: &quot;rendered_text&quot;,
+        &quot;quote&quot;: &quot;HomePricing\nContact Orchard\n\nEmail support@orchard.example for help with our software.&quot;,
+        &quot;start&quot;: 0,
+        &quot;end&quot;: 86,
+        &quot;evidence_refs&quot;: [
+          &quot;ev-758120a22d2ec63b55c6701d&quot;
+        ],
+        &quot;quote_validated&quot;: true,
+        &quot;supports&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;support_method&quot;: &quot;explicit relationship rule v1; extractive answer only&quot;
+      }
+    ],
+    &quot;pages_tested&quot;: 3
+  }
+}</pre></details><h2>Visitor task replay</h2><details><summary>What does the service cost, or how can I obtain a quote?</summary><pre>{
+  &quot;id&quot;: &quot;journey-intent-pricing&quot;,
+  &quot;intent_id&quot;: &quot;intent-pricing&quot;,
+  &quot;question&quot;: &quot;What does the service cost, or how can I obtain a quote?&quot;,
+  &quot;entry_page&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;success_criterion&quot;: &quot;Locate a price and billing period, or an explicit route to a quote&quot;,
+  &quot;status&quot;: &quot;partially_supported&quot;,
+  &quot;outcome&quot;: &quot;destination_reached_incomplete_answer&quot;,
+  &quot;steps&quot;: [
+    {
+      &quot;from_url&quot;: &quot;https://fixture.test/index.html&quot;,
+      &quot;to_url&quot;: &quot;https://fixture.test/pricing.html&quot;,
+      &quot;action&quot;: &quot;inspect captured anchor&quot;,
+      &quot;label&quot;: &quot;&quot;,
+      &quot;selector&quot;: &quot;a[href]&quot;,
+      &quot;anchor_index&quot;: 1,
+      &quot;evidence_refs&quot;: [
+        &quot;ev-72109657374cd6ce4a5b1087&quot;
+      ],
+      &quot;status&quot;: &quot;observed_in_snapshot&quot;,
+      &quot;friction&quot;: [
+        &quot;Link lacks an accessible name&quot;
+      ]
+    }
+  ],
+  &quot;destination&quot;: &quot;https://fixture.test/pricing.html&quot;,
+  &quot;evidence_refs&quot;: [
+    &quot;ev-72109657374cd6ce4a5b1087&quot;
+  ],
+  &quot;deep_link_replay&quot;: [
+    {
+      &quot;entry_page&quot;: &quot;https://fixture.test/pricing.html&quot;,
+      &quot;steps&quot;: [],
+      &quot;status&quot;: &quot;partially_supported&quot;,
+      &quot;outcome&quot;: &quot;captured_destination_inspected_directly&quot;
+    },
+    {
+      &quot;entry_page&quot;: &quot;https://fixture.test/contact.html&quot;,
+      &quot;steps&quot;: [],
+      &quot;status&quot;: &quot;partially_supported&quot;,
+      &quot;outcome&quot;: &quot;captured_destination_inspected_directly&quot;
+    }
+  ],
+  &quot;handoffs&quot;: [],
+  &quot;friction&quot;: [
+    &quot;Link lacks an accessible name&quot;
+  ],
+  &quot;backtracking&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;BFS chooses a bounded path; it does not invent human browsing behavior.&quot;
+  },
+  &quot;context_continuity&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;No reliable selected product/plan state was observed across interactive steps.&quot;
+  },
+  &quot;simulation&quot;: &quot;Read-only static link-path replay from a stored snapshot; no live click or form submission.&quot;,
+  &quot;scope&quot;: {
+    &quot;max_clicks&quot;: 4,
+    &quot;network_requests&quot;: 0
+  },
+  &quot;coverage_limits&quot;: [
+    &quot;Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.&quot;,
+    &quot;Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope.&quot;
+  ]
+}</pre></details><details><summary>Which named tools can this service integrate with?</summary><pre>{
+  &quot;id&quot;: &quot;journey-intent-integrations&quot;,
+  &quot;intent_id&quot;: &quot;intent-integrations&quot;,
+  &quot;question&quot;: &quot;Which named tools can this service integrate with?&quot;,
+  &quot;entry_page&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;success_criterion&quot;: &quot;Locate an explicit integration relationship and a named tool&quot;,
+  &quot;status&quot;: &quot;supported&quot;,
+  &quot;outcome&quot;: &quot;information_reached&quot;,
+  &quot;steps&quot;: [],
+  &quot;destination&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;evidence_refs&quot;: [
+    &quot;ev-b8c15614946110a87898de76&quot;
+  ],
+  &quot;deep_link_replay&quot;: [
+    {
+      &quot;entry_page&quot;: &quot;https://fixture.test/index.html&quot;,
+      &quot;steps&quot;: [],
+      &quot;status&quot;: &quot;supported&quot;,
+      &quot;outcome&quot;: &quot;captured_destination_inspected_directly&quot;
+    }
+  ],
+  &quot;handoffs&quot;: [],
+  &quot;friction&quot;: [],
+  &quot;backtracking&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;BFS chooses a bounded path; it does not invent human browsing behavior.&quot;
+  },
+  &quot;context_continuity&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;No reliable selected product/plan state was observed across interactive steps.&quot;
+  },
+  &quot;simulation&quot;: &quot;Read-only static link-path replay from a stored snapshot; no live click or form submission.&quot;,
+  &quot;scope&quot;: {
+    &quot;max_clicks&quot;: 4,
+    &quot;network_requests&quot;: 0
+  },
+  &quot;coverage_limits&quot;: [
+    &quot;Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.&quot;,
+    &quot;Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope.&quot;
+  ]
+}</pre></details><details><summary>How can I contact the organization for help?</summary><pre>{
+  &quot;id&quot;: &quot;journey-intent-contact&quot;,
+  &quot;intent_id&quot;: &quot;intent-contact&quot;,
+  &quot;question&quot;: &quot;How can I contact the organization for help?&quot;,
+  &quot;entry_page&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;success_criterion&quot;: &quot;Locate an explicit usable contact method&quot;,
+  &quot;status&quot;: &quot;supported&quot;,
+  &quot;outcome&quot;: &quot;information_reached&quot;,
+  &quot;steps&quot;: [
+    {
+      &quot;from_url&quot;: &quot;https://fixture.test/index.html&quot;,
+      &quot;to_url&quot;: &quot;https://fixture.test/contact.html&quot;,
+      &quot;action&quot;: &quot;inspect captured anchor&quot;,
+      &quot;label&quot;: &quot;Contact&quot;,
+      &quot;selector&quot;: &quot;a[href]&quot;,
+      &quot;anchor_index&quot;: 2,
+      &quot;evidence_refs&quot;: [
+        &quot;ev-72109657374cd6ce4a5b1087&quot;
+      ],
+      &quot;status&quot;: &quot;observed_in_snapshot&quot;,
+      &quot;friction&quot;: []
+    }
+  ],
+  &quot;destination&quot;: &quot;https://fixture.test/contact.html&quot;,
+  &quot;evidence_refs&quot;: [
+    &quot;ev-71653bce50ce07c97a8c9537&quot;,
+    &quot;ev-72109657374cd6ce4a5b1087&quot;
+  ],
+  &quot;deep_link_replay&quot;: [
+    {
+      &quot;entry_page&quot;: &quot;https://fixture.test/contact.html&quot;,
+      &quot;steps&quot;: [],
+      &quot;status&quot;: &quot;supported&quot;,
+      &quot;outcome&quot;: &quot;captured_destination_inspected_directly&quot;
+    }
+  ],
+  &quot;handoffs&quot;: [],
+  &quot;friction&quot;: [],
+  &quot;backtracking&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;BFS chooses a bounded path; it does not invent human browsing behavior.&quot;
+  },
+  &quot;context_continuity&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;No reliable selected product/plan state was observed across interactive steps.&quot;
+  },
+  &quot;simulation&quot;: &quot;Read-only static link-path replay from a stored snapshot; no live click or form submission.&quot;,
+  &quot;scope&quot;: {
+    &quot;max_clicks&quot;: 4,
+    &quot;network_requests&quot;: 0
+  },
+  &quot;coverage_limits&quot;: [
+    &quot;Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.&quot;,
+    &quot;Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope.&quot;
+  ]
+}</pre></details><h2>Local simulation</h2><details><summary>Expose the already captured rendered pricing facts as an HTML text equivalent.</summary><pre>{
+  &quot;id&quot;: &quot;fix-29bd7de38d16bdd5&quot;,
+  &quot;label&quot;: &quot;Local simulation&quot;,
+  &quot;kind&quot;: &quot;known_text_equivalent&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;finding_ids&quot;: [
+    &quot;finding-a4c7f130244a02d8&quot;
+  ],
+  &quot;intent_ids&quot;: [
+    &quot;intent-pricing&quot;
+  ],
+  &quot;source_url&quot;: &quot;https://fixture.test/pricing.html&quot;,
+  &quot;evidence_refs&quot;: [
+    &quot;ev-395c18af8d94b9316dc10fc4&quot;,
+    &quot;ev-eb76a80b0ab93df2400a6e3a&quot;
+  ],
+  &quot;summary&quot;: &quot;Expose the already captured rendered pricing facts as an HTML text equivalent.&quot;,
+  &quot;proposed_diff&quot;: &quot;--- captured-page.html\n+++ proposed-page.html\n@@ -1,2 +1,6 @@\n rchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;\n+\n+&lt;section aria-label=\&quot;Pricing information\&quot;&gt;\n+&lt;p&gt;The Orchard Starter plan costs $19 per month.&lt;/p&gt;\n+&lt;/section&gt;\n &lt;/body&gt;&lt;/html&gt;\n&quot;,
+  &quot;source_offsets&quot;: {
+    &quot;insertion&quot;: 551
+  },
+  &quot;before&quot;: &quot;rchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;\n&lt;/body&gt;&lt;/html&gt;\n&quot;,
+  &quot;after&quot;: &quot;rchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;\n\n&lt;section aria-label=\&quot;Pricing information\&quot;&gt;\n&lt;p&gt;The Orchard Starter plan costs $19 per month.&lt;/p&gt;\n&lt;/section&gt;\n&lt;/body&gt;&lt;/html&gt;\n&quot;,
+  &quot;known_source_evidence&quot;: [
+    {
+      &quot;source_url&quot;: &quot;https://fixture.test/pricing.html&quot;,
+      &quot;captured_at&quot;: &quot;2026-09-13T00:16:48.248601+00:00&quot;,
+      &quot;representation&quot;: &quot;rendered_text&quot;,
+      &quot;quote&quot;: &quot;The Orchard Starter plan costs $19 per month.&quot;,
+      &quot;start&quot;: 69,
+      &quot;end&quot;: 114,
+      &quot;evidence_refs&quot;: [
+        &quot;ev-395c18af8d94b9316dc10fc4&quot;
+      ],
+      &quot;quote_validated&quot;: true
+    }
+  ],
+  &quot;assumptions&quot;: [
+    &quot;The captured rendered facts are the owner-approved content; BrandLens has not verified their business truth.&quot;,
+    &quot;The owner chooses the correct live publishing/server implementation; this test only changes a static local copy.&quot;
+  ],
+  &quot;test&quot;: {
+    &quot;id&quot;: &quot;answerability.pricing&quot;,
+    &quot;settings&quot;: {
+      &quot;parser&quot;: &quot;BeautifulSoup html.parser + extract_visible_text&quot;,
+      &quot;support_rules&quot;: &quot;shared.analysis_support.supported_facts v1&quot;,
+      &quot;network&quot;: &quot;disabled; static parser only&quot;,
+      &quot;script_execution&quot;: &quot;disabled&quot;,
+      &quot;scope&quot;: &quot;isolated captured HTML copy&quot;
+    },
+    &quot;before&quot;: {
+      &quot;check_id&quot;: &quot;answerability.pricing&quot;,
+      &quot;status&quot;: &quot;fail&quot;,
+      &quot;supported_facts&quot;: [],
+      &quot;missing_facts&quot;: [
+        &quot;a price and billing period, or an explicit route to a quote&quot;
+      ],
+      &quot;hrefs&quot;: [
+        &quot;index.html&quot;,
+        &quot;contact.html&quot;
+      ],
+      &quot;scripts&quot;: [
+        &quot;&lt;script&gt;document.getElementById(&#x27;plan-details&#x27;).textContent=&#x27;The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;&quot;
+      ],
+      &quot;forms&quot;: 0
+    },
+    &quot;after&quot;: {
+      &quot;check_id&quot;: &quot;answerability.pricing&quot;,
+      &quot;status&quot;: &quot;pass&quot;,
+      &quot;supported_facts&quot;: [
+        &quot;a price and billing period, or an explicit route to a quote&quot;
+      ],
+      &quot;missing_facts&quot;: [],
+      &quot;hrefs&quot;: [
+        &quot;index.html&quot;,
+        &quot;contact.html&quot;
+      ],
+      &quot;scripts&quot;: [
+        &quot;&lt;script&gt;document.getElementById(&#x27;plan-details&#x27;).textContent=&#x27;The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;&quot;
+      ],
+      &quot;forms&quot;: 0
+    },
+    &quot;regressions&quot;: [],
+    &quot;outcome&quot;: &quot;improved&quot;
+  },
+  &quot;fixtures&quot;: {
+    &quot;before_html&quot;: &quot;&lt;!doctype html&gt;&lt;html lang=\&quot;en\&quot;&gt;&lt;head&gt;&lt;meta charset=\&quot;utf-8\&quot;&gt;&lt;meta name=\&quot;viewport\&quot; content=\&quot;width=device-width, initial-scale=1\&quot;&gt;&lt;title&gt;Orchard plans and pricing — fixture&lt;/title&gt;&lt;/head&gt;&lt;body&gt;\n&lt;nav aria-label=\&quot;Main\&quot;&gt;&lt;a href=\&quot;index.html\&quot;&gt;Home&lt;/a&gt;&lt;a href=\&quot;contact.html\&quot;&gt;Contact&lt;/a&gt;&lt;/nav&gt;&lt;main&gt;&lt;h1&gt;Plans and pricing&lt;/h1&gt;&lt;p&gt;Choose a subscription for your team.&lt;/p&gt;&lt;div id=\&quot;plan-details\&quot;&gt;&lt;/div&gt;&lt;/main&gt;\n&lt;script&gt;document.getElementById(&#x27;plan-details&#x27;).textContent=&#x27;The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;\n&lt;/body&gt;&lt;/html&gt;\n&quot;,
+    &quot;after_html&quot;: &quot;&lt;!doctype html&gt;&lt;html lang=\&quot;en\&quot;&gt;&lt;head&gt;&lt;meta charset=\&quot;utf-8\&quot;&gt;&lt;meta name=\&quot;viewport\&quot; content=\&quot;width=device-width, initial-scale=1\&quot;&gt;&lt;title&gt;Orchard plans and pricing — fixture&lt;/title&gt;&lt;/head&gt;&lt;body&gt;\n&lt;nav aria-label=\&quot;Main\&quot;&gt;&lt;a href=\&quot;index.html\&quot;&gt;Home&lt;/a&gt;&lt;a href=\&quot;contact.html\&quot;&gt;Contact&lt;/a&gt;&lt;/nav&gt;&lt;main&gt;&lt;h1&gt;Plans and pricing&lt;/h1&gt;&lt;p&gt;Choose a subscription for your team.&lt;/p&gt;&lt;div id=\&quot;plan-details\&quot;&gt;&lt;/div&gt;&lt;/main&gt;\n&lt;script&gt;document.getElementById(&#x27;plan-details&#x27;).textContent=&#x27;The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;\n\n&lt;section aria-label=\&quot;Pricing information\&quot;&gt;\n&lt;p&gt;The Orchard Starter plan costs $19 per month.&lt;/p&gt;\n&lt;/section&gt;\n&lt;/body&gt;&lt;/html&gt;\n&quot;,
+    &quot;before_sha256&quot;: &quot;8d613f5f9a2d5385cbce7b7114516701f6fa26dd126f61296e195b578e39b270&quot;,
+    &quot;after_sha256&quot;: &quot;5201e35c9f46fb9f7ca04cf3fdcad1a5c0e08639e8383d5f394f6957eedda8f8&quot;
+  },
+  &quot;limitations&quot;: [
+    &quot;Only the recorded raw-text fact test was repeated on local HTML. This does not verify live server rendering, robots rules, navigation, styling, or infrastructure.&quot;,
+    &quot;No deployment, search ranking, AI citation, conversion, or live website change is claimed.&quot;
+  ]
+}</pre></details><details><summary>Give the link an accessible name using its captured destination title.</summary><pre>{
+  &quot;id&quot;: &quot;fix-6729b281ed7cfef4&quot;,
+  &quot;label&quot;: &quot;Local simulation&quot;,
+  &quot;kind&quot;: &quot;link_accessible_name&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;finding_ids&quot;: [
+    &quot;finding-4c5869689c3e6f7f&quot;
+  ],
+  &quot;intent_ids&quot;: [],
+  &quot;source_url&quot;: &quot;https://fixture.test/index.html&quot;,
+  &quot;evidence_refs&quot;: [
+    &quot;ev-72109657374cd6ce4a5b1087&quot;
+  ],
+  &quot;summary&quot;: &quot;Give the link an accessible name using its captured destination title.&quot;,
+  &quot;proposed_diff&quot;: &quot;--- captured-link.html\n+++ proposed-link.html\n@@ -1 +1 @@\n-&lt;a href=\&quot;pricing.html\&quot;&gt;&lt;svg width=\&quot;20\&quot; height=\&quot;20\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;path d=\&quot;M0 10h20\&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;+&lt;a href=\&quot;pricing.html\&quot; aria-label=\&quot;Orchard plans and pricing — fixture\&quot;&gt;&lt;svg width=\&quot;20\&quot; height=\&quot;20\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;path d=\&quot;M0 10h20\&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&quot;,
+  &quot;source_offsets&quot;: {
+    &quot;start&quot;: 256,
+    &quot;end&quot;: 356
+  },
+  &quot;before&quot;: &quot;&lt;a href=\&quot;pricing.html\&quot;&gt;&lt;svg width=\&quot;20\&quot; height=\&quot;20\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;path d=\&quot;M0 10h20\&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&quot;,
+  &quot;after&quot;: &quot;&lt;a href=\&quot;pricing.html\&quot; aria-label=\&quot;Orchard plans and pricing — fixture\&quot;&gt;&lt;svg width=\&quot;20\&quot; height=\&quot;20\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;path d=\&quot;M0 10h20\&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&quot;,
+  &quot;assumptions&quot;: [
+    &quot;The owner confirms the destination title accurately describes this link&#x27;s purpose.&quot;,
+    &quot;The isolated fragment models this link&#x27;s accessible name only.&quot;
+  ],
+  &quot;test&quot;: {
+    &quot;id&quot;: &quot;engagement.link-accessible-name&quot;,
+    &quot;settings&quot;: {
+      &quot;parser&quot;: &quot;BeautifulSoup html.parser&quot;,
+      &quot;network&quot;: &quot;disabled; no networking API is called&quot;,
+      &quot;script_execution&quot;: &quot;disabled&quot;,
+      &quot;scope&quot;: &quot;captured anchor fragment&quot;
+    },
+    &quot;before&quot;: {
+      &quot;check_id&quot;: &quot;engagement.link-accessible-name&quot;,
+      &quot;status&quot;: &quot;fail&quot;,
+      &quot;links_tested&quot;: 1,
+      &quot;named_links&quot;: 0,
+      &quot;observed_names&quot;: [
+        &quot;&quot;
+      ],
+      &quot;hrefs&quot;: [
+        &quot;pricing.html&quot;
+      ],
+      &quot;forms&quot;: 0,
+      &quot;scripts&quot;: []
+    },
+    &quot;after&quot;: {
+      &quot;check_id&quot;: &quot;engagement.link-accessible-name&quot;,
+      &quot;status&quot;: &quot;pass&quot;,
+      &quot;links_tested&quot;: 1,
+      &quot;named_links&quot;: 1,
+      &quot;observed_names&quot;: [
+        &quot;Orchard plans and pricing — fixture&quot;
+      ],
+      &quot;hrefs&quot;: [
+        &quot;pricing.html&quot;
+      ],
+      &quot;forms&quot;: 0,
+      &quot;scripts&quot;: []
+    },
+    &quot;regressions&quot;: [],
+    &quot;outcome&quot;: &quot;improved&quot;
+  },
+  &quot;fixtures&quot;: {
+    &quot;before_html&quot;: &quot;&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta http-equiv=\&quot;Content-Security-Policy\&quot; content=\&quot;default-src &#x27;none&#x27;\&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;a href=\&quot;pricing.html\&quot;&gt;&lt;svg width=\&quot;20\&quot; height=\&quot;20\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;path d=\&quot;M0 10h20\&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&lt;/body&gt;&lt;/html&gt;&quot;,
+    &quot;after_html&quot;: &quot;&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta http-equiv=\&quot;Content-Security-Policy\&quot; content=\&quot;default-src &#x27;none&#x27;\&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;a href=\&quot;pricing.html\&quot; aria-label=\&quot;Orchard plans and pricing — fixture\&quot;&gt;&lt;svg width=\&quot;20\&quot; height=\&quot;20\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;path d=\&quot;M0 10h20\&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&lt;/body&gt;&lt;/html&gt;&quot;,
+    &quot;before_sha256&quot;: &quot;20cd31168a76d393f82be07163a35806d897608de03102cda3c000fd3d864ab2&quot;,
+    &quot;after_sha256&quot;: &quot;d073dff1484fc7c9e68f9d97b17405d734a187ae7d6717c87da17f8e70501238&quot;
+  },
+  &quot;limitations&quot;: [
+    &quot;This does not test live navigation, assistive technology, CSS visibility, keyboard focus, server rendering, robots rules, or conversion behavior.&quot;,
+    &quot;No live-site edit, publish, form submission, or external request is performed.&quot;
+  ]
+}</pre></details><h2>Owner recommendations</h2><details><summary>Make the pricing answer explicit where appropriate to this site&#x27;s business model.</summary><pre>{
+  &quot;id&quot;: &quot;recommendation-intent-pricing&quot;,
+  &quot;intent_ids&quot;: [
+    &quot;intent-pricing&quot;
+  ],
+  &quot;kind&quot;: &quot;owner_input&quot;,
+  &quot;summary&quot;: &quot;Make the pricing answer explicit where appropriate to this site&#x27;s business model.&quot;,
+  &quot;priority&quot;: &quot;medium&quot;,
+  &quot;mechanism&quot;: &quot;A concise source passage can supply the facts the tested intent could not retrieve.&quot;,
+  &quot;evidence_refs&quot;: [],
+  &quot;assumptions&quot;: [
+    &quot;The owner confirms this intent is relevant.&quot;,
+    &quot;Missing business facts require owner input; no prices, policies, or eligibility rules are invented.&quot;
+  ],
+  &quot;implementation&quot;: &quot;Review https://fixture.test/contact.html, https://fixture.test/index.html, https://fixture.test/pricing.html. Confirm with the owner: a price and billing period, or an explicit route to a quote. For public plans, state the verified plan name, amount, currency and billing interval together; if quote-based, give the actual route to request a quote. Link the authoritative answer from relevant navigation and rerun the pricing intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;verification&quot;: &quot;Repeat the recorded configurations; inspect exact supporting quotes.&quot;,
+  &quot;simulation_status&quot;: &quot;not_simulated&quot;,
+  &quot;reason&quot;: &quot;Unknown business facts cannot be credibly synthesized into a fix.&quot;,
+  &quot;explanation&quot;: {
+    &quot;title&quot;: &quot;Make the pricing answer explicit where appropriate to this site&#x27;s business model.&quot;,
+    &quot;meaning&quot;: &quot;&quot;
+  }
+}</pre></details><h2>Captured evidence</h2><p>Opening this file does not re-fetch the website. Hashes identify stored bytes, not claim truth.</p><details id='ev-72109657374cd6ce4a5b1087'><summary>raw_html · https://fixture.test/index.html</summary><p>Captured 2026-09-13T00:16:48.245061+00:00</p><p>SHA-256 <code>ace6c814b409f87facbdb6cd3d49f6d0cdbe4a322e30b089b92393966a0bcad3</code></p><pre>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;title&gt;Orchard Workspace — fixture&lt;/title&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;a href=&quot;index.html&quot;&gt;Orchard Workspace&lt;/a&gt;&lt;nav aria-label=&quot;Main&quot;&gt;&lt;a href=&quot;pricing.html&quot;&gt;&lt;svg width=&quot;20&quot; height=&quot;20&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M0 10h20&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;main&gt;&lt;h1&gt;Software for small teams&lt;/h1&gt;&lt;p&gt;Orchard provides workspace software for teams. Our subscription includes project planning.&lt;/p&gt;&lt;p&gt;Orchard integrates with Slack and GitHub.&lt;/p&gt;&lt;p&gt;Explore the plans using the navigation above.&lt;/p&gt;&lt;/main&gt;&lt;/body&gt;&lt;/html&gt;
+</pre></details><details id='ev-b8c15614946110a87898de76'><summary>raw_text · https://fixture.test/index.html</summary><p>Captured 2026-09-13T00:16:48.245061+00:00</p><p>SHA-256 <code>79eb11de7967438ac75f890e55c1427ec53f6c2e9213519a08aca9271ded837e</code></p><pre>Orchard Workspace — fixture Software for small teams Orchard provides workspace software for teams. Our subscription includes project planning. Orchard integrates with Slack and GitHub. Explore the plans using the navigation above.</pre></details><details id='ev-506cfea60e00ebb2df1fbaa4'><summary>rendered_html · https://fixture.test/index.html</summary><p>Captured 2026-09-13T00:16:48.245061+00:00</p><p>SHA-256 <code>61800c21197f250ec1c98985f52e36e4c82d573bff2c81121479b136f6a27c04</code></p><pre>&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; img-src data:; connect-src &#x27;none&#x27;; form-action &#x27;none&#x27;; frame-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;title&gt;Orchard Workspace — fixture&lt;/title&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;a href=&quot;index.html&quot;&gt;Orchard Workspace&lt;/a&gt;&lt;nav aria-label=&quot;Main&quot;&gt;&lt;a href=&quot;pricing.html&quot;&gt;&lt;svg width=&quot;20&quot; height=&quot;20&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M0 10h20&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;main&gt;&lt;h1&gt;Software for small teams&lt;/h1&gt;&lt;p&gt;Orchard provides workspace software for teams. Our subscription includes project planning.&lt;/p&gt;&lt;p&gt;Orchard integrates with Slack and GitHub.&lt;/p&gt;&lt;p&gt;Explore the plans using the navigation above.&lt;/p&gt;&lt;/main&gt;
+&lt;/body&gt;&lt;/html&gt;</pre></details><details id='ev-d43b1846964b8c7eae529e00'><summary>rendered_text · https://fixture.test/index.html</summary><p>Captured 2026-09-13T00:16:48.245061+00:00</p><p>SHA-256 <code>6f6475da62dc9ecbe0ba8b7c6610e78bf8bf2c91cc70676566c3d5cac41af126</code></p><pre>Orchard Workspace
+Contact
+Software for small teams
+
+Orchard provides workspace software for teams. Our subscription includes project planning.
+
+Orchard integrates with Slack and GitHub.
+
+Explore the plans using the navigation above.</pre></details><details id='ev-8863d2bad87cb8186e739c30'><summary>page_observation · https://fixture.test/index.html</summary><p>Captured 2026-09-13T00:16:48.245061+00:00</p><p>SHA-256 <code>28c11ae2ce5b7704f389dcb6b19f91fe8dd16e387e0d725d4279b26d5b3fcb0d</code></p><pre>{&quot;canonical_hint&quot;: null, &quot;content_type&quot;: &quot;text/html&quot;, &quot;crawl_depth&quot;: 0, &quot;discovery_path&quot;: [&quot;https://fixture.test/index.html&quot;], &quot;final_url&quot;: &quot;https://fixture.test/index.html&quot;, &quot;headings&quot;: [&quot;h1:Software for small teams&quot;], &quot;links&quot;: [{&quot;external&quot;: false, &quot;label&quot;: &quot;Orchard Workspace&quot;, &quot;link_index&quot;: 0, &quot;safe_to_follow&quot;: true, &quot;selector&quot;: null, &quot;url&quot;: &quot;https://fixture.test/index.html&quot;}, {&quot;external&quot;: false, &quot;label&quot;: &quot;&quot;, &quot;link_index&quot;: 1, &quot;safe_to_follow&quot;: true, &quot;selector&quot;: null, &quot;url&quot;: &quot;https://fixture.test/pricing.html&quot;}, {&quot;external&quot;: false, &quot;label&quot;: &quot;Contact&quot;, &quot;link_index&quot;: 2, &quot;safe_to_follow&quot;: true, &quot;selector&quot;: null, &quot;url&quot;: &quot;https://fixture.test/contact.html&quot;}], &quot;redirects&quot;: [], &quot;render_observations&quot;: {&quot;available&quot;: true, &quot;fields&quot;: [], &quot;horizontal_overflow&quot;: false, &quot;keyboard&quot;: {&quot;scope&quot;: &quot;First six Tab stops; no activation or form submission&quot;, &quot;status&quot;: &quot;observed&quot;, &quot;steps&quot;: [{&quot;href&quot;: &quot;index.html&quot;, &quot;label&quot;: &quot;Orchard Workspace&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;pricing.html&quot;, &quot;label&quot;: &quot;&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;contact.html&quot;, &quot;label&quot;: &quot;Contact&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: null, &quot;label&quot;: &quot;Orchard Workspace\nContact\nSoftware for small teams\n\nOrchard provides workspace software for teams. O&quot;, &quot;tag&quot;: &quot;body&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;index.html&quot;, &quot;label&quot;: &quot;Orchard Workspace&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;pricing.html&quot;, &quot;label&quot;: &quot;&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}]}, &quot;limitations&quot;: [&quot;Offline capture rendering executes captured inline scripts only; external scripts, styles, fonts, media, frames and network APIs are blocked. This is not a full live browser visit.&quot;], &quot;mobile&quot;: {&quot;horizontal_overflow&quot;: false, &quot;scope&quot;: &quot;390px offline capture; external CSS unavailable&quot;, &quot;width&quot;: 390}, &quot;overlays&quot;: [], &quot;profile&quot;: &quot;offline-captured-html&quot;, &quot;viewport&quot;: {&quot;height&quot;: 800, &quot;width&quot;: 1280}}, &quot;requested_url&quot;: &quot;https://fixture.test/index.html&quot;, &quot;status_code&quot;: 200, &quot;structured_data&quot;: []}</pre></details><details id='ev-576becf4deacd42745ff784f'><summary>screenshot · https://fixture.test/index.html</summary><p>Captured 2026-09-13T00:16:48.245061+00:00</p><p>SHA-256 <code>448cd5a10455b9d2541a8192734bfa6a3a4214f5b79b690f803866bb1b218bd8</code></p><img alt='Captured page paired with the extracted text artifacts' style='max-width:100%' src='data:image/jpeg;base64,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rjpWOK1rHER+UPQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/9k='></details><details id='ev-eb76a80b0ab93df2400a6e3a'><summary>raw_html · https://fixture.test/pricing.html</summary><p>Captured 2026-09-13T00:16:48.248601+00:00</p><p>SHA-256 <code>8d613f5f9a2d5385cbce7b7114516701f6fa26dd126f61296e195b578e39b270</code></p><pre>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;title&gt;Orchard plans and pricing — fixture&lt;/title&gt;&lt;/head&gt;&lt;body&gt;
+&lt;nav aria-label=&quot;Main&quot;&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/nav&gt;&lt;main&gt;&lt;h1&gt;Plans and pricing&lt;/h1&gt;&lt;p&gt;Choose a subscription for your team.&lt;/p&gt;&lt;div id=&quot;plan-details&quot;&gt;&lt;/div&gt;&lt;/main&gt;
+&lt;script&gt;document.getElementById(&#x27;plan-details&#x27;).textContent=&#x27;The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;
+</pre></details><details id='ev-4e2c29c1be81afc7f1e49ad0'><summary>raw_text · https://fixture.test/pricing.html</summary><p>Captured 2026-09-13T00:16:48.248601+00:00</p><p>SHA-256 <code>14cae00f2b559647892d438f9473756968570e37a56d47a41b9b796206ac5402</code></p><pre>Orchard plans and pricing — fixture Plans and pricing Choose a subscription for your team.</pre></details><details id='ev-37cff24b50f2534236a228fe'><summary>rendered_html · https://fixture.test/pricing.html</summary><p>Captured 2026-09-13T00:16:48.248601+00:00</p><p>SHA-256 <code>c9f0bf3726ae0909e99668015498eca84bdb43b9db4e9e9590c81b65ea5fb48f</code></p><pre>&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; img-src data:; connect-src &#x27;none&#x27;; form-action &#x27;none&#x27;; frame-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;title&gt;Orchard plans and pricing — fixture&lt;/title&gt;&lt;/head&gt;&lt;body&gt;
+&lt;nav aria-label=&quot;Main&quot;&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/nav&gt;&lt;main&gt;&lt;h1&gt;Plans and pricing&lt;/h1&gt;&lt;p&gt;Choose a subscription for your team.&lt;/p&gt;&lt;div id=&quot;plan-details&quot;&gt;The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.&lt;/div&gt;&lt;/main&gt;
+&lt;script&gt;document.getElementById(&#x27;plan-details&#x27;).textContent=&#x27;The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.&#x27;;&lt;/script&gt;
+
+&lt;/body&gt;&lt;/html&gt;</pre></details><details id='ev-395c18af8d94b9316dc10fc4'><summary>rendered_text · https://fixture.test/pricing.html</summary><p>Captured 2026-09-13T00:16:48.248601+00:00</p><p>SHA-256 <code>b661a0b68e3ba8f5862e812beb0f684bd6eafd6cafea12aedde75aaaa2a2a7c1</code></p><pre>HomeContact
+Plans and pricing
+
+Choose a subscription for your team.
+
+The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.</pre></details><details id='ev-8729541015feff054588c73e'><summary>page_observation · https://fixture.test/pricing.html</summary><p>Captured 2026-09-13T00:16:48.248601+00:00</p><p>SHA-256 <code>9ab9f69f3c54f073bef383376395b90eed8f405b1b424bd7b64733b333f535c1</code></p><pre>{&quot;canonical_hint&quot;: null, &quot;content_type&quot;: &quot;text/html&quot;, &quot;crawl_depth&quot;: 1, &quot;discovery_path&quot;: [&quot;https://fixture.test/index.html&quot;, &quot;https://fixture.test/pricing.html&quot;], &quot;final_url&quot;: &quot;https://fixture.test/pricing.html&quot;, &quot;headings&quot;: [&quot;h1:Plans and pricing&quot;], &quot;links&quot;: [{&quot;external&quot;: false, &quot;label&quot;: &quot;Home&quot;, &quot;link_index&quot;: 0, &quot;safe_to_follow&quot;: true, &quot;selector&quot;: null, &quot;url&quot;: &quot;https://fixture.test/index.html&quot;}, {&quot;external&quot;: false, &quot;label&quot;: &quot;Contact&quot;, &quot;link_index&quot;: 1, &quot;safe_to_follow&quot;: true, &quot;selector&quot;: null, &quot;url&quot;: &quot;https://fixture.test/contact.html&quot;}], &quot;redirects&quot;: [], &quot;render_observations&quot;: {&quot;available&quot;: true, &quot;fields&quot;: [], &quot;horizontal_overflow&quot;: false, &quot;keyboard&quot;: {&quot;scope&quot;: &quot;First six Tab stops; no activation or form submission&quot;, &quot;status&quot;: &quot;observed&quot;, &quot;steps&quot;: [{&quot;href&quot;: &quot;index.html&quot;, &quot;label&quot;: &quot;Home&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;contact.html&quot;, &quot;label&quot;: &quot;Contact&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: null, &quot;label&quot;: &quot;HomeContact\nPlans and pricing\n\nChoose a subscription for your team.\n\nThe Orchard Starter plan costs &quot;, &quot;tag&quot;: &quot;body&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;index.html&quot;, &quot;label&quot;: &quot;Home&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;contact.html&quot;, &quot;label&quot;: &quot;Contact&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: null, &quot;label&quot;: &quot;HomeContact\nPlans and pricing\n\nChoose a subscription for your team.\n\nThe Orchard Starter plan costs &quot;, &quot;tag&quot;: &quot;body&quot;, &quot;visible&quot;: true}]}, &quot;limitations&quot;: [&quot;Offline capture rendering executes captured inline scripts only; external scripts, styles, fonts, media, frames and network APIs are blocked. This is not a full live browser visit.&quot;], &quot;mobile&quot;: {&quot;horizontal_overflow&quot;: false, &quot;scope&quot;: &quot;390px offline capture; external CSS unavailable&quot;, &quot;width&quot;: 390}, &quot;overlays&quot;: [], &quot;profile&quot;: &quot;offline-captured-html&quot;, &quot;viewport&quot;: {&quot;height&quot;: 800, &quot;width&quot;: 1280}}, &quot;requested_url&quot;: &quot;https://fixture.test/pricing.html&quot;, &quot;status_code&quot;: 200, &quot;structured_data&quot;: []}</pre></details><details id='ev-2480578cf0354beb539526e8'><summary>screenshot · https://fixture.test/pricing.html</summary><p>Captured 2026-09-13T00:16:48.248601+00:00</p><p>SHA-256 <code>44ca2b14847fed243e998e99a2e041d8b7a572f8fabfbf0b11e7ea23893f3987</code></p><img alt='Captured page paired with the extracted text artifacts' style='max-width:100%' src='data:image/jpeg;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/9k='></details><details id='ev-c71e0c86109679d796325203'><summary>raw_html · https://fixture.test/contact.html</summary><p>Captured 2026-09-13T00:16:48.250776+00:00</p><p>SHA-256 <code>646d3a79664a08d20501870f272b784a8cebe99353e7afc486cae607f973e83b</code></p><pre>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Contact Orchard — fixture&lt;/title&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;nav&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;a href=&quot;pricing.html&quot;&gt;Pricing&lt;/a&gt;&lt;/nav&gt;&lt;main&gt;&lt;h1&gt;Contact Orchard&lt;/h1&gt;&lt;p&gt;Email support@orchard.example for help with our software.&lt;/p&gt;&lt;p&gt;Orchard support is available Monday to Friday.&lt;/p&gt;&lt;/main&gt;&lt;/body&gt;&lt;/html&gt;
+</pre></details><details id='ev-71653bce50ce07c97a8c9537'><summary>raw_text · https://fixture.test/contact.html</summary><p>Captured 2026-09-13T00:16:48.250776+00:00</p><p>SHA-256 <code>1402ba10d52d4e05b6978b5f081085a42823c3c33c772f8e06e7ef123d47f035</code></p><pre>Contact Orchard — fixture Contact Orchard Email support@orchard.example for help with our software. Orchard support is available Monday to Friday.</pre></details><details id='ev-71446df55a2aea08e277f237'><summary>rendered_html · https://fixture.test/contact.html</summary><p>Captured 2026-09-13T00:16:48.250776+00:00</p><p>SHA-256 <code>8cec40a6d7f1977e0f3c3ac24bcd21b98192d939cc93b138a52cbc78a88bd21b</code></p><pre>&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; img-src data:; connect-src &#x27;none&#x27;; form-action &#x27;none&#x27;; frame-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Contact Orchard — fixture&lt;/title&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;nav&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;a href=&quot;pricing.html&quot;&gt;Pricing&lt;/a&gt;&lt;/nav&gt;&lt;main&gt;&lt;h1&gt;Contact Orchard&lt;/h1&gt;&lt;p&gt;Email support@orchard.example for help with our software.&lt;/p&gt;&lt;p&gt;Orchard support is available Monday to Friday.&lt;/p&gt;&lt;/main&gt;
+&lt;/body&gt;&lt;/html&gt;</pre></details><details id='ev-758120a22d2ec63b55c6701d'><summary>rendered_text · https://fixture.test/contact.html</summary><p>Captured 2026-09-13T00:16:48.250776+00:00</p><p>SHA-256 <code>be3a2b5ea09c65939df03ddc7476abcbe4701e84668a54e7a98eb93a6fc83dfe</code></p><pre>HomePricing
+Contact Orchard
+
+Email support@orchard.example for help with our software.
+
+Orchard support is available Monday to Friday.</pre></details><details id='ev-b8e90cb12689011bf5367765'><summary>page_observation · https://fixture.test/contact.html</summary><p>Captured 2026-09-13T00:16:48.250776+00:00</p><p>SHA-256 <code>ad4e20099e25cb5f056091abd1923a0713f0c6aab3c8ddf4f380c65d79991657</code></p><pre>{&quot;canonical_hint&quot;: null, &quot;content_type&quot;: &quot;text/html&quot;, &quot;crawl_depth&quot;: 1, &quot;discovery_path&quot;: [&quot;https://fixture.test/index.html&quot;, &quot;https://fixture.test/contact.html&quot;], &quot;final_url&quot;: &quot;https://fixture.test/contact.html&quot;, &quot;headings&quot;: [&quot;h1:Contact Orchard&quot;], &quot;links&quot;: [{&quot;external&quot;: false, &quot;label&quot;: &quot;Home&quot;, &quot;link_index&quot;: 0, &quot;safe_to_follow&quot;: true, &quot;selector&quot;: null, &quot;url&quot;: &quot;https://fixture.test/index.html&quot;}, {&quot;external&quot;: false, &quot;label&quot;: &quot;Pricing&quot;, &quot;link_index&quot;: 1, &quot;safe_to_follow&quot;: true, &quot;selector&quot;: null, &quot;url&quot;: &quot;https://fixture.test/pricing.html&quot;}], &quot;redirects&quot;: [], &quot;render_observations&quot;: {&quot;available&quot;: true, &quot;fields&quot;: [], &quot;horizontal_overflow&quot;: false, &quot;keyboard&quot;: {&quot;scope&quot;: &quot;First six Tab stops; no activation or form submission&quot;, &quot;status&quot;: &quot;observed&quot;, &quot;steps&quot;: [{&quot;href&quot;: &quot;index.html&quot;, &quot;label&quot;: &quot;Home&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;pricing.html&quot;, &quot;label&quot;: &quot;Pricing&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: null, &quot;label&quot;: &quot;HomePricing\nContact Orchard\n\nEmail support@orchard.example for help with our software.\n\nOrchard supp&quot;, &quot;tag&quot;: &quot;body&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;index.html&quot;, &quot;label&quot;: &quot;Home&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: &quot;pricing.html&quot;, &quot;label&quot;: &quot;Pricing&quot;, &quot;tag&quot;: &quot;a&quot;, &quot;visible&quot;: true}, {&quot;href&quot;: null, &quot;label&quot;: &quot;HomePricing\nContact Orchard\n\nEmail support@orchard.example for help with our software.\n\nOrchard supp&quot;, &quot;tag&quot;: &quot;body&quot;, &quot;visible&quot;: true}]}, &quot;limitations&quot;: [&quot;Offline capture rendering executes captured inline scripts only; external scripts, styles, fonts, media, frames and network APIs are blocked. This is not a full live browser visit.&quot;], &quot;mobile&quot;: {&quot;horizontal_overflow&quot;: false, &quot;scope&quot;: &quot;390px offline capture; external CSS unavailable&quot;, &quot;width&quot;: 390}, &quot;overlays&quot;: [], &quot;profile&quot;: &quot;offline-captured-html&quot;, &quot;viewport&quot;: {&quot;height&quot;: 800, &quot;width&quot;: 1280}}, &quot;requested_url&quot;: &quot;https://fixture.test/contact.html&quot;, &quot;status_code&quot;: 200, &quot;structured_data&quot;: []}</pre></details><details id='ev-362ac79c0e152928876fa2b8'><summary>screenshot · https://fixture.test/contact.html</summary><p>Captured 2026-09-13T00:16:48.250776+00:00</p><p>SHA-256 <code>52eaac38e6cb001f01755cbdce68bf35284cd2ec0089aa4c119da5a6c17b5644</code></p><img alt='Captured page paired with the extracted text artifacts' style='max-width:100%' src='data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAMgBQADASIAAhEBAxEB/8QAGwABAAIDAQEAAAAAAAAAAAAAAAQFAgMGAQf/xABDEAEAAgIBAwIDBwEGAwUHBQAAAQIDBBEFEiETMQZBURQVImFxgZEHMlWTobHRI1KyNEJzwfAWMzU2YnLhJFN0kvH/xAAYAQEBAQEBAAAAAAAAAAAAAAAAAQIDBP/EACsRAQEAAQMDAwIGAwEAAAAAAAABEQIhMUFR8ANhoUKREhMycbHRIoHhwf/aAAwDAQACEQMRAD8A7gELQ3MmztbuK8ViuvlileI8zHbE+f5amm2W9hNFdp9Ui+ps7G5bHiphz3x8xz7RPEfukYOo62xXJOPJP/Cjm9bUtW1Y+vExErfT1TOxlJEHH1nQydk12I4vXuraa2is+OfEzHHP5e7frb2vt+pGG8zOOeL1tWazX9YmIkvp6pzEy3iJh6rp58tceLNzNpmKzNLRW8x9LTHE/tKFbf6hfJ1C2C2rFNO/EUvjtzeO2J/td3j+FnparcXb91yuBAxdZ1bYNe+S1qZNjFGWuOKzaZj8uI8s8e9E7exXJkxVxYsdMnmLVtWJ55m3Pj5f7pfT1TmJlMETH1LBsY7zr3nmtJvE3x2rEx9Y5jzH6NeHq2CMGv8AaM1ZzZsUZIjFS0xaP/pjjn9vc/L19jKeI0dS1J052/Wr6EeJtMT788cce/PPyNfqOts5/RxZJ9Xt75palqzEfnEx4T8GrsuUkBkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFNpdMwZ+odSybmljyd2eOy2bFE8x2x7TMey5Q/ufpn93an+BX/Z19PX+GXfGUqmxaOfFoc49a/bg6hbL6MV4m1In/ALsfP6x+iXNcm71HY2seDLjw11LYonJSaWyWmefFZ8+P/NO+5+mf3dqf4Ff9j7n6Z/d2p/gV/wBna+tpu/n8mFbOpf7o6Nj9C/OLLim9eyeacRPMzHyb9jUzZ+p9QrSLUjNp1pXJxPHdzb5/ul/c/TP7u1P8Cv8Asfc/TP7u1P8AAr/sn52nv8e+e6SYVenrzkxamvs5OpRfBak+lOGkUrNf/rinHH78tut0rHtbvU53MWb075o7Y9S9K3jtj5RMRKf9z9M/u7U/wK/7H3P0z+7tT/Ar/st9ab4tnn7mGi2t2/EGtemKYxY9W1YtFfw1nmOI/hE6lo7G1s9Trix2nvxYezmOIv2zMzXn/wBe6y+5+mf3dqf4Ff8AY+5+mf3dqf4Ff9mdPq6dNlz8e+e64Y13I29XLSmvsUt6U8xkxWrxPHt59/25QOl6uWm3022TDevp6PbM2rMdtua+J+krH7n6Z/d2p/gV/wBj7n6Z/d2p/gV/2Sepo0yyZ387piqq+rsVjNljBktXF1H1/Tivm9OI8xHz+v7N+tnjZ+KJyVxZKV+ycc5KTWZ/F9J8x+6xp03Tx4r48WtixVycd3pVikzx7eY4e6uhr6dr2w0nvyf2r3vN7W/WZmZavrabL3Mef7ykAPK0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4b47+Ic+PZ+7NPJbHWtYnNas8TMz/3efpwlqyOwzdT0de/Zn3dbFb/lvlrE/wCct2HNiz078OSmSv8AzUtEx/k4fo3wFTY06Z+o7GSl8kRaMeLiO2J+szE+Vv0b4RjovVq7evt2yYu2a2pevE+fzj3ax3Zz2dIKLr3xXpdFyxgtW2fY45nHSYjt/WfkqcH9RcFskRn6fkx05/tUyRaf44hJursxHwbuHa0Y29a8ZcVqzasx8/ycvpf1B182W8bWnOvjrSbd0Ze+Zn5REcQex7uwHHYf6ia19iK5tHJjxTPHfF4tMR9eOP8AzWPxZ1yvTuk0nHijPTcralbRft4ia+/tPPuXaZJvcOgHyT4b659w7uTY+z+v307O3v7ePMTz7T9He6vxTjzfDuTq2XVtSuO/Z6db90z5iPfiPqC+HEz/AFGp3eOmWmv1nN5/6V70D4m0+uTbHirfFnpHM47/ADj6xPzBciB1jrOp0XV9bbtP4vFKV82tP5OYt/UbH38V6baa/Wc3E/xwDthy3WvimkfDmHZxatrV3q3x8Wv2zTxMc+08uN+G+ufcO7k2Ps/r99Ozt7+3jzE8+0/Q64OmX1sVvw91j776d9r9D0PxzXt7+72/PiFlM8RzPtBdh5a1aVm1pitY95meIhFjq3Tpv2Rv6k3/AOWM1ef9Xzvq/Utz4o65XTwZJjBbJ2YsfPFeP+af9V7f+net9lmMe7m+0cf2rVjtmf09/wDM6ZOuHZRMTETE8xPzgfNfhbrO10brNenbV7Tgtk9K+O08xS3PHMfu6z4m+JvuDJgp9k+0etEzz6nbxx+0nuey+HIbH9QdXFhxTi1LZctqxa9fU4rSfpzx5/hd7vxBqdP6Vh3dvmvrUi1MVfNpmY54j/cFo17Oxi1NfJnz27MWOvda3EzxH7ONt/UbH38V6baa/Wc3E/xwud7qFOq/Bu1uYqWpXJgv+G3vHHhLxlZzhO6Z1vp/Vr3robHq2xxE2jstXiP3iE98x+D+tavRJ3c+13TNqVilKx5tPMuh6f8AH+rtbdMOzqX163t2xk7+6I/XxHDWOzLrRD6t1LH0np2Tcy0temPj8NPeeZ4crP8AUand46Zaa/Wc3n/pRXbCm6B8TafXJtjxVviz0jmcd/nH1ifm1fE3xN9wZMFPsn2j1omefU7eOP2kuxN18OQ2P6g6uLDinFqWy5bVi16+pxWk/Tnjz/C46j8SanTema+3sxbv2KRamGk82nmOf4jn3BbXtFKWvaeK1jmZV3T/AIh6X1PZ+z6W16uXtm3b6dq+I/WFBg+PdXbjJh2dW+tF6zFb9/fHPHz8Rwpf6ff/ADFP/g2/8ib0u0fSwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHyv4xx2wfFOzbJE8Wmt4/OOIfVFJ8S/DeHruKtov6WzjjimTjmJj6T+ScXK+y21M2PY1MWbDaLY70i1Zj6cNr5/q9I+LukRbBoW5w/LtyUmv7Rf2/hcdA6X16vVa7nWNrvx1paIxzk58z+UeGuWeI5LQpXf+NK13Y7oybNu+LfPzPh1/x9q69vh6ctqVjJivX05iOJjmeJhD+Ifg3Psb9t/pOWtMtrd9sdp7eLfWsoWx0L4q612Yep5K1xUnmJvenH68V95/VnnTI19VqX/T/Je3ROoY7TM0pbmv5TNfP/AJKH4J1MW38R4oz0i9cdbZIrMcxMx7O/6V0bF0jpFtPXmb2mJm158Te0w5r4P+HeqdM639o3dX0sXp2r3epWfM8fSWvqZ+lH/qRhx03tPJWkRa+O0WmI9+J8f6uj0Jm3wPSZnmfsc/8ATKv+OOidQ6tn1LaGv6sY62i099a8czH1mF30nRvj+HcGltV7L+h6d68xPHjj5M4/wsa+qVxn9OP/AI1sf+BP/VDr/ibq+v0jp0ZNjBGxN7dtMU8cWn38/o5DD8MfEfRd62XpfbeeJrGSl6eY/OLLrqHQ+p9c+G8FOoXivUsV7W4t28W9/H4fHtwtuZskmLuianXPiHq2tN9Lo+nk1pmY/HHET/No5Ufwha+P4t144ikza9bVr7R4nwteldD+KcWH7DGb7HqWme6e+lpiJ9+OOZ/0Y/D3wv1Tp/xFg2M2t26+O9v+JOSk+OJiJ4ieVn6kvCJ/ULJe/wAQRS0z2UxV7Y/Xnl3fSdHU1+k4MWDFj9K2Osz+GJ7+Y95+qu+K/hmOuUplwXrj2sccRNva8fSVBqdP+M9HB9l1ptXDHiP+JjmIj8pnzCTjC3nLsd7XxavRNvFr4648cYckxWscRHMTLiP6cf8AxrY/8Cf+qHZdI6fnxdBrp9Qv35rVtGS3d3f2pn5/u43D8MfEfRd62XpfbeeJrGSl6eY/OLE21F30vorDNWb4MlY97VmI/hD6H94fdeP73/7XzPf/AGfr4/s+PZPLOhK+U/Cd66vxTqxn/Dxe1J5+UzEx/q+rOQ+JPgu29tX3Om5KY8t55vjv4iZ+sT8pQLdO+M8uD7JfJf0ZjtmZy08x+vPcZzDG6l3Zje+L8n2b8UZNrisx8/xe68/qX/2jR/8Asv8A6ws/hf4PjpOaNvdyVy7MR+CtP7NPz5+ctfxx0TqHVs2pbQ1/VjHW0W/HWvHMx9ZhLMSRZc21Y/CHT9fX+Hta9cVJvmp33tNfNufq5D+oF7ff1cXHGPHhrFKx7RH5O96FrZdToupr7FezLjxxW1eYnif2VvxX8Mx1ylMuC9ce1jjiJt7Xj6SurlNPCx6To6mv0nBiwYsfpWx1mfwxPfzHvP1aOua+LV+GN7Fr4648cYbzFaxxEc+XLanT/jPRwfZdabVwx4j/AImOYiPymfMOip03er8H5dHNPrbl8V4n8fPdaZmfef1NW8tNO1kcx/TrUxZ+qZ82WkWthxx2cxzxMz7ovx7iph+I7TjrFe/HW08RxzPnz/k6D4H6J1DpOxtW39f0q5KVis99bczz+Uyi/GPw91TqfWvtGlq+ri9Kte71K18xz9ZLzCdV71vrGv0nomHNs4I2JyRWK4rccWnjnmeVJqdc+Iera030uj6eTWmZj8ccRP8ANo5W/wASdAy9Y6Ngw4rRTYwRE1i0+J8cTHKh6V0P4pxYfsMZvsepaZ7p76WmIn3445n/AEObSbSKr4QtfH8W68cRSZtetq19o8T4W39S/wDtGj/9l/8AWGHw98L9U6f8RYNjNrduvjvb/iTkpPjiYieInlZfHHROodWzaltDX9WMdbRb8da8czH1mC8RZzVj8IdP19f4e1r1xUm+anfe01825+rkP6gWt9/VxcduPHhrFKx7RHl3vQtbLqdF1NfYr2ZceOK2rzE8T+yp+L/hm3WqU2NW1a7WKO3i3iL1+nPyk1cpp4TbdO0v/Zj7P6WP0Ps/PtHv28936/Plxf8AT3/5in/wbf8AksNLofxPm056ftbE6+lWvHb3Vta0f8sTHnj9Z4Z/B3w91TpnWvX3dX0sXpWr3epW3mePpKz9VqfTI7gBFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARM3VunYMtsebf1ceSvi1L5qxMfrEyCWPMeSmXHXJjtW9LRzW1Z5iY+sS9ABjky48UROXJWkWmKxNp45mfaP1BkMaZceSbxjyVvNJ7bRWee2fpP0lkAAAAAAAAAAAAAMaZceSbxjvW80nttFZ57Z+k/myAAAGNcuO+S+OuStr047qxPmvPtzHyZAAAAAAADGuXHbLbHXJWclIibVifMRPtzDIAY5MlMWOb5b1pSscza08RH7vMGfFs4oy6+WmXHb2vS0Wif3gGYAAxplx5JvGO9bzSe20Vnntn6T+bIAY5MuPFETlyVpFpisTaeOZn2j9WQAAAxyZceKInLkrSLTFYm08czPtH6srWitZtaYisRzMz7QAPMd6ZaVvjtW9LRzW1Z5iY/J6AAAAAAANVNvXvsW16bGK2asc2xxeJtEfnHu2gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKDpt9yvUurRq4NfJX7T5nLntSYntj5RSV+ro6ROPZ2M2vv7WCdi/fetIxzHPHHjupM/I6jTs593J1vX08eeNel9a2TJ2RFpi0TEeJmPz+cfsh/bepT0vc2p2oi+jkvTiMdeM0VnzNvHjmPpwuaaFK7mPavlyZM1MU4ubcfiiZieZiIjz4+TX904PsW3q9+Ts2rXteeY5ibe/Hg8+RH39y182HDrZdyM9sfqelrUxT+GfnabxxH8whfeOxs9H18meK+rXerht3UrPPF+OePMRP6fsts3S8eTPjzY8+fBlpj9KbY5j8VfpPMT/MeWrF0PVxaddalsvp1z+vHNome7nnjnj2Ovnf+jp52YdE/wC1dV//AJc/9NWjf6hm1+pZabezm0taO30clcMWx38ee60xPHn9Fpq6ePUybF8c2mc+T1Ld0+08RHj8vDVt9N+1zkrfa2a4cscXw1mvbaP3iZj9pg7Hdr09vLl6tvYbZItixUxWxxER45ieZVmHqW/sa3SOzZit9rLkrkvNKzzEd3Hjj8lrk6RhtnjLiy5sE+nGK1cVoiL1j2ieYn+Y4lCzdCjHPS9fW9T0NXJe0374i1OYnif5n6A073Ud3QwdUwTserl18Nc2LNalYniZ44mIjj5fRKvsbmjuaU59n7Rj2pml6dlY7LdvMTXjzx4+fLzqHRp+6d/HgnJs7W1WItfLaO63HtHyiIhK1+k48exizZM2fNOGvbipktE1x8xxPHEef1nkFX94b/3PHWftMdnd3fZeyvb2d3HHPHPdx8+f2TKZtza67ta9dm2HWxY8d4itKzbmefHMxPjwz+4Nb/3fq5/svf6n2Xuj0+eefpzxz5454TcWnjxbufarNu/NWtbRM+I7eeOP5BS9MjJq5Or7VtrPamHYvaccxTi/FYnz+Hn+JhrnVy7mf08mPW2diuGubLfapN68254pSOYisRx7reOlY67GxkrnzRj2JmcuD8M0tMxxz7cx+0q3LobmLJWs49rJ24/SjPqZcdbXp8ovF/n+cf5J0Vr6b1LJqaPrXjnHfUts1xczMY7VniaxM+eJ5j/Nvja39THobWxtevTayUpkw9lYrXv9u2Yjnx+cyk9H6Vj1tLszYsnNqen25skXmKfKviIj5/8A5llg6JgxZME2z7GbHrzzhxZLRNcc/LjxzPHy5mWurPRq6fm3Nrd3py7Nq4NbYmtKUpXm0RETxMzHt5/X83vScm51HXx799uaUy2m1deuOs1ivPHEzxzz+fP7J2rp49S+xbHNpnPknJbun2mYiPH5eGjX6TTWyzOvs7GPDN+/7PFo7OfeePHMRz8onhIqqwRuV++s2ts+j6Oxe9YikW75isTxPPy/ThKz9Qvs01Y18u5XYy4Iyzi1aYp4ifnM5I49/wA4T8fTsWPHt0i1+Nu1rX5mPEzHE8ePyavubFWcFsOfYw3xYow99LRzekfKeYn+Y4Jx9hWfe2/k6Jiy0tFNn7ZGvabVjzHdx5iOY/if0TdvJt4trT0MW5fv2Jve+e1Kd1a1iPFY44+fziWzF0PVw6lNalsvp0z/AGiObRM93PPHPHskb2hj3fSta+TFlw27seXFMRas/P3iY4/KYBX9Grlp1zqtc2SMlo9KO/jiZjtn3j6nU+o5a9Wpo48ufBSMXq3yYNect55niIiIraIj85hKxdGxYY25psbMZNuIjJl74i0TEccxPHiWzY6ZTNfFlrmzYc+KvZGbHaO6Y+k8xMT+8AgU3N/L0jPli9sWbVyTMXzYfTjNSPPmLR45jxzHHmGGj1e+503Z6pnz219S34cWPHFbXpxPHPtPNpn5LDN0umzq119jY2MtIvF791o/4nHyniPb8o4Y5ei6uWdnmclabMR346zxXuj2tHjxPt/AIejvblOsYtXY+0ziz4rXr9qrii0TXj27J9vPziEWvUOp16LPUp2ovamaa+jOOsVvXv7fM8c8/ot8PSMePex7mTY2M2fHSaRbJNfMT+UREfwfc+v91zod+X0pt388x3c93d9PqDThzbet1nFq59j18efDbJHNIr2WrMeI4+Xn58z+avxbvUp6Hl6nbciZwXvPpenXtvWtpjiZ4554j5cL3Jp48m9i25m3qYqWpWInxMTxzz/Cp6d0CZ6fGHcvnpW2W18mvW8dl/xTMc+8+3HiJgGja6jbR3Oq7mKnN/QwdsTEz5tzEcxH6pWlu7Vd/BinLt7WLLExktm07YoxzEcxMT2xHE+3E8p+TpWtly7N8sWvGzSuO9JnxxXnjj5x7vdXRtr3rNt3azVrHFaZbV4j+IiZ/eZBB+KsdsnTcfbmvjj18UTFYrPPN49+Yn2ZZMm1k6nTpuHcyY4x4PVyZ+yk3vzPER7dsfwn72nj3sEYss2isXrfms+eazzH+jXt9Nx7OxTYrlza+xSs1jLhmImaz8p5iYmP2J59hU5eq7/3dNaZKfasW9XWtk7I4vHMeePl4n5L7Xx3xY+3Lnvmtzz3Xisft4iPCHXo2tXUx69ZyRWmaM827ubXvE882mfflYA5vBG5X76za2z6Po7F71iKRbvmKxPE8/L9OGzN1nLsbOrhpkza9L61di98GvOa3M+0RHbbiPfzMLXH07Fjx7dItfjbta1+ZjxMxxPHj8mu3R8PZr+jmzYcuvjjHTNjmO6a/SeYmJ9voT+v4FVs7WfZ6bh+01yd2Pfx0rfJinHOSvdHFu2Yjj/8N+LL1HbydTnHu+lGtmtXFWMdZ54rE8W5j2/z/NY5OmUza+PFmz58k0y1y99rRzMxPMfLjj8oiEDX6LkyZuozmy59euxnmeMV4/4lOI9/fj5+3Enn8Hn8rHpu1O/0zBs8dls2OLcR8pmHP265vRi1YjLE5Ne9p3Z7Y81reK/Tx78+Po6jDipgw0xYqxWlIitax8ohAjoWpGXfyf8AEmd6vbkiZjiI4/7vjx9S85Jwrs+9n2Nac82rbFPUaY8UWpWYikWiJmOY+vPn3eaOvkiOtXnbzTWubJE45inbb8EeZ/Dz/Ex7LOnRtbH07W0q2yelr3res8x3TMTz58fVl91Urn2MlNjPSmzzOTFHb2zMxxz5rzH8pZtZ50WXfz3VWjm3NLpnSM07HdizTjxWwdkdsRaPExPvz+/C261u36f0zLnxRE5I4rTu9uZmIiZ/kt0vDbT1dabZOzVtS1J5jmZr7c+Ejb1sW5rX19ivfjyRxaGruzNsK2ubb0Op6mvsbU7WPai0c2pWs0tWOfHbEeP1/lHnqe3Hwpfd9b/9RFpiL9sf/uce3HHssdbpOPBs02MufPs5cdZpjnNaJ7In344iP5ny0Zvh7WzYcuCc+zXXyX9T0a3jtrbnnmPHPv8AKZ4RWNMu5s9d2tau1bFr4ceO0dlKzbmefnMT48JnVcuzh6dlyaVJvnrEcREczxz54j5zxz4Z4tLHi3c+1WbTfNWtbRM+I7eeOP5bc+L1sU09S+OZ9rUniYOgop6z6HTdnLg3b7OenbX09jFGO+O1p48xEV8efp8vdI9Tc0upautn3LbFNut6900rW2O8RzzHEccfrykT0XXyRmnbvl2r5qRjtfLMRPbE8xEdsREefPsy1uk48GzTYy58+zlx1mmO2a0T2RPvxxEfzPkHOzrZI+FOpXnczzHq5eazWnE8X9/7PPn9f04W+xsZ+lZdK2bbyZtbJNq5Jy1pExPbzX+zWPpP8plek68dPz6Uze2LPa9rczHPNp5njw17fRce902dLc2djNTui0Xnsi0cfLxWI/y+Yf8AVRpdY6hlxYtfNl4282zjmsxSPGK0d3tx8oiYbup9S2MddvY6fm3MldaZ7v8Ah4fRrMe9eZ4tP7TK0npGtPVMXUPxxmxY/SrETHbx+n18tOx0HXz02cU59imDZmbXw0tEV7p959uf254/IvsT3asu1ubHV9XXwZ/Qw5dWct+2tZmJ5j25j82nY6jnv1PY1a7O1hpq1rXuw6k5rZLTHPNpisxEfl4WuPp+LHt4tiLX78WH0YiZjjt5ifp7+GGx0yuXanZw7GfWzWrFb2wzX8cR7cxaJj9+AjLpWxm2un4suzitiyzzFq2pNfMTxzxPmOfdLRp0+Y14+0bEejbu5i//ALz8rfWPPskgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKrBn2eqbGzODZtra+DJOKvp0rNr2j3mZtE+PlxwtVPr4tvpW1tVw6l9rWz5JzUnHekWpafeJi0x45+cA9w9YnW1t/7f+LJoWiMlsVeO+sxzExEz48Sk36tix6k7OXDnx45mIx81juyzPtFYief54VuXpW3m6V1O+THX7ZvTE+lW0cViOIivPtzwn9W082fX1r61a2zauWuWuO08RfjxMc/LxJ/waup9Sz4+i7exjw5tTLipzX1a1n9/EzCRr9Vx5tnHr3xZsVstJvjtkrEVyRHvx5/ynhH6lXb6l0XbwxpXw5L0iKUyXpzafn7TMf5tu5qZsnUem5cdPwYO/vtzH4ea8R+vkGWXqv2fJWNrT2cOO14pGa3ZNOZniP7NpmOfzh7fquOOoZNLHgz5c+OtbTFIrxxPz5mYUOXou1fSpjnp1L7lc1b5Nu9qTN4i/PNZmefb5TwvNXVy4+ub2zenGPLjx1pbmPPHPP+oNO/1quPDuRr4s9vs9bRbPWkTSl+PbzPM8ePaJhO6dmvm6brZstub3xVtaeOOZmPKpvqb+tq9R0sGr61di2S+LL31iI7/eLRM88x/wCuFt07FfB03WxZK8ZKYq1tXn2mIJx9i8/dq1OqV3JrOLW2PQvz2Z5rHZb/AD5j94Y/fGv90z1Hsy+jEzHbxHd/a7fr9fzQNbp+xh38NtLXz6WKLzOels1bYbx557a8zMTzx8oaM+h1KvRM3TMWp3cZJmuX1K9tqzfu8Rzzz+oLXN1jHj3cupj1tjPmxUre1cdY9p/OZhjfrurXFqZKVy5I27TXHFK+e6PeJj5T8kOmXYwfEnULYNadiPRxRNa2rW0T5495iOEW2ps6GTpFZpS+xbYzZb44t45tEzMRP7h58LmnWdb0dm+euTXtrecuPLEd1Yn2nxMxPP5PdbquPPs118mvn1st69+OM1YjviPfjiZ/ifKt2ulbfUvt+xfHGtky1x1w472iZ/BPdzaY5jzP6pNcO5v9U09jY1Z1cerFpmLXrab2tHHjtmfH6/wDKnW42dPNn09TYyRji/NpisRFq8+PNo59vk39H3s3UNHFmz618Nr0rbmZr225j/u8WmeP14aelaObD0S+rmrGPJecvjmJ/tWnj2/Vt6JGfF07DrbOtkw3wY60mbWrMX4jjmOJn/PghWvL1Omrvbvr5sk48NMcxjjHHibcx4mJ5mZnj3TNXZtsd0X1c+vMfLLFfP6TWZhXZ9DJk3+o3y6kbGvnxYqxSbxHfxzz+kxz+TLo+rta+zl7o2MenNYjHh2csZL1t8+JiZ4jjjxzJCp21s5NeY9PTz7ETHMzimnj/wDtaP8AJor1nWth18sVyRTPl9HzXjsv58W+nmOEbqejkz9Ux5sun9u1YxdsYZtXil+f7UxaeJ8frKPqdGz/APs7s6eXFTDmtlvkxRSY7az3c1449o9gW1+oUjcyauPFly5ceKMlop28eZ4iOZmPMsNfqVcu3Grm18+tmms2rXLFfxRHvxNZmPmq8XTuo5uj7uTNWMXUNu0WtSLx4rHERXuj6xE/yy0+mXx9c1trB0zHpa9MV6347O+bTx79szz/ADIMtfqWfJfpsV2LZK58+WmSbY61m0V7uI4jnjjhOy9V+z5Kxtaezhx2vFIzW7JpzM8R/ZtMxz+cK7T6Zt4o6b34u30NjNe/4o/DFu7iffz7wh5ei7V9KmOenUvuVzVvk272pM3iL881mZ59vlPBCrSeqZsXW9zW9LNsVx48dqYsVa8xzzzPMzH5fP8ARlk6p6+x0u+pkn0Nm94vE18zxWfE8+0xMMZx7ur1zc28WnOfDlx4617b1i0zHP1mPHn/AP1o1uk7WL7um9Ym1M2XLn7bRxTvifEfX34Dz4TfvzXnm8Yc860X7J2e2PT554+vPHPjnjhO2bzTWy3rPFq0mYn9nPa3RrYNb7DsaW1sUiZiMlN21cVq88xzXvjj9IrLodik21cmOkczNJiI/ZLws5c/0nrm1Pw/nzbt4ybeOsWpPbEd/fH4PEfnPH7JHSOrZcfQ/tHVMts2aM1sP4KRze0W4iIiOGOl0C04+mZc+ScV9bFWubDERMXmvmvM8/KWFOlblOn45jHX18G9fYrjtaPx1m0+OflMxLV5Z6LPD1XFknPTJhzYM2CnqWxZYjumv1jiZif5atfruvn+zWjDsUxbXEYst6xFZtMc8e/PP7cfm0fZNvc3tjcy6868fZbYMWK1qza0z5mZ4mYj+S3T9n7n6VgjF/xNfJhtkr3R+GK+/wA/9Ei1s3+tVx4dyNfFnt9nraLZ60iaUvx7eZ5njx7RMN2Dezx07UyzqZ9q2TDW97YuyOJ4j5TaP8kG+pv62r1HSwavrV2LZL4svfWIjv8AeLRM88x/64Y26Zn79KdrS+2YcerXHOCbV4x5I95mJnifpz5J/X/pVjXrOtbBgzRXL2Zsvo8zXj07+Y4t9PMcN9d3HbqF9OtbzkpjjJa0RHbWJniI/VT6nSr4vhvb1dymPXtN8mSvbMdtPPNZjj2iPCT8M48t9C29tRH2jcn1LcfKvHFY/j/UGe11TYwdbpp49PJmx2wzk5pNItM8xHjm0eP82WfreDDfNxg2MuPXnjNlx1ia45+fPnmePnxEvNzDsYutYN3FrX2McYbYrVx2rE1mZiYn8Ux48In2XqGrr7+ng1IzV2sl7483fWK07/fuiZ58flE8p0XqvaXrkpW9Ji1bRzEx84c90nqEbcz9p65OPP696RrxOGOYi0xEcTXu8x+a80df7Jo4Nfu7vSx1pz9eI4ROg6ubT0LYtinZec2S3HMT4m0zHsvVno8wdYpva+XJrYditKReJyzWvFJrz8pnz7fJjr9XrGtpU7c+3sZ8MZOKUrFu3jzaY54j+XnTNLPr9Cya+TH25berxXmJ/tTMx5/eEbS0t3p2TT2K605p+yV18uOt6xakx5iY5niY9/mTz5W+fDf0rqeba1tzN6eXY7Nm1KY6xWtorHHjzMR4/OUivV8c02e/X2MebXp6l8Nqx3TXz5jieJ9p+aqjpm/bRzRlwRM33pz3wUyRHq45+XPP+vHsk9J6dfX6zs540MenrZMFaVpTt94meeYr8/8A1yefB58p9+p4K49S9e7J9rtEYopEczzHPM/lEJjmOla+xj3ty2KkbOPp3fi1McW7e6bfimOZ9uI4q6ak2tSs3r22mIma888T9AegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAxrix1yWyVpWMl4iLWiPM8e3Ml8WO96XvStrUnmtpjma/p9GQAAAAAAAAAAAAAAAAAAAAAADXn18OzSKbGHHlrE8xXJWLRz9fLZEcRxHiAAAAAAAAeXrW9JresWraOJiY5iYegMMOHFr4ox4MdMWOPatKxWI/aGYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//9k='></details><h2>Coverage and limitations</h2><ul><li>Raw text is an HTML extraction profile; external CSS visibility is not fully known</li><li>Synthetic local fixture, never a live brand measurement. The in-memory test transport cannot access the network.</li><li>Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.</li><li>Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.</li><li>English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.</li><li>Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.</li><li>A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.</li><li>Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.</li><li>External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.</li><li>Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.</li><li>Evidence hashes identify captured bytes, not the truth of a website&#x27;s claims.</li></ul><details><summary>Configuration, timings and provenance</summary><pre>{
+  &quot;configuration&quot;: {
+    &quot;url&quot;: &quot;https://fixture.test/index.html&quot;,
+    &quot;max_pages&quot;: 10,
+    &quot;render&quot;: true,
+    &quot;max_seconds&quot;: 60,
+    &quot;max_depth&quot;: 3,
+    &quot;site_type&quot;: &quot;saas&quot;
+  },
+  &quot;versions&quot;: {
+    &quot;python&quot;: &quot;3.12.14&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.35-x86_64-with-glibc2.39&quot;,
+    &quot;engine&quot;: &quot;BrandLens 1.1.0&quot;,
+    &quot;beautifulsoup4&quot;: &quot;4.15.0&quot;,
+    &quot;lxml&quot;: &quot;6.1.3&quot;,
+    &quot;requests&quot;: &quot;2.34.2&quot;,
+    &quot;jsonschema&quot;: &quot;4.26.0&quot;,
+    &quot;playwright&quot;: &quot;1.62.0&quot;
+  },
+  &quot;capabilities&quot;: {
+    &quot;deterministic_audit&quot;: {
+      &quot;status&quot;: &quot;available&quot;,
+      &quot;method&quot;: &quot;Shared capture with deterministic specialist checks&quot;
+    },
+    &quot;rendering&quot;: {
+      &quot;status&quot;: &quot;available&quot;,
+      &quot;method&quot;: &quot;Isolated captured HTML; external network blocked&quot;,
+      &quot;detail&quot;: &quot;Actual launch and page coverage are reported per run; external JavaScript apps may remain untested.&quot;
+    },
+    &quot;external_corroboration&quot;: {
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No independent public search adapter is configured in this release.&quot;
+    },
+    &quot;model_answers&quot;: {
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;Grounded extractive simulation is used; no model provider is invoked.&quot;
+    },
+    &quot;observed_ai_citations&quot;: {
+      &quot;status&quot;: &quot;not_assessed&quot;,
+      &quot;reason&quot;: &quot;No real provider citation collection method is configured.&quot;
+    },
+    &quot;network_isolation&quot;: {
+      &quot;status&quot;: &quot;application_enforced&quot;,
+      &quot;reason&quot;: &quot;Pinned public destinations for HTTP; browser capture replay blocks all network. OS/container egress policy is deployment-specific.&quot;
+    }
+  },
+  &quot;capture_ids&quot;: [
+    &quot;capture-5e30c3b06d4a46b5aff3eedd06103b69&quot;
+  ],
+  &quot;skill_runs&quot;: [
+    {
+      &quot;skill&quot;: &quot;crawl-render-audit&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;method&quot;: &quot;in-memory fixture capture&quot;
+    },
+    {
+      &quot;skill&quot;: &quot;ai-discoverability-audit&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.011
+    },
+    {
+      &quot;skill&quot;: &quot;freshness-corroboration&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.003
+    },
+    {
+      &quot;skill&quot;: &quot;answerability-simulation&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.003
+    },
+    {
+      &quot;skill&quot;: &quot;engagement-audit&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.016
+    },
+    {
+      &quot;skill&quot;: &quot;ai-trust-integrity&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.003
+    }
+  ],
+  &quot;timings&quot;: {
+    &quot;duration_seconds&quot;: 3.23
+  },
+  &quot;mode&quot;: &quot;fixture_replay&quot;,
+  &quot;scoring_version&quot;: &quot;bl-checks-1&quot;,
+  &quot;models_used&quot;: [],
+  &quot;replay_policy&quot;: &quot;Stored artifacts only; opening this report does not re-fetch the target.&quot;,
+  &quot;fixture&quot;: &quot;brandlens_demo&quot;
+}</pre></details></body></html>

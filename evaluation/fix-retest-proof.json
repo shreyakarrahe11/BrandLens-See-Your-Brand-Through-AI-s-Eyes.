@@ -1,0 +1,115 @@
+{
+  "kind": "synthetic_fixture_local_retest",
+  "source_report": "examples/brandlens-demo.json",
+  "live_site_measurement": false,
+  "pages_captured": 3,
+  "pages_rendered": 3,
+  "finding_count": 3,
+  "tests": [
+    {
+      "kind": "known_text_equivalent",
+      "test": {
+        "id": "answerability.pricing",
+        "settings": {
+          "parser": "BeautifulSoup html.parser + extract_visible_text",
+          "support_rules": "shared.analysis_support.supported_facts v1",
+          "network": "disabled; static parser only",
+          "script_execution": "disabled",
+          "scope": "isolated captured HTML copy"
+        },
+        "before": {
+          "check_id": "answerability.pricing",
+          "status": "fail",
+          "supported_facts": [],
+          "missing_facts": [
+            "a price and billing period, or an explicit route to a quote"
+          ],
+          "hrefs": [
+            "index.html",
+            "contact.html"
+          ],
+          "scripts": [
+            "<script>document.getElementById('plan-details').textContent='The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.';</script>"
+          ],
+          "forms": 0
+        },
+        "after": {
+          "check_id": "answerability.pricing",
+          "status": "pass",
+          "supported_facts": [
+            "a price and billing period, or an explicit route to a quote"
+          ],
+          "missing_facts": [],
+          "hrefs": [
+            "index.html",
+            "contact.html"
+          ],
+          "scripts": [
+            "<script>document.getElementById('plan-details').textContent='The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.';</script>"
+          ],
+          "forms": 0
+        },
+        "regressions": [],
+        "outcome": "improved"
+      },
+      "fixtures": {
+        "before_html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Orchard plans and pricing \u2014 fixture</title></head><body>\n<nav aria-label=\"Main\"><a href=\"index.html\">Home</a><a href=\"contact.html\">Contact</a></nav><main><h1>Plans and pricing</h1><p>Choose a subscription for your team.</p><div id=\"plan-details\"></div></main>\n<script>document.getElementById('plan-details').textContent='The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.';</script>\n</body></html>\n",
+        "after_html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Orchard plans and pricing \u2014 fixture</title></head><body>\n<nav aria-label=\"Main\"><a href=\"index.html\">Home</a><a href=\"contact.html\">Contact</a></nav><main><h1>Plans and pricing</h1><p>Choose a subscription for your team.</p><div id=\"plan-details\"></div></main>\n<script>document.getElementById('plan-details').textContent='The Orchard Starter plan costs $19 per month. The Starter plan includes five seats.';</script>\n\n<section aria-label=\"Pricing information\">\n<p>The Orchard Starter plan costs $19 per month.</p>\n</section>\n</body></html>\n",
+        "before_sha256": "8d613f5f9a2d5385cbce7b7114516701f6fa26dd126f61296e195b578e39b270",
+        "after_sha256": "5201e35c9f46fb9f7ca04cf3fdcad1a5c0e08639e8383d5f394f6957eedda8f8"
+      }
+    },
+    {
+      "kind": "link_accessible_name",
+      "test": {
+        "id": "engagement.link-accessible-name",
+        "settings": {
+          "parser": "BeautifulSoup html.parser",
+          "network": "disabled; no networking API is called",
+          "script_execution": "disabled",
+          "scope": "captured anchor fragment"
+        },
+        "before": {
+          "check_id": "engagement.link-accessible-name",
+          "status": "fail",
+          "links_tested": 1,
+          "named_links": 0,
+          "observed_names": [
+            ""
+          ],
+          "hrefs": [
+            "pricing.html"
+          ],
+          "forms": 0,
+          "scripts": []
+        },
+        "after": {
+          "check_id": "engagement.link-accessible-name",
+          "status": "pass",
+          "links_tested": 1,
+          "named_links": 1,
+          "observed_names": [
+            "Orchard plans and pricing \u2014 fixture"
+          ],
+          "hrefs": [
+            "pricing.html"
+          ],
+          "forms": 0,
+          "scripts": []
+        },
+        "regressions": [],
+        "outcome": "improved"
+      },
+      "fixtures": {
+        "before_html": "<!doctype html><html><head><meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'\"></head><body><a href=\"pricing.html\"><svg width=\"20\" height=\"20\" aria-hidden=\"true\"><path d=\"M0 10h20\"/></svg></a></body></html>",
+        "after_html": "<!doctype html><html><head><meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'\"></head><body><a href=\"pricing.html\" aria-label=\"Orchard plans and pricing \u2014 fixture\"><svg width=\"20\" height=\"20\" aria-hidden=\"true\"><path d=\"M0 10h20\"/></svg></a></body></html>",
+        "before_sha256": "20cd31168a76d393f82be07163a35806d897608de03102cda3c000fd3d864ab2",
+        "after_sha256": "d073dff1484fc7c9e68f9d97b17405d734a187ae7d6717c87da17f8e70501238"
+      }
+    }
+  ],
+  "limitations": [
+    "These supported transformations change captured copies only.",
+    "Passing a local predicate does not establish actual citation or conversion improvement."
+  ]
+}

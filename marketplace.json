@@ -1,0 +1,36 @@
+{
+  "name": "brand-ai-readiness-marketplace",
+  "version": "1.3.5",
+  "description": "Evidence-first behavioral AI-readiness auditor for real public websites. Composes seven read-only skills to crawl, compare representations, test answerability and visitor paths, inspect freshness signals and content integrity, then produce evidence-backed findings, provisional scoring, prioritized actions, and verification steps.",
+  "skills": [
+    {
+      "id": "audit-orchestrator",
+      "path": "skills/audit-orchestrator",
+      "entrypoint": true
+    },
+    {
+      "id": "crawl-render-audit",
+      "path": "skills/crawl-render-audit"
+    },
+    {
+      "id": "ai-discoverability-audit",
+      "path": "skills/ai-discoverability-audit"
+    },
+    {
+      "id": "freshness-corroboration",
+      "path": "skills/freshness-corroboration"
+    },
+    {
+      "id": "answerability-simulation",
+      "path": "skills/answerability-simulation"
+    },
+    {
+      "id": "engagement-audit",
+      "path": "skills/engagement-audit"
+    },
+    {
+      "id": "ai-trust-integrity",
+      "path": "skills/ai-trust-integrity"
+    }
+  ]
+}

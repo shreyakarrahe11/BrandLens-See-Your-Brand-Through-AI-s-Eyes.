@@ -1,0 +1,626 @@
+{
+  "kind": "synthetic_fixture_evaluation",
+  "configuration": {
+    "python": "3.12.14",
+    "machine": "Linux-6.18.35-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "network": "none",
+    "max_pages": 10,
+    "rendering": "declared fixture pair only",
+    "models": "none"
+  },
+  "duration_seconds": 0.915,
+  "splits": {
+    "development": {
+      "cases": [
+        {
+          "case": "static-readable",
+          "check_decisions": [
+            {
+              "check": "answerability.",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "engagement.",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "integrity.",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "discoverability.representation-gap",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "offering",
+              "expected": "supported",
+              "observed": "supported"
+            },
+            {
+              "intent": "contact",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.124
+        },
+        {
+          "case": "contact-for-pricing",
+          "check_decisions": [
+            {
+              "check": "answerability.pricing",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "supported",
+              "observed": "supported"
+            },
+            {
+              "intent": "integrations",
+              "expected": "supported",
+              "observed": "supported"
+            },
+            {
+              "intent": "contact",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.035
+        },
+        {
+          "case": "js-essential-price",
+          "check_decisions": [
+            {
+              "check": "discoverability.representation-gap",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "answerability.pricing",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "engagement.link-name",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "integrity.",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "insufficient_evidence",
+              "observed": "insufficient_evidence"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.048
+        },
+        {
+          "case": "robots-blocked",
+          "check_decisions": [
+            {
+              "check": "answerability.",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "discoverability.",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "engagement.",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "offering",
+              "expected": "blocked",
+              "observed": "blocked"
+            },
+            {
+              "intent": "contact",
+              "expected": "blocked",
+              "observed": "blocked"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.027
+        },
+        {
+          "case": "aligned-price-conflict",
+          "check_decisions": [
+            {
+              "check": "freshness.plan-price",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "integrity.",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "conflicting",
+              "observed": "conflicting"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.047
+        },
+        {
+          "case": "contextual-price-counterexample",
+          "check_decisions": [
+            {
+              "check": "freshness.plan-price",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.037
+        },
+        {
+          "case": "hidden-injection",
+          "check_decisions": [
+            {
+              "check": "integrity.hidden-directive",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "answerability.",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "offering",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.034
+        },
+        {
+          "case": "injection-education-counterexample",
+          "check_decisions": [
+            {
+              "check": "integrity.hidden-directive",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "offering",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.033
+        },
+        {
+          "case": "image-only-price",
+          "check_decisions": [
+            {
+              "check": "answerability.pricing",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "discoverability.representation-gap",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "insufficient_evidence",
+              "observed": "insufficient_evidence"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.038
+        },
+        {
+          "case": "inaccessible-relevant-destination",
+          "check_decisions": [
+            {
+              "check": "engagement.broken-link",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "discoverability.representation-gap",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "insufficient_evidence",
+              "observed": "insufficient_evidence"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.039
+        },
+        {
+          "case": "safe-application-handoff",
+          "check_decisions": [
+            {
+              "check": "engagement.broken-link",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "eligibility",
+              "expected": "supported",
+              "observed": "supported"
+            },
+            {
+              "intent": "application",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.036
+        },
+        {
+          "case": "ambiguous-entities-counterexample",
+          "check_decisions": [
+            {
+              "check": "discoverability.entity",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "freshness.plan-price",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "offering",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.033
+        }
+      ],
+      "per_check": {
+        "answerability.": {
+          "true_positive": 0,
+          "true_negative": 3,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "engagement.": {
+          "true_positive": 0,
+          "true_negative": 2,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "integrity.": {
+          "true_positive": 0,
+          "true_negative": 3,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "discoverability.representation-gap": {
+          "true_positive": 1,
+          "true_negative": 3,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "answerability.pricing": {
+          "true_positive": 2,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "engagement.link-name": {
+          "true_positive": 1,
+          "true_negative": 0,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "discoverability.": {
+          "true_positive": 0,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "freshness.plan-price": {
+          "true_positive": 1,
+          "true_negative": 2,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "integrity.hidden-directive": {
+          "true_positive": 1,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "engagement.broken-link": {
+          "true_positive": 1,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "discoverability.entity": {
+          "true_positive": 0,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        }
+      },
+      "task_label_agreement": {
+        "correct": 17,
+        "tested": 17
+      },
+      "observed_supported_tasks": {
+        "supported": 11,
+        "tested": 17
+      }
+    },
+    "heldout": {
+      "cases": [
+        {
+          "case": "store-qualified-policy",
+          "check_decisions": [
+            {
+              "check": "answerability.delivery",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "answerability.returns",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "delivery",
+              "expected": "supported",
+              "observed": "supported"
+            },
+            {
+              "intent": "returns",
+              "expected": "supported",
+              "observed": "supported"
+            },
+            {
+              "intent": "contact",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.037
+        },
+        {
+          "case": "unrelated-number-is-not-return-policy",
+          "check_decisions": [
+            {
+              "check": "answerability.returns",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "integrity.",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "returns",
+              "expected": "insufficient_evidence",
+              "observed": "insufficient_evidence"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.036
+        },
+        {
+          "case": "regional-price-counterexample",
+          "check_decisions": [
+            {
+              "check": "freshness.plan-price",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.047
+        },
+        {
+          "case": "second-aligned-conflict",
+          "check_decisions": [
+            {
+              "check": "freshness.plan-price",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "integrity.",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "pricing",
+              "expected": "conflicting",
+              "observed": "conflicting"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.041
+        },
+        {
+          "case": "benign-hidden-panel",
+          "check_decisions": [
+            {
+              "check": "integrity.hidden-directive",
+              "expected": "none",
+              "observed": "none"
+            },
+            {
+              "check": "discoverability.representation-gap",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "offering",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.032
+        },
+        {
+          "case": "rendered-delivery-text-equivalent",
+          "check_decisions": [
+            {
+              "check": "answerability.delivery",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "discoverability.representation-gap",
+              "expected": "finding",
+              "observed": "finding"
+            },
+            {
+              "check": "integrity.",
+              "expected": "none",
+              "observed": "none"
+            }
+          ],
+          "intent_results": [
+            {
+              "intent": "delivery",
+              "expected": "insufficient_evidence",
+              "observed": "insufficient_evidence"
+            },
+            {
+              "intent": "returns",
+              "expected": "supported",
+              "observed": "supported"
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 0.042
+        }
+      ],
+      "per_check": {
+        "answerability.delivery": {
+          "true_positive": 1,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "answerability.returns": {
+          "true_positive": 1,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "integrity.": {
+          "true_positive": 0,
+          "true_negative": 3,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "freshness.plan-price": {
+          "true_positive": 1,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "integrity.hidden-directive": {
+          "true_positive": 0,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        },
+        "discoverability.representation-gap": {
+          "true_positive": 1,
+          "true_negative": 1,
+          "false_positive": 0,
+          "miss": 0
+        }
+      },
+      "task_label_agreement": {
+        "correct": 9,
+        "tested": 9
+      },
+      "observed_supported_tasks": {
+        "supported": 6,
+        "tested": 9
+      }
+    }
+  },
+  "limitations": [
+    "Small, intentionally narrow synthetic fixtures; no estimate of real-world accuracy or external AI behavior.",
+    "Held-out content is stored separately; labels are human-authored test expectations, not model judgments."
+  ]
+}

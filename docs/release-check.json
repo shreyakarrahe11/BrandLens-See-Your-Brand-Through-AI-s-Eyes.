@@ -1,0 +1,18 @@
+{
+  "smoke_archive_bytes": 1023810,
+  "limit_bytes": 50000000,
+  "clean_extraction": true,
+  "replay_findings": 3,
+  "no_bundled_caches_or_browser": true,
+  "commands": [
+    {
+      "command": "python audit.py --replay examples/brandlens-demo.json --output /workspace/scratch/7bf7f7d33c11/qa/release-replay.json --html",
+      "exit_code": 0
+    },
+    {
+      "command": "python scripts/demo_audit.py --no-render",
+      "exit_code": 0
+    }
+  ],
+  "note": "Final archive also includes this release record; the packaging script rechecks final size and integrity."
+}

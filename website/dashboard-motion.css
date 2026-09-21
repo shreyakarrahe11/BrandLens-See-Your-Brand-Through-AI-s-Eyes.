@@ -1,0 +1,39 @@
+/* Motion follows the report's real data and respects the system preference. */
+.report-loading{position:relative;min-height:320px;padding:36px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.report-loading[hidden]{display:none}
+.report-loading-label{display:flex;gap:12px;align-items:center;font-size:20px;font-weight:600;letter-spacing:-.5px}
+.report-loading-indicator{width:18px;height:18px;border:2px solid var(--line);border-top-color:currentColor;border-radius:50%;animation:report-spin 1s linear infinite}
+.report-loading p{margin-top:12px;color:var(--text-muted);font-size:14px}
+.report-loading-lines{display:grid;gap:16px;margin-top:40px}
+.report-loading-lines i{display:block;height:24px;background:var(--line);border-radius:4px;animation:report-breathe 1.6s ease-in-out infinite alternate}
+.report-loading-lines i:nth-child(2){width:78%;animation-delay:.15s}
+.report-loading-lines i:nth-child(3){width:58%;animation-delay:.3s}
+.report-page-heading h1{scroll-margin-top:110px}
+.report-page-heading h1:focus{outline:none}
+.report-link{position:relative;transition:background .2s,color .2s,transform .2s}
+.report-link:hover{transform:translateX(3px)}
+.explorer .chart-track span{transform-origin:left center}
+.explorer .stat-card strong{font-variant-numeric:tabular-nums}
+.explorer .finding-item{overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.explorer .finding-item-head{width:100%;text-align:left;background:transparent;color:inherit;border:0}
+.explorer .finding-item-head .chev{margin-left:auto;flex-shrink:0}
+.explorer .finding-item-detail,.explorer .finding-item.expanded .finding-item-detail{max-height:none;display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .32s cubic-bezier(.2,.7,.2,1),opacity .25s}
+.explorer .finding-item-detail>.fid-inner{min-height:0;overflow:hidden;padding-top:0;padding-bottom:0;transition:padding .32s cubic-bezier(.2,.7,.2,1)}
+.explorer .finding-item.expanded .finding-item-detail{grid-template-rows:1fr;opacity:1}
+.explorer .finding-item.expanded .fid-inner{padding-top:4px;padding-bottom:22px}
+.explorer .findings-count{margin:0 0 16px;font:11px var(--mono);color:var(--text-muted);letter-spacing:.025em}
+.explorer .filter-row{display:flex;flex-wrap:wrap;gap:8px}
+.explorer #toggle-findings{margin-left:auto}
+.explorer button:disabled{opacity:.45;cursor:default}
+.explorer button:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+.explorer .dashboard-button,.explorer .filter-chip{transition:background .18s,border-color .18s,transform .18s}
+.explorer .dashboard-button:active,.explorer .filter-chip:active{transform:translateY(1px)}
+.brandlens-dialog[open]{animation:report-dialog-in .24s cubic-bezier(.2,.7,.2,1)}
+.brandlens-dialog[open]::backdrop{animation:report-backdrop-in .2s ease-out}
+#retry-report{margin:12px 12px 12px 0}
+@keyframes report-spin{to{transform:rotate(360deg)}}
+@keyframes report-breathe{to{opacity:.35}}
+@keyframes report-dialog-in{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes report-backdrop-in{from{opacity:0}to{opacity:1}}
+@media(max-width:640px){.report-loading{padding:24px;min-height:280px}.explorer #toggle-findings{margin-left:0}.explorer .finding-item-head{flex-wrap:wrap}.explorer .finding-item-title{flex-basis:calc(100% - 26px);order:2}.explorer .finding-item-head .chev{order:3}.report-link:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.report-loading-indicator,.report-loading-lines i,.brandlens-dialog[open],.brandlens-dialog[open]::backdrop{animation:none}.report-link,.explorer .finding-item-detail,.explorer .finding-item-detail>.fid-inner,.explorer .dashboard-button,.explorer .filter-chip{transition:none}.report-link:hover{transform:none}}

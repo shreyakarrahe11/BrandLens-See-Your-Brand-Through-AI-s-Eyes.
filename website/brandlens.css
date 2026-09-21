@@ -1,0 +1,41 @@
+/* Only advanced overlay styling and restrained motion; original tokens and geometry stay in their existing files. */
+.brandlens-dialog{color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:14px;max-width:min(880px,calc(100vw - 28px));width:880px;max-height:85vh;padding:24px;overscroll-behavior:contain;font:14px/1.65 var(--sans)}
+.brandlens-dialog::backdrop{background:#0c1220c7}
+.lens-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:18px;position:sticky;top:-24px;padding:12px 0;background:var(--surface);z-index:1}
+.lens-dialog-head h2{font-size:24px;letter-spacing:-.5px;line-height:1.2}
+.brandlens-dialog .dashboard-button{border:1px solid var(--line);background:var(--surface-2);color:var(--text);border-radius:8px;padding:9px 13px;font-size:12px}
+.brandlens-dialog h3{font-size:18px;margin:12px 0}.brandlens-dialog h4{font-size:14px;margin:10px 0}
+.brandlens-dialog p,.brandlens-dialog li{overflow-wrap:anywhere}.brandlens-dialog p{margin:10px 0;color:var(--text-muted)}
+.brandlens-dialog pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px;overflow:auto;padding:16px;background:var(--bg);border:1px solid var(--line-soft);border-radius:8px;font:12px/1.6 var(--mono)}
+.brandlens-dialog label{display:block;margin:14px 0 6px}.brandlens-dialog select,.brandlens-dialog input{max-width:100%;width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px}
+.lens-section{padding:18px 0;border-top:1px solid var(--line)}.lens-detail{margin:16px 0}.lens-detail>strong{font-size:12px;color:var(--amber)}
+.lens-controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.lens-text-button{font:inherit;line-height:inherit;color:inherit;padding:0;background:none;border:0;text-align:inherit;text-decoration:underline;text-underline-offset:3px}
+.lens-caption{color:var(--text-muted);font-size:12px}.lens-screenshot{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.lens-evidence-button{margin-top:12px}.lens-filter-note{margin:8px 0}.lens-status{color:var(--teal)}
+.brandlens-dialog a{color:var(--violet);text-decoration:underline}.brandlens-dialog table{width:100%;border-collapse:collapse}.brandlens-dialog td,.brandlens-dialog th{text-align:left;padding:10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.brandlens-dialog *{transition:none!important;animation:none!important}}
+
+/* Workflow states stay within the existing geometry. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.audit-button-spinner{display:inline-block;width:12px;height:12px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:lens-spin .8s linear infinite}
+.network-node.is-checking{outline:1px solid var(--violet);outline-offset:3px}
+#audit-status.is-error{color:var(--red)}
+#audit-progress.is-reconnecting .indeterminate-track{opacity:.45}
+.brandlens-dialog[open]{animation:lens-dialog-in .18s ease-out}
+@keyframes lens-spin{to{transform:rotate(360deg)}}
+@keyframes lens-dialog-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.audit-button-spinner,.brandlens-dialog[open]{animation:none}}
+.is-paused .audit-button-spinner{animation-play-state:paused}
+/* Keep the same controls visible on narrow phones; 390px+ geometry is unchanged. */
+@media(max-width:390px){.site-header .nav-shell{padding-inline:clamp(4px,calc((100vw - 308px)/3),23px);gap:clamp(3px,calc((100vw - 308px)/4),9px)}}
+
+/* Robust detail fallback: never leave report actions visually inert on browsers without dialog.showModal(). */
+.brandlens-dialog[data-fallback="true"]{display:block;position:fixed;inset:7vh auto auto 50%;transform:translateX(-50%);z-index:9999;box-shadow:0 32px 100px #0008;}
+
+/* Reliable report detail overlay: uses a normal fixed layer so details never disappear behind the backdrop. */
+.brandlens-dialog-overlay{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:24px;background:#090e0ac7;backdrop-filter:blur(5px);overflow:auto;}
+.brandlens-dialog-overlay[hidden]{display:none!important;}
+.brandlens-dialog-overlay .brandlens-dialog{display:block;position:relative;margin:0;box-sizing:border-box;width:min(880px,calc(100vw - 28px));max-width:880px;max-height:min(85vh,900px);overflow:auto;padding:24px;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 32px 100px #0008;}
+.brandlens-dialog-overlay .lens-dialog-head{position:sticky;top:-24px;z-index:2;background:var(--surface);}
+body.dialog-open{overflow:hidden;}
+@media(max-width:640px){.brandlens-dialog-overlay{padding:10px;align-items:flex-start}.brandlens-dialog-overlay .brandlens-dialog{width:100%;max-height:calc(100vh - 20px);padding:20px}.brandlens-dialog-overlay .lens-dialog-head{top:-20px}}

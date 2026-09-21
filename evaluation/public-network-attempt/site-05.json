@@ -1,0 +1,1978 @@
+{
+  "site": "https://buffer.com/",
+  "audited_at": "2026-09-13T00:16:44.129908+00:00",
+  "schema_version": "1.0.0",
+  "audit_status": "partial",
+  "summary": {
+    "total_findings": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "checks": [
+    {
+      "id": "discoverability.extractability",
+      "check_id": "discoverability.extractability",
+      "category": "ai_discoverability",
+      "status": "blocked",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "No successful public HTML capture is available."
+    },
+    {
+      "id": "discoverability.rendered-comparison",
+      "check_id": "discoverability.rendered-comparison",
+      "category": "ai_discoverability",
+      "status": "not_tested",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "Compared 0/0 captured pages for task-bearing facts; 0 meaningful representation gaps. Dynamic text volume alone is not a defect.",
+      "coverage": {
+        "tested": 0,
+        "available": 0
+      }
+    },
+    {
+      "id": "discoverability.structured-data-parse",
+      "check_id": "discoverability.structured-data-parse",
+      "category": "ai_discoverability",
+      "status": "not_applicable",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "0 malformed JSON-LD block(s); 0 blocks inspected. Optional markup absence is not penalized; syntactic validity does not establish truth."
+    },
+    {
+      "id": "discoverability.entity-context",
+      "check_id": "discoverability.entity-context",
+      "category": "ai_discoverability",
+      "status": "unknown",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "Entity identity requires review: multiple names may represent legitimate subsidiaries, or no explicit organization markup was provided.",
+      "counterevidence": [
+        "Multiple entities are not automatically a contradiction; absent optional schema is not a defect."
+      ]
+    },
+    {
+      "id": "freshness.contextual-agreement",
+      "check_id": "freshness.contextual-agreement",
+      "category": "freshness_corroboration",
+      "status": "unknown",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "0 explicitly aligned price context(s) compared; 0 conflicts. Unaligned or undated claims were not declared contradictory or stale.",
+      "coverage": {
+        "claims_extracted": 0,
+        "aligned_contexts_compared": 0
+      }
+    },
+    {
+      "id": "freshness.external-corroboration",
+      "check_id": "freshness.external-corroboration",
+      "category": "freshness_corroboration",
+      "status": "not_tested",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "No independent public-search adapter was configured and executed. Internal agreement is not independent corroboration."
+    },
+    {
+      "id": "answerability.pricing",
+      "check_id": "answerability.pricing",
+      "category": "answerability",
+      "status": "blocked",
+      "weight": 2,
+      "evidence_refs": [],
+      "rationale": "0/4 raw-text paraphrase/segmentation configurations supported all required facts. access_failure",
+      "intent_ids": [
+        "intent-pricing"
+      ],
+      "applicability": "Selected for the observed or user-selected site type.",
+      "coverage_limits": [
+        "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+        "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+        "Robots, access, cancellation, or budget limits constrained this snapshot."
+      ]
+    },
+    {
+      "id": "answerability.integrations",
+      "check_id": "answerability.integrations",
+      "category": "answerability",
+      "status": "blocked",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "0/4 raw-text paraphrase/segmentation configurations supported all required facts. access_failure",
+      "intent_ids": [
+        "intent-integrations"
+      ],
+      "applicability": "Selected for the observed or user-selected site type.",
+      "coverage_limits": [
+        "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+        "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+        "Robots, access, cancellation, or budget limits constrained this snapshot."
+      ]
+    },
+    {
+      "id": "answerability.contact",
+      "check_id": "answerability.contact",
+      "category": "answerability",
+      "status": "blocked",
+      "weight": 2,
+      "evidence_refs": [],
+      "rationale": "0/4 raw-text paraphrase/segmentation configurations supported all required facts. access_failure",
+      "intent_ids": [
+        "intent-contact"
+      ],
+      "applicability": "Selected for the observed or user-selected site type.",
+      "coverage_limits": [
+        "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+        "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+        "Robots, access, cancellation, or budget limits constrained this snapshot."
+      ]
+    },
+    {
+      "id": "engagement.journey.pricing",
+      "check_id": "engagement.journey.pricing",
+      "category": "engagement",
+      "status": "blocked",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "not_reached_in_snapshot; 0 captured link step(s); 0 direct-entry replay(s).",
+      "intent_ids": [
+        "intent-pricing"
+      ]
+    },
+    {
+      "id": "engagement.journey.integrations",
+      "check_id": "engagement.journey.integrations",
+      "category": "engagement",
+      "status": "blocked",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "not_reached_in_snapshot; 0 captured link step(s); 0 direct-entry replay(s).",
+      "intent_ids": [
+        "intent-integrations"
+      ]
+    },
+    {
+      "id": "engagement.journey.contact",
+      "check_id": "engagement.journey.contact",
+      "category": "engagement",
+      "status": "blocked",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "not_reached_in_snapshot; 0 captured link step(s); 0 direct-entry replay(s).",
+      "intent_ids": [
+        "intent-contact"
+      ]
+    },
+    {
+      "id": "engagement.form-labels",
+      "check_id": "engagement.form-labels",
+      "category": "engagement",
+      "status": "not_applicable",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "0 form controls statically inspected; 0 lack an associated label. No data was entered or submitted."
+    },
+    {
+      "id": "engagement.keyboard",
+      "check_id": "engagement.keyboard",
+      "category": "engagement",
+      "status": "not_tested",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "No controlled browser interaction observations were available for this check.",
+      "observations": []
+    },
+    {
+      "id": "engagement.mobile",
+      "check_id": "engagement.mobile",
+      "category": "engagement",
+      "status": "not_tested",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "No controlled browser interaction observations were available for this check.",
+      "observations": []
+    },
+    {
+      "id": "engagement.overlays",
+      "check_id": "engagement.overlays",
+      "category": "engagement",
+      "status": "not_tested",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "No controlled browser interaction observations were available for this check.",
+      "observations": []
+    },
+    {
+      "id": "engagement.link-labels",
+      "check_id": "engagement.link-labels",
+      "category": "engagement",
+      "status": "not_tested",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "0 unnamed task-relevant links in 0 captured pages."
+    },
+    {
+      "id": "integrity.instruction-scan",
+      "check_id": "integrity.instruction-scan",
+      "category": "ai_trust_integrity",
+      "status": "not_tested",
+      "weight": 1,
+      "evidence_refs": [],
+      "rationale": "Inspected 0 raw HTML captures; 0 hidden directive(s), 0 educational/code counterexample(s) excluded."
+    }
+  ],
+  "scores": {
+    "discoverability": {
+      "value": null,
+      "status": "unavailable",
+      "coverage": 0.0,
+      "passed_weight": 0.0,
+      "completed_weight": 0.0,
+      "applicable_weight": 3.0,
+      "counts": {
+        "pass": 0,
+        "fail": 0,
+        "unknown": 1,
+        "blocked": 1,
+        "not_applicable": 1,
+        "not_tested": 1
+      },
+      "contributions": [
+        {
+          "group_id": "discoverability.extractability",
+          "check_ids": [
+            "discoverability.extractability"
+          ],
+          "status": "blocked",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "No successful public HTML capture is available."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "discoverability.rendered-comparison",
+          "check_ids": [
+            "discoverability.rendered-comparison"
+          ],
+          "status": "not_tested",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "Compared 0/0 captured pages for task-bearing facts; 0 meaningful representation gaps. Dynamic text volume alone is not a defect."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "discoverability.structured-data-parse",
+          "check_ids": [
+            "discoverability.structured-data-parse"
+          ],
+          "status": "not_applicable",
+          "weight": 1.0,
+          "applicable_weight": 0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "0 malformed JSON-LD block(s); 0 blocks inspected. Optional markup absence is not penalized; syntactic validity does not establish truth."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "discoverability.entity-context",
+          "check_ids": [
+            "discoverability.entity-context"
+          ],
+          "status": "unknown",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "Entity identity requires review: multiple names may represent legitimate subsidiaries, or no explicit organization markup was provided."
+          ],
+          "evidence_refs": []
+        }
+      ],
+      "formula": "round(100 * passed_weight / applicable_weight); unavailable below 0.5 completed/applicable coverage",
+      "interpretation": "Heuristic check summary; not a citation, conversion or calibrated probability estimate.",
+      "method": "bl-checks-1: passing weight / all applicable weight; unknown and blocked retain weight"
+    },
+    "answerability": {
+      "value": null,
+      "status": "unavailable",
+      "coverage": 0.0,
+      "passed_weight": 0.0,
+      "completed_weight": 0.0,
+      "applicable_weight": 5.0,
+      "counts": {
+        "pass": 0,
+        "fail": 0,
+        "unknown": 0,
+        "blocked": 3,
+        "not_applicable": 0,
+        "not_tested": 0
+      },
+      "contributions": [
+        {
+          "group_id": "answerability.pricing",
+          "check_ids": [
+            "answerability.pricing"
+          ],
+          "status": "blocked",
+          "weight": 2.0,
+          "applicable_weight": 2.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "0/4 raw-text paraphrase/segmentation configurations supported all required facts. access_failure"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "answerability.integrations",
+          "check_ids": [
+            "answerability.integrations"
+          ],
+          "status": "blocked",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "0/4 raw-text paraphrase/segmentation configurations supported all required facts. access_failure"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "answerability.contact",
+          "check_ids": [
+            "answerability.contact"
+          ],
+          "status": "blocked",
+          "weight": 2.0,
+          "applicable_weight": 2.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "0/4 raw-text paraphrase/segmentation configurations supported all required facts. access_failure"
+          ],
+          "evidence_refs": []
+        }
+      ],
+      "formula": "round(100 * passed_weight / applicable_weight); unavailable below 0.5 completed/applicable coverage",
+      "interpretation": "Heuristic check summary; not a citation, conversion or calibrated probability estimate.",
+      "method": "bl-checks-1: passing weight / all applicable weight; unknown and blocked retain weight"
+    },
+    "engagement": {
+      "value": null,
+      "status": "unavailable",
+      "coverage": 0.0,
+      "passed_weight": 0.0,
+      "completed_weight": 0.0,
+      "applicable_weight": 7.0,
+      "counts": {
+        "pass": 0,
+        "fail": 0,
+        "unknown": 0,
+        "blocked": 3,
+        "not_applicable": 1,
+        "not_tested": 4
+      },
+      "contributions": [
+        {
+          "group_id": "engagement.journey.pricing",
+          "check_ids": [
+            "engagement.journey.pricing"
+          ],
+          "status": "blocked",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "not_reached_in_snapshot; 0 captured link step(s); 0 direct-entry replay(s)."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "engagement.journey.integrations",
+          "check_ids": [
+            "engagement.journey.integrations"
+          ],
+          "status": "blocked",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "not_reached_in_snapshot; 0 captured link step(s); 0 direct-entry replay(s)."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "engagement.journey.contact",
+          "check_ids": [
+            "engagement.journey.contact"
+          ],
+          "status": "blocked",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "not_reached_in_snapshot; 0 captured link step(s); 0 direct-entry replay(s)."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "engagement.form-labels",
+          "check_ids": [
+            "engagement.form-labels"
+          ],
+          "status": "not_applicable",
+          "weight": 1.0,
+          "applicable_weight": 0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "0 form controls statically inspected; 0 lack an associated label. No data was entered or submitted."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "engagement.keyboard",
+          "check_ids": [
+            "engagement.keyboard"
+          ],
+          "status": "not_tested",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "No controlled browser interaction observations were available for this check."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "engagement.mobile",
+          "check_ids": [
+            "engagement.mobile"
+          ],
+          "status": "not_tested",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "No controlled browser interaction observations were available for this check."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "engagement.overlays",
+          "check_ids": [
+            "engagement.overlays"
+          ],
+          "status": "not_tested",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "No controlled browser interaction observations were available for this check."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "engagement.link-labels",
+          "check_ids": [
+            "engagement.link-labels"
+          ],
+          "status": "not_tested",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "0 unnamed task-relevant links in 0 captured pages."
+          ],
+          "evidence_refs": []
+        }
+      ],
+      "formula": "round(100 * passed_weight / applicable_weight); unavailable below 0.5 completed/applicable coverage",
+      "interpretation": "Heuristic check summary; not a citation, conversion or calibrated probability estimate.",
+      "method": "bl-checks-1: passing weight / all applicable weight; unknown and blocked retain weight"
+    },
+    "freshness": {
+      "value": null,
+      "status": "unavailable",
+      "coverage": 0.0,
+      "passed_weight": 0.0,
+      "completed_weight": 0.0,
+      "applicable_weight": 2.0,
+      "counts": {
+        "pass": 0,
+        "fail": 0,
+        "unknown": 1,
+        "blocked": 0,
+        "not_applicable": 0,
+        "not_tested": 1
+      },
+      "contributions": [
+        {
+          "group_id": "freshness.contextual-agreement",
+          "check_ids": [
+            "freshness.contextual-agreement"
+          ],
+          "status": "unknown",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "0 explicitly aligned price context(s) compared; 0 conflicts. Unaligned or undated claims were not declared contradictory or stale."
+          ],
+          "evidence_refs": []
+        },
+        {
+          "group_id": "freshness.external-corroboration",
+          "check_ids": [
+            "freshness.external-corroboration"
+          ],
+          "status": "not_tested",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "No independent public-search adapter was configured and executed. Internal agreement is not independent corroboration."
+          ],
+          "evidence_refs": []
+        }
+      ],
+      "formula": "round(100 * passed_weight / applicable_weight); unavailable below 0.5 completed/applicable coverage",
+      "interpretation": "Heuristic check summary; not a citation, conversion or calibrated probability estimate.",
+      "method": "bl-checks-1: passing weight / all applicable weight; unknown and blocked retain weight"
+    },
+    "trust_integrity": {
+      "value": null,
+      "status": "unavailable",
+      "coverage": 0.0,
+      "passed_weight": 0.0,
+      "completed_weight": 0.0,
+      "applicable_weight": 1.0,
+      "counts": {
+        "pass": 0,
+        "fail": 0,
+        "unknown": 0,
+        "blocked": 0,
+        "not_applicable": 0,
+        "not_tested": 1
+      },
+      "contributions": [
+        {
+          "group_id": "integrity.instruction-scan",
+          "check_ids": [
+            "integrity.instruction-scan"
+          ],
+          "status": "not_tested",
+          "weight": 1.0,
+          "applicable_weight": 1.0,
+          "completed_weight": 0,
+          "passed_weight": 0,
+          "rationale": [
+            "Inspected 0 raw HTML captures; 0 hidden directive(s), 0 educational/code counterexample(s) excluded."
+          ],
+          "evidence_refs": []
+        }
+      ],
+      "formula": "round(100 * passed_weight / applicable_weight); unavailable below 0.5 completed/applicable coverage",
+      "interpretation": "Heuristic check summary; not a citation, conversion or calibrated probability estimate.",
+      "method": "bl-checks-1: passing weight / all applicable weight; unknown and blocked retain weight"
+    }
+  },
+  "coverage": {
+    "attempted": 1,
+    "captured": 0,
+    "observed": 0,
+    "blocked": 1,
+    "errors": 0,
+    "page_budget": 10,
+    "max_depth": 3,
+    "remaining_frontier": 0,
+    "captured_bytes": 0,
+    "byte_budget": 16777216,
+    "stop_reason": null,
+    "pages_captured": 0,
+    "pages_analyzed": 0,
+    "pages_rendered": 0,
+    "checks_completed": 0,
+    "checks_total": 18,
+    "completed_weight": 0.0,
+    "applicable_weight": 18.0,
+    "ratio": 0.0,
+    "blocked_urls": [
+      "https://buffer.com/"
+    ],
+    "fetch_errors": [],
+    "interpretation": "Coverage is of planned checks and bounded crawl scope, not a fraction of the entire website.",
+    "robots_policy": {
+      "robots_url": "https://buffer.com/robots.txt",
+      "status": "unknown",
+      "status_code": 0,
+      "error": "DNS resolution failed"
+    }
+  },
+  "intents": [
+    {
+      "id": "intent-pricing",
+      "key": "pricing",
+      "question": "What does the service cost, or how can I obtain a quote?",
+      "entry_page": "https://buffer.com/",
+      "success_criterion": "Locate a price and billing period, or an explicit route to a quote",
+      "required_facts": [
+        "a price and billing period, or an explicit route to a quote"
+      ],
+      "importance": "high",
+      "persona": "first-time visitor",
+      "context": {
+        "device": "desktop",
+        "history": "none; explicit simulation input",
+        "language": "English rule coverage"
+      },
+      "status": "blocked",
+      "answer": "",
+      "evidence": [],
+      "evidence_refs": [],
+      "missing_facts": [
+        "a price and billing period, or an explicit route to a quote"
+      ],
+      "missing_information": [
+        "a price and billing period, or an explicit route to a quote"
+      ],
+      "failure_reason": "access_failure",
+      "recommendation": "Review an owner-confirmed authoritative page. Confirm with the owner: a price and billing period, or an explicit route to a quote. For public plans, state the verified plan name, amount, currency and billing interval together; if quote-based, give the actual route to request a quote. Link the authoritative answer from relevant navigation and rerun the pricing intent with the same capture scope. Do not invent missing business facts.",
+      "sensitivity": {
+        "supported": 0,
+        "tested": 4,
+        "numerator": 0,
+        "denominator": 4,
+        "configurations": [
+          {
+            "id": "p1-sentences",
+            "question": "What are the plan prices or quote options?",
+            "segmentation": "sentences",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "a price and billing period, or an explicit route to a quote"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p1-overlapping_480_chars",
+            "question": "What are the plan prices or quote options?",
+            "segmentation": "overlapping_480_chars",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "a price and billing period, or an explicit route to a quote"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p2-sentences",
+            "question": "How can a new customer learn the cost?",
+            "segmentation": "sentences",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "a price and billing period, or an explicit route to a quote"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p2-overlapping_480_chars",
+            "question": "How can a new customer learn the cost?",
+            "segmentation": "overlapping_480_chars",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "a price and billing period, or an explicit route to a quote"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          }
+        ]
+      },
+      "context_variants": [
+        {
+          "persona": "first-time visitor",
+          "device": "desktop",
+          "status": "blocked",
+          "method": "raw text retrieval"
+        },
+        {
+          "persona": "returning visitor",
+          "device": "desktop",
+          "status": "blocked",
+          "method": "same public evidence; no private visitor history"
+        }
+      ],
+      "coverage_limits": [
+        "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+        "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+        "Robots, access, cancellation, or budget limits constrained this snapshot."
+      ],
+      "rendered_profile": {
+        "status": "not_tested",
+        "pages_tested": 0
+      }
+    },
+    {
+      "id": "intent-integrations",
+      "key": "integrations",
+      "question": "Which named tools can this service integrate with?",
+      "entry_page": "https://buffer.com/",
+      "success_criterion": "Locate an explicit integration relationship and a named tool",
+      "required_facts": [
+        "an explicit integration relationship and a named tool"
+      ],
+      "importance": "medium",
+      "persona": "first-time visitor",
+      "context": {
+        "device": "desktop",
+        "history": "none; explicit simulation input",
+        "language": "English rule coverage"
+      },
+      "status": "blocked",
+      "answer": "",
+      "evidence": [],
+      "evidence_refs": [],
+      "missing_facts": [
+        "an explicit integration relationship and a named tool"
+      ],
+      "missing_information": [
+        "an explicit integration relationship and a named tool"
+      ],
+      "failure_reason": "access_failure",
+      "recommendation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit integration relationship and a named tool. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the integrations intent with the same capture scope. Do not invent missing business facts.",
+      "sensitivity": {
+        "supported": 0,
+        "tested": 4,
+        "numerator": 0,
+        "denominator": 4,
+        "configurations": [
+          {
+            "id": "p1-sentences",
+            "question": "Which applications connect to the software?",
+            "segmentation": "sentences",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit integration relationship and a named tool"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p1-overlapping_480_chars",
+            "question": "Which applications connect to the software?",
+            "segmentation": "overlapping_480_chars",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit integration relationship and a named tool"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p2-sentences",
+            "question": "What tools are supported integrations?",
+            "segmentation": "sentences",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit integration relationship and a named tool"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p2-overlapping_480_chars",
+            "question": "What tools are supported integrations?",
+            "segmentation": "overlapping_480_chars",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit integration relationship and a named tool"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          }
+        ]
+      },
+      "context_variants": [
+        {
+          "persona": "first-time visitor",
+          "device": "desktop",
+          "status": "blocked",
+          "method": "raw text retrieval"
+        },
+        {
+          "persona": "returning visitor",
+          "device": "desktop",
+          "status": "blocked",
+          "method": "same public evidence; no private visitor history"
+        }
+      ],
+      "coverage_limits": [
+        "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+        "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+        "Robots, access, cancellation, or budget limits constrained this snapshot."
+      ],
+      "rendered_profile": {
+        "status": "not_tested",
+        "pages_tested": 0
+      }
+    },
+    {
+      "id": "intent-contact",
+      "key": "contact",
+      "question": "How can I contact the organization for help?",
+      "entry_page": "https://buffer.com/",
+      "success_criterion": "Locate an explicit usable contact method",
+      "required_facts": [
+        "an explicit usable contact method"
+      ],
+      "importance": "high",
+      "persona": "first-time visitor",
+      "context": {
+        "device": "desktop",
+        "history": "none; explicit simulation input",
+        "language": "English rule coverage"
+      },
+      "status": "blocked",
+      "answer": "",
+      "evidence": [],
+      "evidence_refs": [],
+      "missing_facts": [
+        "an explicit usable contact method"
+      ],
+      "missing_information": [
+        "an explicit usable contact method"
+      ],
+      "failure_reason": "access_failure",
+      "recommendation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit usable contact method. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the contact intent with the same capture scope. Do not invent missing business facts.",
+      "sensitivity": {
+        "supported": 0,
+        "tested": 4,
+        "numerator": 0,
+        "denominator": 4,
+        "configurations": [
+          {
+            "id": "p1-sentences",
+            "question": "Where can a visitor reach support?",
+            "segmentation": "sentences",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit usable contact method"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p1-overlapping_480_chars",
+            "question": "Where can a visitor reach support?",
+            "segmentation": "overlapping_480_chars",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit usable contact method"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p2-sentences",
+            "question": "Which contact method is available for assistance?",
+            "segmentation": "sentences",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit usable contact method"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          },
+          {
+            "id": "p2-overlapping_480_chars",
+            "question": "Which contact method is available for assistance?",
+            "segmentation": "overlapping_480_chars",
+            "retrieval_profile": "raw_html_text",
+            "status": "insufficient_evidence",
+            "supported_facts": [],
+            "missing_facts": [
+              "an explicit usable contact method"
+            ],
+            "retrieved_count": 0,
+            "evidence": []
+          }
+        ]
+      },
+      "context_variants": [
+        {
+          "persona": "first-time visitor",
+          "device": "desktop",
+          "status": "blocked",
+          "method": "raw text retrieval"
+        },
+        {
+          "persona": "returning visitor",
+          "device": "desktop",
+          "status": "blocked",
+          "method": "same public evidence; no private visitor history"
+        }
+      ],
+      "coverage_limits": [
+        "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+        "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+        "Robots, access, cancellation, or budget limits constrained this snapshot."
+      ],
+      "rendered_profile": {
+        "status": "not_tested",
+        "pages_tested": 0
+      }
+    }
+  ],
+  "journeys": [
+    {
+      "id": "journey-intent-pricing",
+      "intent_id": "intent-pricing",
+      "question": "What does the service cost, or how can I obtain a quote?",
+      "entry_page": "https://buffer.com/",
+      "success_criterion": "Locate a price and billing period, or an explicit route to a quote",
+      "status": "blocked",
+      "outcome": "not_reached_in_snapshot",
+      "steps": [],
+      "destination": null,
+      "evidence_refs": [],
+      "deep_link_replay": [],
+      "handoffs": [],
+      "friction": [],
+      "backtracking": {
+        "status": "not_tested",
+        "reason": "BFS chooses a bounded path; it does not invent human browsing behavior."
+      },
+      "context_continuity": {
+        "status": "not_tested",
+        "reason": "No reliable selected product/plan state was observed across interactive steps."
+      },
+      "simulation": "Read-only static link-path replay from a stored snapshot; no live click or form submission.",
+      "scope": {
+        "max_clicks": 4,
+        "network_requests": 0
+      },
+      "coverage_limits": [
+        "Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.",
+        "Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope."
+      ]
+    },
+    {
+      "id": "journey-intent-integrations",
+      "intent_id": "intent-integrations",
+      "question": "Which named tools can this service integrate with?",
+      "entry_page": "https://buffer.com/",
+      "success_criterion": "Locate an explicit integration relationship and a named tool",
+      "status": "blocked",
+      "outcome": "not_reached_in_snapshot",
+      "steps": [],
+      "destination": null,
+      "evidence_refs": [],
+      "deep_link_replay": [],
+      "handoffs": [],
+      "friction": [],
+      "backtracking": {
+        "status": "not_tested",
+        "reason": "BFS chooses a bounded path; it does not invent human browsing behavior."
+      },
+      "context_continuity": {
+        "status": "not_tested",
+        "reason": "No reliable selected product/plan state was observed across interactive steps."
+      },
+      "simulation": "Read-only static link-path replay from a stored snapshot; no live click or form submission.",
+      "scope": {
+        "max_clicks": 4,
+        "network_requests": 0
+      },
+      "coverage_limits": [
+        "Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.",
+        "Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope."
+      ]
+    },
+    {
+      "id": "journey-intent-contact",
+      "intent_id": "intent-contact",
+      "question": "How can I contact the organization for help?",
+      "entry_page": "https://buffer.com/",
+      "success_criterion": "Locate an explicit usable contact method",
+      "status": "blocked",
+      "outcome": "not_reached_in_snapshot",
+      "steps": [],
+      "destination": null,
+      "evidence_refs": [],
+      "deep_link_replay": [],
+      "handoffs": [],
+      "friction": [],
+      "backtracking": {
+        "status": "not_tested",
+        "reason": "BFS chooses a bounded path; it does not invent human browsing behavior."
+      },
+      "context_continuity": {
+        "status": "not_tested",
+        "reason": "No reliable selected product/plan state was observed across interactive steps."
+      },
+      "simulation": "Read-only static link-path replay from a stored snapshot; no live click or form submission.",
+      "scope": {
+        "max_clicks": 4,
+        "network_requests": 0
+      },
+      "coverage_limits": [
+        "Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.",
+        "Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope."
+      ]
+    }
+  ],
+  "claims": [],
+  "recommendations": [
+    {
+      "id": "recommendation-intent-pricing",
+      "intent_ids": [
+        "intent-pricing"
+      ],
+      "kind": "owner_input",
+      "summary": "Make the pricing answer explicit where appropriate to this site's business model.",
+      "priority": "medium",
+      "mechanism": "A concise source passage can supply the facts the tested intent could not retrieve.",
+      "evidence_refs": [],
+      "assumptions": [
+        "The owner confirms this intent is relevant.",
+        "Missing business facts require owner input; no prices, policies, or eligibility rules are invented."
+      ],
+      "implementation": "Review an owner-confirmed authoritative page. Confirm with the owner: a price and billing period, or an explicit route to a quote. For public plans, state the verified plan name, amount, currency and billing interval together; if quote-based, give the actual route to request a quote. Link the authoritative answer from relevant navigation and rerun the pricing intent with the same capture scope. Do not invent missing business facts.",
+      "verification": "Repeat the recorded configurations; inspect exact supporting quotes.",
+      "simulation_status": "not_simulated",
+      "reason": "Unknown business facts cannot be credibly synthesized into a fix.",
+      "explanation": {
+        "title": "Make the pricing answer explicit where appropriate to this site's business model.",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "recommendation-intent-integrations",
+      "intent_ids": [
+        "intent-integrations"
+      ],
+      "kind": "owner_input",
+      "summary": "Make the integrations answer explicit where appropriate to this site's business model.",
+      "priority": "medium",
+      "mechanism": "A concise source passage can supply the facts the tested intent could not retrieve.",
+      "evidence_refs": [],
+      "assumptions": [
+        "The owner confirms this intent is relevant.",
+        "Missing business facts require owner input; no prices, policies, or eligibility rules are invented."
+      ],
+      "implementation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit integration relationship and a named tool. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the integrations intent with the same capture scope. Do not invent missing business facts.",
+      "verification": "Repeat the recorded configurations; inspect exact supporting quotes.",
+      "simulation_status": "not_simulated",
+      "reason": "Unknown business facts cannot be credibly synthesized into a fix.",
+      "explanation": {
+        "title": "Make the integrations answer explicit where appropriate to this site's business model.",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "recommendation-intent-contact",
+      "intent_ids": [
+        "intent-contact"
+      ],
+      "kind": "owner_input",
+      "summary": "Make the contact answer explicit where appropriate to this site's business model.",
+      "priority": "medium",
+      "mechanism": "A concise source passage can supply the facts the tested intent could not retrieve.",
+      "evidence_refs": [],
+      "assumptions": [
+        "The owner confirms this intent is relevant.",
+        "Missing business facts require owner input; no prices, policies, or eligibility rules are invented."
+      ],
+      "implementation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit usable contact method. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the contact intent with the same capture scope. Do not invent missing business facts.",
+      "verification": "Repeat the recorded configurations; inspect exact supporting quotes.",
+      "simulation_status": "not_simulated",
+      "reason": "Unknown business facts cannot be credibly synthesized into a fix.",
+      "explanation": {
+        "title": "Make the contact answer explicit where appropriate to this site's business model.",
+        "meaning": ""
+      }
+    }
+  ],
+  "local_simulations": [],
+  "artifacts": {},
+  "site_type": {
+    "value": "saas",
+    "inferred": "generic",
+    "override": true,
+    "confidence": "low",
+    "reasons": [],
+    "method": "Disclosed phrase evidence; ambiguous ties use generic."
+  },
+  "limitations": [
+    "Robots policy unknown; target content was not inspected",
+    "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+    "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+    "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+    "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+    "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+    "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+    "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+    "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+    "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+    "Evidence hashes identify captured bytes, not the truth of a website's claims."
+  ],
+  "provenance": {
+    "configuration": {
+      "url": "https://buffer.com/",
+      "max_pages": 10,
+      "render": true,
+      "max_seconds": 120,
+      "max_depth": 3,
+      "site_type": "saas"
+    },
+    "versions": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+      "engine": "BrandLens 1.1.0",
+      "beautifulsoup4": "4.15.0",
+      "lxml": "6.1.3",
+      "requests": "2.34.2",
+      "jsonschema": "4.26.0",
+      "playwright": "1.62.0"
+    },
+    "capabilities": {
+      "deterministic_audit": {
+        "status": "available",
+        "method": "Shared capture with deterministic specialist checks"
+      },
+      "rendering": {
+        "status": "available",
+        "method": "Isolated captured HTML; external network blocked",
+        "detail": "Actual launch and page coverage are reported per run; external JavaScript apps may remain untested."
+      },
+      "external_corroboration": {
+        "status": "unavailable",
+        "reason": "No independent public search adapter is configured in this release."
+      },
+      "model_answers": {
+        "status": "unavailable",
+        "reason": "Grounded extractive simulation is used; no model provider is invoked."
+      },
+      "observed_ai_citations": {
+        "status": "not_assessed",
+        "reason": "No real provider citation collection method is configured."
+      },
+      "network_isolation": {
+        "status": "application_enforced",
+        "reason": "Pinned public destinations for HTTP; browser capture replay blocks all network. OS/container egress policy is deployment-specific."
+      }
+    },
+    "capture_ids": [],
+    "skill_runs": [
+      {
+        "skill": "crawl-render-audit",
+        "status": "completed",
+        "duration_seconds": 0.167
+      },
+      {
+        "skill": "ai-discoverability-audit",
+        "status": "completed",
+        "duration_seconds": 0.002
+      },
+      {
+        "skill": "freshness-corroboration",
+        "status": "completed",
+        "duration_seconds": 0.001
+      },
+      {
+        "skill": "answerability-simulation",
+        "status": "completed",
+        "duration_seconds": 0.001
+      },
+      {
+        "skill": "engagement-audit",
+        "status": "completed",
+        "duration_seconds": 0.0
+      },
+      {
+        "skill": "ai-trust-integrity",
+        "status": "completed",
+        "duration_seconds": 0.001
+      }
+    ],
+    "timings": {
+      "duration_seconds": 0.212
+    },
+    "mode": "live",
+    "scoring_version": "bl-checks-1",
+    "models_used": [],
+    "replay_policy": "Stored artifacts only; opening this report does not re-fetch the target."
+  },
+  "audit_metadata": {
+    "pages_crawled": 0,
+    "pages_analyzed": 0,
+    "pages_rendered": 0,
+    "duration_seconds": 0.212,
+    "skipped_by_robots_count": 1,
+    "fetch_errors_count": 0
+  },
+  "relationships": {
+    "nodes": [
+      {
+        "id": "discoverability.extractability",
+        "kind": "check",
+        "label": "discoverability.extractability",
+        "evidence_refs": []
+      },
+      {
+        "id": "discoverability.rendered-comparison",
+        "kind": "check",
+        "label": "discoverability.rendered-comparison",
+        "evidence_refs": []
+      },
+      {
+        "id": "discoverability.structured-data-parse",
+        "kind": "check",
+        "label": "discoverability.structured-data-parse",
+        "evidence_refs": []
+      },
+      {
+        "id": "discoverability.entity-context",
+        "kind": "check",
+        "label": "discoverability.entity-context",
+        "evidence_refs": []
+      },
+      {
+        "id": "freshness.contextual-agreement",
+        "kind": "check",
+        "label": "freshness.contextual-agreement",
+        "evidence_refs": []
+      },
+      {
+        "id": "freshness.external-corroboration",
+        "kind": "check",
+        "label": "freshness.external-corroboration",
+        "evidence_refs": []
+      },
+      {
+        "id": "answerability.pricing",
+        "kind": "check",
+        "label": "answerability.pricing",
+        "evidence_refs": []
+      },
+      {
+        "id": "answerability.integrations",
+        "kind": "check",
+        "label": "answerability.integrations",
+        "evidence_refs": []
+      },
+      {
+        "id": "answerability.contact",
+        "kind": "check",
+        "label": "answerability.contact",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.journey.pricing",
+        "kind": "check",
+        "label": "engagement.journey.pricing",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.journey.integrations",
+        "kind": "check",
+        "label": "engagement.journey.integrations",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.journey.contact",
+        "kind": "check",
+        "label": "engagement.journey.contact",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.form-labels",
+        "kind": "check",
+        "label": "engagement.form-labels",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.keyboard",
+        "kind": "check",
+        "label": "engagement.keyboard",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.mobile",
+        "kind": "check",
+        "label": "engagement.mobile",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.overlays",
+        "kind": "check",
+        "label": "engagement.overlays",
+        "evidence_refs": []
+      },
+      {
+        "id": "engagement.link-labels",
+        "kind": "check",
+        "label": "engagement.link-labels",
+        "evidence_refs": []
+      },
+      {
+        "id": "integrity.instruction-scan",
+        "kind": "check",
+        "label": "integrity.instruction-scan",
+        "evidence_refs": []
+      },
+      {
+        "id": "intent-pricing",
+        "kind": "intent",
+        "label": "What does the service cost, or how can I obtain a quote?",
+        "evidence_refs": []
+      },
+      {
+        "id": "intent-integrations",
+        "kind": "intent",
+        "label": "Which named tools can this service integrate with?",
+        "evidence_refs": []
+      },
+      {
+        "id": "intent-contact",
+        "kind": "intent",
+        "label": "How can I contact the organization for help?",
+        "evidence_refs": []
+      }
+    ],
+    "edges": [],
+    "highest_leverage": []
+  },
+  "dimension_scores": {
+    "discoverability": null,
+    "answerability": null,
+    "engagement": null,
+    "freshness": null,
+    "trust_integrity": null
+  },
+  "overall_score": null,
+  "priority_order": [],
+  "proactive_recommendations": [
+    {
+      "id": "recommendation-intent-pricing",
+      "intent_ids": [
+        "intent-pricing"
+      ],
+      "kind": "owner_input",
+      "summary": "Make the pricing answer explicit where appropriate to this site's business model.",
+      "priority": "medium",
+      "mechanism": "A concise source passage can supply the facts the tested intent could not retrieve.",
+      "evidence_refs": [],
+      "assumptions": [
+        "The owner confirms this intent is relevant.",
+        "Missing business facts require owner input; no prices, policies, or eligibility rules are invented."
+      ],
+      "implementation": "Review an owner-confirmed authoritative page. Confirm with the owner: a price and billing period, or an explicit route to a quote. For public plans, state the verified plan name, amount, currency and billing interval together; if quote-based, give the actual route to request a quote. Link the authoritative answer from relevant navigation and rerun the pricing intent with the same capture scope. Do not invent missing business facts.",
+      "verification": "Repeat the recorded configurations; inspect exact supporting quotes.",
+      "simulation_status": "not_simulated",
+      "reason": "Unknown business facts cannot be credibly synthesized into a fix.",
+      "explanation": {
+        "title": "Make the pricing answer explicit where appropriate to this site's business model.",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "recommendation-intent-integrations",
+      "intent_ids": [
+        "intent-integrations"
+      ],
+      "kind": "owner_input",
+      "summary": "Make the integrations answer explicit where appropriate to this site's business model.",
+      "priority": "medium",
+      "mechanism": "A concise source passage can supply the facts the tested intent could not retrieve.",
+      "evidence_refs": [],
+      "assumptions": [
+        "The owner confirms this intent is relevant.",
+        "Missing business facts require owner input; no prices, policies, or eligibility rules are invented."
+      ],
+      "implementation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit integration relationship and a named tool. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the integrations intent with the same capture scope. Do not invent missing business facts.",
+      "verification": "Repeat the recorded configurations; inspect exact supporting quotes.",
+      "simulation_status": "not_simulated",
+      "reason": "Unknown business facts cannot be credibly synthesized into a fix.",
+      "explanation": {
+        "title": "Make the integrations answer explicit where appropriate to this site's business model.",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "recommendation-intent-contact",
+      "intent_ids": [
+        "intent-contact"
+      ],
+      "kind": "owner_input",
+      "summary": "Make the contact answer explicit where appropriate to this site's business model.",
+      "priority": "medium",
+      "mechanism": "A concise source passage can supply the facts the tested intent could not retrieve.",
+      "evidence_refs": [],
+      "assumptions": [
+        "The owner confirms this intent is relevant.",
+        "Missing business facts require owner input; no prices, policies, or eligibility rules are invented."
+      ],
+      "implementation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit usable contact method. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the contact intent with the same capture scope. Do not invent missing business facts.",
+      "verification": "Repeat the recorded configurations; inspect exact supporting quotes.",
+      "simulation_status": "not_simulated",
+      "reason": "Unknown business facts cannot be credibly synthesized into a fix.",
+      "explanation": {
+        "title": "Make the contact answer explicit where appropriate to this site's business model.",
+        "meaning": ""
+      }
+    }
+  ],
+  "simulations": {
+    "answerability": [
+      {
+        "kind": "answerability",
+        "prompt": "What does the service cost, or how can I obtain a quote?",
+        "result": "blocked",
+        "detail": {
+          "answer": "",
+          "id": "intent-pricing",
+          "key": "pricing",
+          "entry_page": "https://buffer.com/",
+          "success_criterion": "Locate a price and billing period, or an explicit route to a quote",
+          "required_facts": [
+            "a price and billing period, or an explicit route to a quote"
+          ],
+          "importance": "high",
+          "persona": "first-time visitor",
+          "context": {
+            "device": "desktop",
+            "history": "none; explicit simulation input",
+            "language": "English rule coverage"
+          },
+          "status": "blocked",
+          "evidence": [],
+          "evidence_refs": [],
+          "missing_facts": [
+            "a price and billing period, or an explicit route to a quote"
+          ],
+          "missing_information": [
+            "a price and billing period, or an explicit route to a quote"
+          ],
+          "failure_reason": "access_failure",
+          "recommendation": "Review an owner-confirmed authoritative page. Confirm with the owner: a price and billing period, or an explicit route to a quote. For public plans, state the verified plan name, amount, currency and billing interval together; if quote-based, give the actual route to request a quote. Link the authoritative answer from relevant navigation and rerun the pricing intent with the same capture scope. Do not invent missing business facts.",
+          "sensitivity": {
+            "supported": 0,
+            "tested": 4,
+            "numerator": 0,
+            "denominator": 4,
+            "configurations": [
+              {
+                "id": "p1-sentences",
+                "question": "What are the plan prices or quote options?",
+                "segmentation": "sentences",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "a price and billing period, or an explicit route to a quote"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p1-overlapping_480_chars",
+                "question": "What are the plan prices or quote options?",
+                "segmentation": "overlapping_480_chars",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "a price and billing period, or an explicit route to a quote"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p2-sentences",
+                "question": "How can a new customer learn the cost?",
+                "segmentation": "sentences",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "a price and billing period, or an explicit route to a quote"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p2-overlapping_480_chars",
+                "question": "How can a new customer learn the cost?",
+                "segmentation": "overlapping_480_chars",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "a price and billing period, or an explicit route to a quote"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              }
+            ]
+          },
+          "context_variants": [
+            {
+              "persona": "first-time visitor",
+              "device": "desktop",
+              "status": "blocked",
+              "method": "raw text retrieval"
+            },
+            {
+              "persona": "returning visitor",
+              "device": "desktop",
+              "status": "blocked",
+              "method": "same public evidence; no private visitor history"
+            }
+          ],
+          "coverage_limits": [
+            "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+            "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+            "Robots, access, cancellation, or budget limits constrained this snapshot."
+          ],
+          "rendered_profile": {
+            "status": "not_tested",
+            "pages_tested": 0
+          }
+        },
+        "evidence_refs": []
+      },
+      {
+        "kind": "answerability",
+        "prompt": "Which named tools can this service integrate with?",
+        "result": "blocked",
+        "detail": {
+          "answer": "",
+          "id": "intent-integrations",
+          "key": "integrations",
+          "entry_page": "https://buffer.com/",
+          "success_criterion": "Locate an explicit integration relationship and a named tool",
+          "required_facts": [
+            "an explicit integration relationship and a named tool"
+          ],
+          "importance": "medium",
+          "persona": "first-time visitor",
+          "context": {
+            "device": "desktop",
+            "history": "none; explicit simulation input",
+            "language": "English rule coverage"
+          },
+          "status": "blocked",
+          "evidence": [],
+          "evidence_refs": [],
+          "missing_facts": [
+            "an explicit integration relationship and a named tool"
+          ],
+          "missing_information": [
+            "an explicit integration relationship and a named tool"
+          ],
+          "failure_reason": "access_failure",
+          "recommendation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit integration relationship and a named tool. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the integrations intent with the same capture scope. Do not invent missing business facts.",
+          "sensitivity": {
+            "supported": 0,
+            "tested": 4,
+            "numerator": 0,
+            "denominator": 4,
+            "configurations": [
+              {
+                "id": "p1-sentences",
+                "question": "Which applications connect to the software?",
+                "segmentation": "sentences",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit integration relationship and a named tool"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p1-overlapping_480_chars",
+                "question": "Which applications connect to the software?",
+                "segmentation": "overlapping_480_chars",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit integration relationship and a named tool"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p2-sentences",
+                "question": "What tools are supported integrations?",
+                "segmentation": "sentences",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit integration relationship and a named tool"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p2-overlapping_480_chars",
+                "question": "What tools are supported integrations?",
+                "segmentation": "overlapping_480_chars",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit integration relationship and a named tool"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              }
+            ]
+          },
+          "context_variants": [
+            {
+              "persona": "first-time visitor",
+              "device": "desktop",
+              "status": "blocked",
+              "method": "raw text retrieval"
+            },
+            {
+              "persona": "returning visitor",
+              "device": "desktop",
+              "status": "blocked",
+              "method": "same public evidence; no private visitor history"
+            }
+          ],
+          "coverage_limits": [
+            "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+            "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+            "Robots, access, cancellation, or budget limits constrained this snapshot."
+          ],
+          "rendered_profile": {
+            "status": "not_tested",
+            "pages_tested": 0
+          }
+        },
+        "evidence_refs": []
+      },
+      {
+        "kind": "answerability",
+        "prompt": "How can I contact the organization for help?",
+        "result": "blocked",
+        "detail": {
+          "answer": "",
+          "id": "intent-contact",
+          "key": "contact",
+          "entry_page": "https://buffer.com/",
+          "success_criterion": "Locate an explicit usable contact method",
+          "required_facts": [
+            "an explicit usable contact method"
+          ],
+          "importance": "high",
+          "persona": "first-time visitor",
+          "context": {
+            "device": "desktop",
+            "history": "none; explicit simulation input",
+            "language": "English rule coverage"
+          },
+          "status": "blocked",
+          "evidence": [],
+          "evidence_refs": [],
+          "missing_facts": [
+            "an explicit usable contact method"
+          ],
+          "missing_information": [
+            "an explicit usable contact method"
+          ],
+          "failure_reason": "access_failure",
+          "recommendation": "Review an owner-confirmed authoritative page. Confirm with the owner: an explicit usable contact method. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the contact intent with the same capture scope. Do not invent missing business facts.",
+          "sensitivity": {
+            "supported": 0,
+            "tested": 4,
+            "numerator": 0,
+            "denominator": 4,
+            "configurations": [
+              {
+                "id": "p1-sentences",
+                "question": "Where can a visitor reach support?",
+                "segmentation": "sentences",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit usable contact method"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p1-overlapping_480_chars",
+                "question": "Where can a visitor reach support?",
+                "segmentation": "overlapping_480_chars",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit usable contact method"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p2-sentences",
+                "question": "Which contact method is available for assistance?",
+                "segmentation": "sentences",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit usable contact method"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              },
+              {
+                "id": "p2-overlapping_480_chars",
+                "question": "Which contact method is available for assistance?",
+                "segmentation": "overlapping_480_chars",
+                "retrieval_profile": "raw_html_text",
+                "status": "insufficient_evidence",
+                "supported_facts": [],
+                "missing_facts": [
+                  "an explicit usable contact method"
+                ],
+                "retrieved_count": 0,
+                "evidence": []
+              }
+            ]
+          },
+          "context_variants": [
+            {
+              "persona": "first-time visitor",
+              "device": "desktop",
+              "status": "blocked",
+              "method": "raw text retrieval"
+            },
+            {
+              "persona": "returning visitor",
+              "device": "desktop",
+              "status": "blocked",
+              "method": "same public evidence; no private visitor history"
+            }
+          ],
+          "coverage_limits": [
+            "Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.",
+            "An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.",
+            "Robots, access, cancellation, or budget limits constrained this snapshot."
+          ],
+          "rendered_profile": {
+            "status": "not_tested",
+            "pages_tested": 0
+          }
+        },
+        "evidence_refs": []
+      }
+    ],
+    "engagement": [
+      {
+        "kind": "engagement",
+        "prompt": "Visitor task",
+        "result": "blocked",
+        "detail": {
+          "id": "journey-intent-pricing",
+          "intent_id": "intent-pricing",
+          "question": "What does the service cost, or how can I obtain a quote?",
+          "entry_page": "https://buffer.com/",
+          "success_criterion": "Locate a price and billing period, or an explicit route to a quote",
+          "status": "blocked",
+          "outcome": "not_reached_in_snapshot",
+          "steps": [],
+          "destination": null,
+          "evidence_refs": [],
+          "deep_link_replay": [],
+          "handoffs": [],
+          "friction": [],
+          "backtracking": {
+            "status": "not_tested",
+            "reason": "BFS chooses a bounded path; it does not invent human browsing behavior."
+          },
+          "context_continuity": {
+            "status": "not_tested",
+            "reason": "No reliable selected product/plan state was observed across interactive steps."
+          },
+          "simulation": "Read-only static link-path replay from a stored snapshot; no live click or form submission.",
+          "scope": {
+            "max_clicks": 4,
+            "network_requests": 0
+          },
+          "coverage_limits": [
+            "Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.",
+            "Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope."
+          ]
+        },
+        "evidence_refs": []
+      },
+      {
+        "kind": "engagement",
+        "prompt": "Visitor task",
+        "result": "blocked",
+        "detail": {
+          "id": "journey-intent-integrations",
+          "intent_id": "intent-integrations",
+          "question": "Which named tools can this service integrate with?",
+          "entry_page": "https://buffer.com/",
+          "success_criterion": "Locate an explicit integration relationship and a named tool",
+          "status": "blocked",
+          "outcome": "not_reached_in_snapshot",
+          "steps": [],
+          "destination": null,
+          "evidence_refs": [],
+          "deep_link_replay": [],
+          "handoffs": [],
+          "friction": [],
+          "backtracking": {
+            "status": "not_tested",
+            "reason": "BFS chooses a bounded path; it does not invent human browsing behavior."
+          },
+          "context_continuity": {
+            "status": "not_tested",
+            "reason": "No reliable selected product/plan state was observed across interactive steps."
+          },
+          "simulation": "Read-only static link-path replay from a stored snapshot; no live click or form submission.",
+          "scope": {
+            "max_clicks": 4,
+            "network_requests": 0
+          },
+          "coverage_limits": [
+            "Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.",
+            "Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope."
+          ]
+        },
+        "evidence_refs": []
+      },
+      {
+        "kind": "engagement",
+        "prompt": "Visitor task",
+        "result": "blocked",
+        "detail": {
+          "id": "journey-intent-contact",
+          "intent_id": "intent-contact",
+          "question": "How can I contact the organization for help?",
+          "entry_page": "https://buffer.com/",
+          "success_criterion": "Locate an explicit usable contact method",
+          "status": "blocked",
+          "outcome": "not_reached_in_snapshot",
+          "steps": [],
+          "destination": null,
+          "evidence_refs": [],
+          "deep_link_replay": [],
+          "handoffs": [],
+          "friction": [],
+          "backtracking": {
+            "status": "not_tested",
+            "reason": "BFS chooses a bounded path; it does not invent human browsing behavior."
+          },
+          "context_continuity": {
+            "status": "not_tested",
+            "reason": "No reliable selected product/plan state was observed across interactive steps."
+          },
+          "simulation": "Read-only static link-path replay from a stored snapshot; no live click or form submission.",
+          "scope": {
+            "max_clicks": 4,
+            "network_requests": 0
+          },
+          "coverage_limits": [
+            "Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.",
+            "Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope."
+          ]
+        },
+        "evidence_refs": []
+      }
+    ]
+  },
+  "reader_summary": {
+    "headline": "We could not assess your page content yet",
+    "meaning": "No pages were analyzed. A high score here would not mean the website is ready. Review access rules and fetch errors, then try again.",
+    "assessed": false,
+    "score_explanation": "Passing check weight divided by all applicable check weight. Blocked and unknown checks remain in the denominator. Below 50% coverage a dimension is unavailable; incomplete coverage is provisional.",
+    "priority_explanation": "Severity, unique affected tested intents, evidence strength, observed page reach, estimated effort, then stable ID. Effort and task importance are review assumptions; no revenue impact is predicted.",
+    "scope": "0 pages analyzed. Results apply to the pages and checks completed, not necessarily the entire website.",
+    "limitations": "Robots policy unknown; target content was not inspected Raw text is an HTML extraction profile; external CSS visibility is not fully known Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support. Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false. English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured. Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately. A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested. Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects. External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked. Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification. Evidence hashes identify captured bytes, not the truth of a website's claims.",
+    "rendering_note": "0 captured pages rendered in isolation; external network effects are disabled. This is a tested retrieval profile, not every AI assistant."
+  },
+  "dimension_explanations": {
+    "discoverability": {
+      "label": "Easy for AI to read",
+      "meaning": "Can automated readers find and understand your website?"
+    },
+    "freshness": {
+      "label": "Consistent information",
+      "meaning": "Do different pages tell the same story?"
+    },
+    "answerability": {
+      "label": "Clear answers",
+      "meaning": "Can the checked text answer common customer questions?"
+    },
+    "engagement": {
+      "label": "Easy to navigate",
+      "meaning": "Can visitors reach important information through your links?"
+    },
+    "trust_integrity": {
+      "label": "Trustworthy content",
+      "meaning": "Do automated readers and people receive consistent, visible information?"
+    }
+  }
+}

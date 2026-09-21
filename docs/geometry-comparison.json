@@ -1,0 +1,807 @@
+{
+  "baseline": {
+    "index-1440": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 81,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 80,
+          "y": 0,
+          "width": 1280,
+          "height": 80,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-frame": {
+          "x": 80,
+          "y": 81,
+          "width": 1280,
+          "height": 3763.03125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-hero": {
+          "x": 81,
+          "y": 81,
+          "width": 1278,
+          "height": 1294.3125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".brand-showcase": {
+          "x": 763.921875,
+          "y": 207.71875,
+          "width": 541.0625,
+          "height": 450,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".product-window": {
+          "x": 135,
+          "y": 828.9375,
+          "width": 1169.984375,
+          "height": 546.375,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px 8px 0px 0px"
+        },
+        ".site-footer": {
+          "x": 80,
+          "y": 3844.03125,
+          "width": 1280,
+          "height": 180.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "audit-1440": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 81,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 80,
+          "y": 0,
+          "width": 1280,
+          "height": 80,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-layout": {
+          "x": 80,
+          "y": 457.84375,
+          "width": 1280,
+          "height": 685.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-form-card": {
+          "x": 125,
+          "y": 457.84375,
+          "width": 572.5,
+          "height": 600.140625,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "7px"
+        },
+        ".url-field": {
+          "x": 158,
+          "y": 653.296875,
+          "width": 506.5,
+          "height": 51.4375,
+          "background": "rgb(13, 20, 37) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px"
+        },
+        "#page-budget": {
+          "x": 158,
+          "y": 754.53125,
+          "width": 506.5,
+          "height": 38,
+          "background": "rgb(20, 29, 19) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        "#audit-submit": {
+          "x": 158,
+          "y": 876.71875,
+          "width": 506.5,
+          "height": 53.4375,
+          "background": "rgb(202, 233, 163) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".audit-aside": {
+          "x": 742.5,
+          "y": 457.84375,
+          "width": 572.5,
+          "height": 587.90625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".site-footer": {
+          "x": 80,
+          "y": 1142.984375,
+          "width": 1280,
+          "height": 180.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "demo-1440": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 81,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 80,
+          "y": 0,
+          "width": 1280,
+          "height": 80,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-workspace": {
+          "x": 0,
+          "y": 81,
+          "width": 1440,
+          "height": 1296.796875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-sidebar": {
+          "x": 0,
+          "y": 88,
+          "width": 210,
+          "height": 912,
+          "background": "rgb(23, 31, 24) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-main": {
+          "x": 210,
+          "y": 81,
+          "width": 1230,
+          "height": 1296.796875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".dashboard-stats": {
+          "x": 240,
+          "y": 511.015625,
+          "width": 1170,
+          "height": 151.09375,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".site-footer": {
+          "x": 80,
+          "y": 1377.796875,
+          "width": 1280,
+          "height": 180.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "index-390": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 71,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 70,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-frame": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 4550.203125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-hero": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 1679.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".brand-showcase": {
+          "x": 20,
+          "y": 598.28125,
+          "width": 350,
+          "height": 375,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".product-window": {
+          "x": 20,
+          "y": 1103.28125,
+          "width": 350,
+          "height": 647.21875,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px 8px 0px 0px"
+        },
+        ".site-footer": {
+          "x": 0,
+          "y": 4621.203125,
+          "width": 390,
+          "height": 213.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "audit-390": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 71,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 70,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-layout": {
+          "x": 0,
+          "y": 412.4375,
+          "width": 390,
+          "height": 1218.5625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-form-card": {
+          "x": 20,
+          "y": 412.4375,
+          "width": 350,
+          "height": 592.0625,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "7px"
+        },
+        ".url-field": {
+          "x": 41,
+          "y": 613.6875,
+          "width": 308,
+          "height": 49.796875,
+          "background": "rgb(13, 20, 37) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px"
+        },
+        "#page-budget": {
+          "x": 41,
+          "y": 713.28125,
+          "width": 308,
+          "height": 38,
+          "background": "rgb(20, 29, 19) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        "#audit-submit": {
+          "x": 41,
+          "y": 833.875,
+          "width": 308,
+          "height": 51.796875,
+          "background": "rgb(202, 233, 163) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".audit-aside": {
+          "x": 20,
+          "y": 1032.5,
+          "width": 350,
+          "height": 548.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".site-footer": {
+          "x": 0,
+          "y": 1631,
+          "width": 390,
+          "height": 213.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "demo-390": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 71,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 70,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-workspace": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 2194.421875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-sidebar": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 212.09375,
+          "background": "rgb(23, 31, 24) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-main": {
+          "x": 0,
+          "y": 283.09375,
+          "width": 390,
+          "height": 1982.328125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".dashboard-stats": {
+          "x": 16,
+          "y": 798.96875,
+          "width": 358,
+          "height": 274.46875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".site-footer": {
+          "x": 0,
+          "y": 2265.421875,
+          "width": 390,
+          "height": 213.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "errors": [
+      "Cannot set properties of null (setting 'textContent')",
+      "Cannot set properties of null (setting 'textContent')"
+    ]
+  },
+  "final": {
+    "index-1440": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 81,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 80,
+          "y": 0,
+          "width": 1280,
+          "height": 80,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-frame": {
+          "x": 80,
+          "y": 81,
+          "width": 1280,
+          "height": 3763.03125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-hero": {
+          "x": 81,
+          "y": 81,
+          "width": 1278,
+          "height": 1294.3125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".brand-showcase": {
+          "x": 763.921875,
+          "y": 207.71875,
+          "width": 541.0625,
+          "height": 450,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".product-window": {
+          "x": 135,
+          "y": 828.9375,
+          "width": 1169.984375,
+          "height": 546.375,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px 8px 0px 0px"
+        },
+        ".site-footer": {
+          "x": 80,
+          "y": 3844.03125,
+          "width": 1280,
+          "height": 180.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "audit-1440": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 81,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 80,
+          "y": 0,
+          "width": 1280,
+          "height": 80,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-layout": {
+          "x": 80,
+          "y": 457.84375,
+          "width": 1280,
+          "height": 685.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-form-card": {
+          "x": 125,
+          "y": 457.84375,
+          "width": 572.5,
+          "height": 600.140625,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "7px"
+        },
+        ".url-field": {
+          "x": 158,
+          "y": 653.296875,
+          "width": 506.5,
+          "height": 51.4375,
+          "background": "rgb(13, 20, 37) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px"
+        },
+        "#page-budget": {
+          "x": 158,
+          "y": 754.53125,
+          "width": 506.5,
+          "height": 38,
+          "background": "rgb(20, 29, 19) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        "#audit-submit": {
+          "x": 158,
+          "y": 876.71875,
+          "width": 506.5,
+          "height": 53.4375,
+          "background": "rgb(202, 233, 163) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".audit-aside": {
+          "x": 742.5,
+          "y": 457.84375,
+          "width": 572.5,
+          "height": 587.90625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".site-footer": {
+          "x": 80,
+          "y": 1142.984375,
+          "width": 1280,
+          "height": 180.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "demo-1440": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 81,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 80,
+          "y": 0,
+          "width": 1280,
+          "height": 80,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-workspace": {
+          "x": 0,
+          "y": 81,
+          "width": 1440,
+          "height": 1296.796875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-sidebar": {
+          "x": 0,
+          "y": 88,
+          "width": 210,
+          "height": 912,
+          "background": "rgb(23, 31, 24) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-main": {
+          "x": 210,
+          "y": 81,
+          "width": 1230,
+          "height": 1296.796875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".dashboard-stats": {
+          "x": 240,
+          "y": 511.015625,
+          "width": 1170,
+          "height": 151.09375,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".site-footer": {
+          "x": 80,
+          "y": 1377.796875,
+          "width": 1280,
+          "height": 180.140625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "index-390": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 71,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 70,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-frame": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 4550.203125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".home-hero": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 1679.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".brand-showcase": {
+          "x": 20,
+          "y": 598.28125,
+          "width": 350,
+          "height": 375,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".product-window": {
+          "x": 20,
+          "y": 1103.28125,
+          "width": 350,
+          "height": 647.21875,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px 8px 0px 0px"
+        },
+        ".site-footer": {
+          "x": 0,
+          "y": 4621.203125,
+          "width": 390,
+          "height": 213.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "audit-390": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 71,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 70,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-layout": {
+          "x": 0,
+          "y": 412.4375,
+          "width": 390,
+          "height": 1218.5625,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".audit-form-card": {
+          "x": 20,
+          "y": 412.4375,
+          "width": 350,
+          "height": 592.0625,
+          "background": "rgb(28, 35, 31) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "7px"
+        },
+        ".url-field": {
+          "x": 41,
+          "y": 613.6875,
+          "width": 308,
+          "height": 49.796875,
+          "background": "rgb(13, 20, 37) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "8px"
+        },
+        "#page-budget": {
+          "x": 41,
+          "y": 713.28125,
+          "width": 308,
+          "height": 38,
+          "background": "rgb(20, 29, 19) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        "#audit-submit": {
+          "x": 41,
+          "y": 833.875,
+          "width": 308,
+          "height": 51.796875,
+          "background": "rgb(202, 233, 163) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".audit-aside": {
+          "x": 20,
+          "y": 1032.5,
+          "width": 350,
+          "height": 548.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".site-footer": {
+          "x": 0,
+          "y": 1631,
+          "width": 390,
+          "height": 213.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "demo-390": {
+      "boxes": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 71,
+          "background": "rgba(20, 25, 22, 0.93) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".nav-shell": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 70,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-workspace": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 2194.421875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-sidebar": {
+          "x": 0,
+          "y": 71,
+          "width": 390,
+          "height": 212.09375,
+          "background": "rgb(23, 31, 24) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".report-main": {
+          "x": 0,
+          "y": 283.09375,
+          "width": 390,
+          "height": 1982.328125,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        },
+        ".dashboard-stats": {
+          "x": 16,
+          "y": 798.96875,
+          "width": 358,
+          "height": 274.46875,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "5px"
+        },
+        ".site-footer": {
+          "x": 0,
+          "y": 2265.421875,
+          "width": 390,
+          "height": 213.5,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "borderRadius": "0px"
+        }
+      },
+      "overflow": false
+    },
+    "errors": []
+  }
+}

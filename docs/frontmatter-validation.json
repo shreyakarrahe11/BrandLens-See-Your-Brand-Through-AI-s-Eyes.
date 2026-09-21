@@ -1,0 +1,13 @@
+{
+  "validated_skills": [
+    "audit-orchestrator",
+    "crawl-render-audit",
+    "ai-discoverability-audit",
+    "freshness-corroboration",
+    "answerability-simulation",
+    "engagement-audit",
+    "ai-trust-integrity"
+  ],
+  "method": "YAML parse and Agent Skills specification field/type/length/naming checks",
+  "note": "The available generic quick_validate.py rejects the official optional compatibility field; it was not used as the contest format authority."
+}

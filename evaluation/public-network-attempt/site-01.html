@@ -1,0 +1,593 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta http-equiv='Content-Security-Policy' content="default-src 'none'; style-src 'unsafe-inline'; img-src data:"><title>BrandLens audit report</title><style>body{max-width:960px;margin:40px auto;padding:0 24px;font:16px/1.6 system-ui;color:#24352f;background:#f7f8f3}article,details{border:1px solid #bac6bd;padding:20px;border-radius:12px;margin:16px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}td,th{padding:8px;text-align:left;border-bottom:1px solid #cad3cc}h1{line-height:1.2}small{color:#466052}summary{cursor:pointer}a{color:#205b48}code{overflow-wrap:anywhere}@media print{details{display:block}article{break-inside:avoid}}</style></head><body><h1>BrandLens</h1><p>See Your Brand Through AI’s Eyes.</p><p>https://books.toscrape.com/<br>2026-09-13T00:16:42.137570+00:00 · partial · live</p><h2>Overview</h2><p>No pages were analyzed. A high score here would not mean the website is ready. Review access rules and fetch errors, then try again.</p><p>Passing check weight divided by all applicable check weight. Blocked and unknown checks remain in the denominator. Below 50% coverage a dimension is unavailable; incomplete coverage is provisional.</p><table><tr><th>Dimension</th><th>Score</th><th>Coverage</th><th>Status</th></tr><tr><td>discoverability</td><td>Not assessed</td><td>0/3 check weight</td><td>unavailable</td></tr><tr><td>answerability</td><td>Not assessed</td><td>0/6 check weight</td><td>unavailable</td></tr><tr><td>engagement</td><td>Not assessed</td><td>0/7 check weight</td><td>unavailable</td></tr><tr><td>freshness</td><td>Not assessed</td><td>0/2 check weight</td><td>unavailable</td></tr><tr><td>trust_integrity</td><td>Not assessed</td><td>0/1 check weight</td><td>unavailable</td></tr></table><h2>Findings and recommendations</h2><p>No defects were established by the completed checks. Review coverage before interpreting this result.</p><h2>Intent Lab</h2><details><summary>How long does delivery take and where is delivery available?</summary><pre>{
+  &quot;id&quot;: &quot;intent-delivery&quot;,
+  &quot;key&quot;: &quot;delivery&quot;,
+  &quot;question&quot;: &quot;How long does delivery take and where is delivery available?&quot;,
+  &quot;entry_page&quot;: &quot;https://books.toscrape.com/&quot;,
+  &quot;success_criterion&quot;: &quot;Locate a delivery timeframe; and a stated delivery destination&quot;,
+  &quot;required_facts&quot;: [
+    &quot;a delivery timeframe&quot;,
+    &quot;a stated delivery destination&quot;
+  ],
+  &quot;importance&quot;: &quot;high&quot;,
+  &quot;persona&quot;: &quot;first-time visitor&quot;,
+  &quot;context&quot;: {
+    &quot;device&quot;: &quot;desktop&quot;,
+    &quot;history&quot;: &quot;none; explicit simulation input&quot;,
+    &quot;language&quot;: &quot;English rule coverage&quot;
+  },
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;answer&quot;: &quot;&quot;,
+  &quot;evidence&quot;: [],
+  &quot;evidence_refs&quot;: [],
+  &quot;missing_facts&quot;: [
+    &quot;a delivery timeframe&quot;,
+    &quot;a stated delivery destination&quot;
+  ],
+  &quot;missing_information&quot;: [
+    &quot;a delivery timeframe&quot;,
+    &quot;a stated delivery destination&quot;
+  ],
+  &quot;failure_reason&quot;: &quot;access_failure&quot;,
+  &quot;recommendation&quot;: &quot;Review an owner-confirmed authoritative page. Confirm with the owner: a delivery timeframe; a stated delivery destination. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the delivery intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;sensitivity&quot;: {
+    &quot;supported&quot;: 0,
+    &quot;tested&quot;: 4,
+    &quot;numerator&quot;: 0,
+    &quot;denominator&quot;: 4,
+    &quot;configurations&quot;: [
+      {
+        &quot;id&quot;: &quot;p1-sentences&quot;,
+        &quot;question&quot;: &quot;When will shipping arrive and which locations are served?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a delivery timeframe&quot;,
+          &quot;a stated delivery destination&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p1-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;When will shipping arrive and which locations are served?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a delivery timeframe&quot;,
+          &quot;a stated delivery destination&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-sentences&quot;,
+        &quot;question&quot;: &quot;What are the delivery time and destination limits?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a delivery timeframe&quot;,
+          &quot;a stated delivery destination&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;What are the delivery time and destination limits?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a delivery timeframe&quot;,
+          &quot;a stated delivery destination&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      }
+    ]
+  },
+  &quot;context_variants&quot;: [
+    {
+      &quot;persona&quot;: &quot;first-time visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;blocked&quot;,
+      &quot;method&quot;: &quot;raw text retrieval&quot;
+    },
+    {
+      &quot;persona&quot;: &quot;returning visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;blocked&quot;,
+      &quot;method&quot;: &quot;same public evidence; no private visitor history&quot;
+    }
+  ],
+  &quot;coverage_limits&quot;: [
+    &quot;Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.&quot;,
+    &quot;An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.&quot;,
+    &quot;Robots, access, cancellation, or budget limits constrained this snapshot.&quot;
+  ],
+  &quot;rendered_profile&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;pages_tested&quot;: 0
+  }
+}</pre></details><details><summary>What is the return window and which conditions apply?</summary><pre>{
+  &quot;id&quot;: &quot;intent-returns&quot;,
+  &quot;key&quot;: &quot;returns&quot;,
+  &quot;question&quot;: &quot;What is the return window and which conditions apply?&quot;,
+  &quot;entry_page&quot;: &quot;https://books.toscrape.com/&quot;,
+  &quot;success_criterion&quot;: &quot;Locate a return window or explicit no-returns policy; and return eligibility or conditions&quot;,
+  &quot;required_facts&quot;: [
+    &quot;a return window or explicit no-returns policy&quot;,
+    &quot;return eligibility or conditions&quot;
+  ],
+  &quot;importance&quot;: &quot;high&quot;,
+  &quot;persona&quot;: &quot;first-time visitor&quot;,
+  &quot;context&quot;: {
+    &quot;device&quot;: &quot;desktop&quot;,
+    &quot;history&quot;: &quot;none; explicit simulation input&quot;,
+    &quot;language&quot;: &quot;English rule coverage&quot;
+  },
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;answer&quot;: &quot;&quot;,
+  &quot;evidence&quot;: [],
+  &quot;evidence_refs&quot;: [],
+  &quot;missing_facts&quot;: [
+    &quot;a return window or explicit no-returns policy&quot;,
+    &quot;return eligibility or conditions&quot;
+  ],
+  &quot;missing_information&quot;: [
+    &quot;a return window or explicit no-returns policy&quot;,
+    &quot;return eligibility or conditions&quot;
+  ],
+  &quot;failure_reason&quot;: &quot;access_failure&quot;,
+  &quot;recommendation&quot;: &quot;Review an owner-confirmed authoritative page. Confirm with the owner: a return window or explicit no-returns policy; return eligibility or conditions. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the returns intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;sensitivity&quot;: {
+    &quot;supported&quot;: 0,
+    &quot;tested&quot;: 4,
+    &quot;numerator&quot;: 0,
+    &quot;denominator&quot;: 4,
+    &quot;configurations&quot;: [
+      {
+        &quot;id&quot;: &quot;p1-sentences&quot;,
+        &quot;question&quot;: &quot;How many days do I have to return an item and in what condition?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a return window or explicit no-returns policy&quot;,
+          &quot;return eligibility or conditions&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p1-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;How many days do I have to return an item and in what condition?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a return window or explicit no-returns policy&quot;,
+          &quot;return eligibility or conditions&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-sentences&quot;,
+        &quot;question&quot;: &quot;What are the return deadline and eligibility terms?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a return window or explicit no-returns policy&quot;,
+          &quot;return eligibility or conditions&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;What are the return deadline and eligibility terms?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;a return window or explicit no-returns policy&quot;,
+          &quot;return eligibility or conditions&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      }
+    ]
+  },
+  &quot;context_variants&quot;: [
+    {
+      &quot;persona&quot;: &quot;first-time visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;blocked&quot;,
+      &quot;method&quot;: &quot;raw text retrieval&quot;
+    },
+    {
+      &quot;persona&quot;: &quot;returning visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;blocked&quot;,
+      &quot;method&quot;: &quot;same public evidence; no private visitor history&quot;
+    }
+  ],
+  &quot;coverage_limits&quot;: [
+    &quot;Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.&quot;,
+    &quot;An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.&quot;,
+    &quot;Robots, access, cancellation, or budget limits constrained this snapshot.&quot;
+  ],
+  &quot;rendered_profile&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;pages_tested&quot;: 0
+  }
+}</pre></details><details><summary>How can I contact the organization for help?</summary><pre>{
+  &quot;id&quot;: &quot;intent-contact&quot;,
+  &quot;key&quot;: &quot;contact&quot;,
+  &quot;question&quot;: &quot;How can I contact the organization for help?&quot;,
+  &quot;entry_page&quot;: &quot;https://books.toscrape.com/&quot;,
+  &quot;success_criterion&quot;: &quot;Locate an explicit usable contact method&quot;,
+  &quot;required_facts&quot;: [
+    &quot;an explicit usable contact method&quot;
+  ],
+  &quot;importance&quot;: &quot;high&quot;,
+  &quot;persona&quot;: &quot;first-time visitor&quot;,
+  &quot;context&quot;: {
+    &quot;device&quot;: &quot;desktop&quot;,
+    &quot;history&quot;: &quot;none; explicit simulation input&quot;,
+    &quot;language&quot;: &quot;English rule coverage&quot;
+  },
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;answer&quot;: &quot;&quot;,
+  &quot;evidence&quot;: [],
+  &quot;evidence_refs&quot;: [],
+  &quot;missing_facts&quot;: [
+    &quot;an explicit usable contact method&quot;
+  ],
+  &quot;missing_information&quot;: [
+    &quot;an explicit usable contact method&quot;
+  ],
+  &quot;failure_reason&quot;: &quot;access_failure&quot;,
+  &quot;recommendation&quot;: &quot;Review an owner-confirmed authoritative page. Confirm with the owner: an explicit usable contact method. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the contact intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;sensitivity&quot;: {
+    &quot;supported&quot;: 0,
+    &quot;tested&quot;: 4,
+    &quot;numerator&quot;: 0,
+    &quot;denominator&quot;: 4,
+    &quot;configurations&quot;: [
+      {
+        &quot;id&quot;: &quot;p1-sentences&quot;,
+        &quot;question&quot;: &quot;Where can a visitor reach support?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p1-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;Where can a visitor reach support?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-sentences&quot;,
+        &quot;question&quot;: &quot;Which contact method is available for assistance?&quot;,
+        &quot;segmentation&quot;: &quot;sentences&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      },
+      {
+        &quot;id&quot;: &quot;p2-overlapping_480_chars&quot;,
+        &quot;question&quot;: &quot;Which contact method is available for assistance?&quot;,
+        &quot;segmentation&quot;: &quot;overlapping_480_chars&quot;,
+        &quot;retrieval_profile&quot;: &quot;raw_html_text&quot;,
+        &quot;status&quot;: &quot;insufficient_evidence&quot;,
+        &quot;supported_facts&quot;: [],
+        &quot;missing_facts&quot;: [
+          &quot;an explicit usable contact method&quot;
+        ],
+        &quot;retrieved_count&quot;: 0,
+        &quot;evidence&quot;: []
+      }
+    ]
+  },
+  &quot;context_variants&quot;: [
+    {
+      &quot;persona&quot;: &quot;first-time visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;blocked&quot;,
+      &quot;method&quot;: &quot;raw text retrieval&quot;
+    },
+    {
+      &quot;persona&quot;: &quot;returning visitor&quot;,
+      &quot;device&quot;: &quot;desktop&quot;,
+      &quot;status&quot;: &quot;blocked&quot;,
+      &quot;method&quot;: &quot;same public evidence; no private visitor history&quot;
+    }
+  ],
+  &quot;coverage_limits&quot;: [
+    &quot;Answers are verbatim excerpts passing disclosed relationship rules; broad semantic entailment is not claimed.&quot;,
+    &quot;An unanswered question establishes a tested retrieval limit, not that the fact is absent from the entire site.&quot;,
+    &quot;Robots, access, cancellation, or budget limits constrained this snapshot.&quot;
+  ],
+  &quot;rendered_profile&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;pages_tested&quot;: 0
+  }
+}</pre></details><h2>Visitor task replay</h2><details><summary>How long does delivery take and where is delivery available?</summary><pre>{
+  &quot;id&quot;: &quot;journey-intent-delivery&quot;,
+  &quot;intent_id&quot;: &quot;intent-delivery&quot;,
+  &quot;question&quot;: &quot;How long does delivery take and where is delivery available?&quot;,
+  &quot;entry_page&quot;: &quot;https://books.toscrape.com/&quot;,
+  &quot;success_criterion&quot;: &quot;Locate a delivery timeframe; and a stated delivery destination&quot;,
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;outcome&quot;: &quot;not_reached_in_snapshot&quot;,
+  &quot;steps&quot;: [],
+  &quot;destination&quot;: null,
+  &quot;evidence_refs&quot;: [],
+  &quot;deep_link_replay&quot;: [],
+  &quot;handoffs&quot;: [],
+  &quot;friction&quot;: [],
+  &quot;backtracking&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;BFS chooses a bounded path; it does not invent human browsing behavior.&quot;
+  },
+  &quot;context_continuity&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;No reliable selected product/plan state was observed across interactive steps.&quot;
+  },
+  &quot;simulation&quot;: &quot;Read-only static link-path replay from a stored snapshot; no live click or form submission.&quot;,
+  &quot;scope&quot;: {
+    &quot;max_clicks&quot;: 4,
+    &quot;network_requests&quot;: 0
+  },
+  &quot;coverage_limits&quot;: [
+    &quot;Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.&quot;,
+    &quot;Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope.&quot;
+  ]
+}</pre></details><details><summary>What is the return window and which conditions apply?</summary><pre>{
+  &quot;id&quot;: &quot;journey-intent-returns&quot;,
+  &quot;intent_id&quot;: &quot;intent-returns&quot;,
+  &quot;question&quot;: &quot;What is the return window and which conditions apply?&quot;,
+  &quot;entry_page&quot;: &quot;https://books.toscrape.com/&quot;,
+  &quot;success_criterion&quot;: &quot;Locate a return window or explicit no-returns policy; and return eligibility or conditions&quot;,
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;outcome&quot;: &quot;not_reached_in_snapshot&quot;,
+  &quot;steps&quot;: [],
+  &quot;destination&quot;: null,
+  &quot;evidence_refs&quot;: [],
+  &quot;deep_link_replay&quot;: [],
+  &quot;handoffs&quot;: [],
+  &quot;friction&quot;: [],
+  &quot;backtracking&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;BFS chooses a bounded path; it does not invent human browsing behavior.&quot;
+  },
+  &quot;context_continuity&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;No reliable selected product/plan state was observed across interactive steps.&quot;
+  },
+  &quot;simulation&quot;: &quot;Read-only static link-path replay from a stored snapshot; no live click or form submission.&quot;,
+  &quot;scope&quot;: {
+    &quot;max_clicks&quot;: 4,
+    &quot;network_requests&quot;: 0
+  },
+  &quot;coverage_limits&quot;: [
+    &quot;Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.&quot;,
+    &quot;Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope.&quot;
+  ]
+}</pre></details><details><summary>How can I contact the organization for help?</summary><pre>{
+  &quot;id&quot;: &quot;journey-intent-contact&quot;,
+  &quot;intent_id&quot;: &quot;intent-contact&quot;,
+  &quot;question&quot;: &quot;How can I contact the organization for help?&quot;,
+  &quot;entry_page&quot;: &quot;https://books.toscrape.com/&quot;,
+  &quot;success_criterion&quot;: &quot;Locate an explicit usable contact method&quot;,
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;outcome&quot;: &quot;not_reached_in_snapshot&quot;,
+  &quot;steps&quot;: [],
+  &quot;destination&quot;: null,
+  &quot;evidence_refs&quot;: [],
+  &quot;deep_link_replay&quot;: [],
+  &quot;handoffs&quot;: [],
+  &quot;friction&quot;: [],
+  &quot;backtracking&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;BFS chooses a bounded path; it does not invent human browsing behavior.&quot;
+  },
+  &quot;context_continuity&quot;: {
+    &quot;status&quot;: &quot;not_tested&quot;,
+    &quot;reason&quot;: &quot;No reliable selected product/plan state was observed across interactive steps.&quot;
+  },
+  &quot;simulation&quot;: &quot;Read-only static link-path replay from a stored snapshot; no live click or form submission.&quot;,
+  &quot;scope&quot;: {
+    &quot;max_clicks&quot;: 4,
+    &quot;network_requests&quot;: 0
+  },
+  &quot;coverage_limits&quot;: [
+    &quot;Only captured links and destinations can be replayed. Lack of a path in this bounded graph does not establish a site-wide dead end.&quot;,
+    &quot;Reaching an external application, booking, donation, or checkout link is a handoff; completing transactions is outside scope.&quot;
+  ]
+}</pre></details><h2>Local simulation</h2><p>No completed observations of this type.</p><h2>Owner recommendations</h2><details><summary>Make the delivery answer explicit where appropriate to this site&#x27;s business model.</summary><pre>{
+  &quot;id&quot;: &quot;recommendation-intent-delivery&quot;,
+  &quot;intent_ids&quot;: [
+    &quot;intent-delivery&quot;
+  ],
+  &quot;kind&quot;: &quot;owner_input&quot;,
+  &quot;summary&quot;: &quot;Make the delivery answer explicit where appropriate to this site&#x27;s business model.&quot;,
+  &quot;priority&quot;: &quot;medium&quot;,
+  &quot;mechanism&quot;: &quot;A concise source passage can supply the facts the tested intent could not retrieve.&quot;,
+  &quot;evidence_refs&quot;: [],
+  &quot;assumptions&quot;: [
+    &quot;The owner confirms this intent is relevant.&quot;,
+    &quot;Missing business facts require owner input; no prices, policies, or eligibility rules are invented.&quot;
+  ],
+  &quot;implementation&quot;: &quot;Review an owner-confirmed authoritative page. Confirm with the owner: a delivery timeframe; a stated delivery destination. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the delivery intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;verification&quot;: &quot;Repeat the recorded configurations; inspect exact supporting quotes.&quot;,
+  &quot;simulation_status&quot;: &quot;not_simulated&quot;,
+  &quot;reason&quot;: &quot;Unknown business facts cannot be credibly synthesized into a fix.&quot;,
+  &quot;explanation&quot;: {
+    &quot;title&quot;: &quot;Make the delivery answer explicit where appropriate to this site&#x27;s business model.&quot;,
+    &quot;meaning&quot;: &quot;&quot;
+  }
+}</pre></details><details><summary>Make the returns answer explicit where appropriate to this site&#x27;s business model.</summary><pre>{
+  &quot;id&quot;: &quot;recommendation-intent-returns&quot;,
+  &quot;intent_ids&quot;: [
+    &quot;intent-returns&quot;
+  ],
+  &quot;kind&quot;: &quot;owner_input&quot;,
+  &quot;summary&quot;: &quot;Make the returns answer explicit where appropriate to this site&#x27;s business model.&quot;,
+  &quot;priority&quot;: &quot;medium&quot;,
+  &quot;mechanism&quot;: &quot;A concise source passage can supply the facts the tested intent could not retrieve.&quot;,
+  &quot;evidence_refs&quot;: [],
+  &quot;assumptions&quot;: [
+    &quot;The owner confirms this intent is relevant.&quot;,
+    &quot;Missing business facts require owner input; no prices, policies, or eligibility rules are invented.&quot;
+  ],
+  &quot;implementation&quot;: &quot;Review an owner-confirmed authoritative page. Confirm with the owner: a return window or explicit no-returns policy; return eligibility or conditions. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the returns intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;verification&quot;: &quot;Repeat the recorded configurations; inspect exact supporting quotes.&quot;,
+  &quot;simulation_status&quot;: &quot;not_simulated&quot;,
+  &quot;reason&quot;: &quot;Unknown business facts cannot be credibly synthesized into a fix.&quot;,
+  &quot;explanation&quot;: {
+    &quot;title&quot;: &quot;Make the returns answer explicit where appropriate to this site&#x27;s business model.&quot;,
+    &quot;meaning&quot;: &quot;&quot;
+  }
+}</pre></details><details><summary>Make the contact answer explicit where appropriate to this site&#x27;s business model.</summary><pre>{
+  &quot;id&quot;: &quot;recommendation-intent-contact&quot;,
+  &quot;intent_ids&quot;: [
+    &quot;intent-contact&quot;
+  ],
+  &quot;kind&quot;: &quot;owner_input&quot;,
+  &quot;summary&quot;: &quot;Make the contact answer explicit where appropriate to this site&#x27;s business model.&quot;,
+  &quot;priority&quot;: &quot;medium&quot;,
+  &quot;mechanism&quot;: &quot;A concise source passage can supply the facts the tested intent could not retrieve.&quot;,
+  &quot;evidence_refs&quot;: [],
+  &quot;assumptions&quot;: [
+    &quot;The owner confirms this intent is relevant.&quot;,
+    &quot;Missing business facts require owner input; no prices, policies, or eligibility rules are invented.&quot;
+  ],
+  &quot;implementation&quot;: &quot;Review an owner-confirmed authoritative page. Confirm with the owner: an explicit usable contact method. Keep each verified answer and its applicable conditions together as extractable text. Link the authoritative answer from relevant navigation and rerun the contact intent with the same capture scope. Do not invent missing business facts.&quot;,
+  &quot;verification&quot;: &quot;Repeat the recorded configurations; inspect exact supporting quotes.&quot;,
+  &quot;simulation_status&quot;: &quot;not_simulated&quot;,
+  &quot;reason&quot;: &quot;Unknown business facts cannot be credibly synthesized into a fix.&quot;,
+  &quot;explanation&quot;: {
+    &quot;title&quot;: &quot;Make the contact answer explicit where appropriate to this site&#x27;s business model.&quot;,
+    &quot;meaning&quot;: &quot;&quot;
+  }
+}</pre></details><h2>Captured evidence</h2><p>Opening this file does not re-fetch the website. Hashes identify stored bytes, not claim truth.</p><h2>Coverage and limitations</h2><ul><li>Robots policy unknown; target content was not inspected</li><li>Raw text is an HTML extraction profile; external CSS visibility is not fully known</li><li>Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.</li><li>Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.</li><li>English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.</li><li>Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.</li><li>A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.</li><li>Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.</li><li>External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.</li><li>Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.</li><li>Evidence hashes identify captured bytes, not the truth of a website&#x27;s claims.</li></ul><details><summary>Configuration, timings and provenance</summary><pre>{
+  &quot;configuration&quot;: {
+    &quot;url&quot;: &quot;https://books.toscrape.com/&quot;,
+    &quot;max_pages&quot;: 10,
+    &quot;render&quot;: true,
+    &quot;max_seconds&quot;: 120,
+    &quot;max_depth&quot;: 3,
+    &quot;site_type&quot;: &quot;ecommerce&quot;
+  },
+  &quot;versions&quot;: {
+    &quot;python&quot;: &quot;3.12.14&quot;,
+    &quot;platform&quot;: &quot;Linux-6.18.35-x86_64-with-glibc2.39&quot;,
+    &quot;engine&quot;: &quot;BrandLens 1.1.0&quot;,
+    &quot;beautifulsoup4&quot;: &quot;4.15.0&quot;,
+    &quot;lxml&quot;: &quot;6.1.3&quot;,
+    &quot;requests&quot;: &quot;2.34.2&quot;,
+    &quot;jsonschema&quot;: &quot;4.26.0&quot;,
+    &quot;playwright&quot;: &quot;1.62.0&quot;
+  },
+  &quot;capabilities&quot;: {
+    &quot;deterministic_audit&quot;: {
+      &quot;status&quot;: &quot;available&quot;,
+      &quot;method&quot;: &quot;Shared capture with deterministic specialist checks&quot;
+    },
+    &quot;rendering&quot;: {
+      &quot;status&quot;: &quot;available&quot;,
+      &quot;method&quot;: &quot;Isolated captured HTML; external network blocked&quot;,
+      &quot;detail&quot;: &quot;Actual launch and page coverage are reported per run; external JavaScript apps may remain untested.&quot;
+    },
+    &quot;external_corroboration&quot;: {
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No independent public search adapter is configured in this release.&quot;
+    },
+    &quot;model_answers&quot;: {
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;Grounded extractive simulation is used; no model provider is invoked.&quot;
+    },
+    &quot;observed_ai_citations&quot;: {
+      &quot;status&quot;: &quot;not_assessed&quot;,
+      &quot;reason&quot;: &quot;No real provider citation collection method is configured.&quot;
+    },
+    &quot;network_isolation&quot;: {
+      &quot;status&quot;: &quot;application_enforced&quot;,
+      &quot;reason&quot;: &quot;Pinned public destinations for HTTP; browser capture replay blocks all network. OS/container egress policy is deployment-specific.&quot;
+    }
+  },
+  &quot;capture_ids&quot;: [],
+  &quot;skill_runs&quot;: [
+    {
+      &quot;skill&quot;: &quot;crawl-render-audit&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.207
+    },
+    {
+      &quot;skill&quot;: &quot;ai-discoverability-audit&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.002
+    },
+    {
+      &quot;skill&quot;: &quot;freshness-corroboration&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.001
+    },
+    {
+      &quot;skill&quot;: &quot;answerability-simulation&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.001
+    },
+    {
+      &quot;skill&quot;: &quot;engagement-audit&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.0
+    },
+    {
+      &quot;skill&quot;: &quot;ai-trust-integrity&quot;,
+      &quot;status&quot;: &quot;completed&quot;,
+      &quot;duration_seconds&quot;: 0.001
+    }
+  ],
+  &quot;timings&quot;: {
+    &quot;duration_seconds&quot;: 0.252
+  },
+  &quot;mode&quot;: &quot;live&quot;,
+  &quot;scoring_version&quot;: &quot;bl-checks-1&quot;,
+  &quot;models_used&quot;: [],
+  &quot;replay_policy&quot;: &quot;Stored artifacts only; opening this report does not re-fetch the target.&quot;
+}</pre></details></body></html>

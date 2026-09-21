@@ -1,0 +1,456 @@
+{
+  "created_at": "2026-09-13T00:16:41.693559+00:00",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+  "configuration": {
+    "max_pages": 10,
+    "max_seconds": 120,
+    "render_requested": true
+  },
+  "runs": [
+    {
+      "run_id": "site-01",
+      "url": "https://books.toscrape.com/",
+      "site_type": "ecommerce",
+      "wall_seconds": 0.568,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://books.toscrape.com/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-02",
+      "url": "https://www.allbirds.com/",
+      "site_type": "ecommerce",
+      "wall_seconds": 0.469,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://www.allbirds.com/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-03",
+      "url": "https://www.patagonia.com/",
+      "site_type": "ecommerce",
+      "wall_seconds": 0.518,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://www.patagonia.com/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-04",
+      "url": "https://plausible.io/",
+      "site_type": "saas",
+      "wall_seconds": 0.521,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://plausible.io/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-05",
+      "url": "https://buffer.com/",
+      "site_type": "saas",
+      "wall_seconds": 0.467,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://buffer.com/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-06",
+      "url": "https://linear.app/",
+      "site_type": "saas",
+      "wall_seconds": 0.467,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://linear.app/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-07",
+      "url": "https://www.mit.edu/",
+      "site_type": "university",
+      "wall_seconds": 0.523,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://www.mit.edu/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-08",
+      "url": "https://www.stanford.edu/",
+      "site_type": "university",
+      "wall_seconds": 0.518,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://www.stanford.edu/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-09",
+      "url": "https://www.thoughtworks.com/",
+      "site_type": "services",
+      "wall_seconds": 0.517,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://www.thoughtworks.com/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-10",
+      "url": "https://canonical.com/",
+      "site_type": "services",
+      "wall_seconds": 0.569,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://canonical.com/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-11",
+      "url": "https://www.theguardian.com/",
+      "site_type": "publishing",
+      "wall_seconds": 0.517,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://www.theguardian.com/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    },
+    {
+      "run_id": "site-12",
+      "url": "https://www.npr.org/",
+      "site_type": "publishing",
+      "wall_seconds": 0.519,
+      "exit_code": 0,
+      "status": "partial",
+      "pages_captured": 0,
+      "pages_rendered": 0,
+      "findings": 0,
+      "check_status_counts": {
+        "blocked": 7,
+        "not_tested": 7,
+        "not_applicable": 2,
+        "unknown": 2
+      },
+      "limitations": [
+        "Robots policy unknown; target content was not inspected",
+        "Raw text is an HTML extraction profile; external CSS visibility is not fully known",
+        "Rendered comparison applies only to selected captured pages and tested retrieval profiles; screenshots alone do not verify factual support.",
+        "Contextual contradiction checks currently cover explicitly qualified plan-price sentences. Other claims require manual review; uncorroborated does not mean false.",
+        "English, rule-based extractive intent tests; unsupported phrasing can be a rule miss. No AI-provider citation or personalized behavior was measured.",
+        "Static journeys and label inspection are partial engagement observations, not human usability testing or accessibility certification. Browser keyboard, viewport, overlays, and interactive state remain not tested unless captured separately.",
+        "A narrow hidden-directive detector is not a guarantee that a page is free of malicious instructions; actual model susceptibility was not tested.",
+        "Results apply to captured public pages and the named retrieval profiles; missing observations are not verified defects.",
+        "External corroboration and actual AI-provider citations were not assessed; no search or model adapter was invoked.",
+        "Visitor tasks are bounded read-only simulations, not user analytics or accessibility certification.",
+        "Evidence hashes identify captured bytes, not the truth of a website's claims."
+      ],
+      "report_valid": true,
+      "robots_policy": {
+        "robots_url": "https://www.npr.org/robots.txt",
+        "status": "unknown",
+        "status_code": 0,
+        "error": "DNS resolution failed"
+      }
+    }
+  ]
+}

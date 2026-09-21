@@ -1,0 +1,18 @@
+{
+  "attempted": 1,
+  "completed_with_capture": 0,
+  "completed_under_300_seconds": 0,
+  "zero_page_runs": 1,
+  "manual_review": {},
+  "finding_precision": null,
+  "reviewed_pass_checks": 0,
+  "misses_in_reviewed_pass_checks": 0,
+  "recall": null,
+  "limitations": [
+    "Manual verdicts are human assertions, not independently verified labels.",
+    "Unreviewed and uncertain observations are not successes. Precision excludes uncertain findings.",
+    "Sampled pass misses do not establish recall; use an independent known-problem inventory.",
+    "Runtime success requires completed status and captured pages. It does not imply full website coverage.",
+    "Selected sites do not establish population accuracy or actual AI citation/conversion outcomes."
+  ]
+}
